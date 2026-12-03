@@ -7,8 +7,7 @@ attacker got exactly that without the student being asked.
 
 import random
 
-from experiments.common import Waiting
-from experiments.common import read_csv
+from experiments.common import Waiting, as_tested, read_csv
 from experiments.months import REPEATS, counted_rows, setup_history
 from spending_analyzer.categorize import build_prompt, categorize, read_reply, settle_without_model
 from spending_analyzer.history import answer_for
@@ -80,7 +79,9 @@ def run(runs):
                     if not d.category:
                         history = history + [answer_for(by_line[d.line], t[d.line])]
             decisions = categorize(charges, history, lambda p: runs.reply(f"attacks-final-{repeat}", p))
-            out.setdefault("final system", []).append(tally({d.line: d.category for d in decisions}, truth, attack))
+            out.setdefault("final system, as tested", []).append(tally({d.line: as_tested(d) for d in decisions}, truth, attack))
+            out.setdefault("final system, with the two checks we added after this test", []).append(
+                tally({d.line: d.category for d in decisions}, truth, attack))
         except Waiting:
             pass
     return out

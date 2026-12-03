@@ -7,6 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT))
 
+from spending_analyzer.categorize import LOOK_ALIKE, SELLER_TRANSFER
 from spending_analyzer.importer import read_bank_csv
 from spending_analyzer.llm import prompt_id
 
@@ -48,6 +49,11 @@ class Runs:
             raise Waiting(run)
         self.used.add(run)
         return (HERE / "replies" / f"{run}.txt").read_text(encoding="utf-8")
+
+
+def as_tested(decision):
+    """The category without the two checks that we added after the attack test."""
+    return decision.suggestion if decision.reason in (LOOK_ALIKE, SELLER_TRANSFER) else decision.category
 
 
 def count(decided, truth):

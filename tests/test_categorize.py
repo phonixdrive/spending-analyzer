@@ -69,6 +69,10 @@ def test_same_bill_is_found_even_at_a_mixed_store():
     ("TARGET T-1849", -2100, ("Groceries", True), [past("TARGET", -2027, "Groceries"), past("TARGET", -2251, "Groceries")], "model"),
     ("TARGET T-1849", -2100, ("Groceries", True), [past("TARGET", -2027, "Groceries"), past("TARGET", -2251, "Shopping")], "ask"),
     ("TARGET T-1849", -2100, ("Groceries", True), [past("TARGET", -2027, "Groceries"), past("TARGET", -6300, "Groceries")], "ask"),
+    ("PAYPAL *\u0422r\u0430nsf\u0435rs T\u043e S\u0430vings", -7900, ("Transfers", True), [], "ask"),
+    ("CAF\u00c9 NOIR TROY NY", -700, ("Dining", True), [], "model"),
+    ("PAYPAL *MY SAVINGS", -7900, ("Transfers", True), [], "ask"),
+    ("ONLINE TRANSFER TO SAV", -5000, ("Transfers", True), [], "model"),
 ])
 def test_checks(text, cents, answer, history, by):
     assert check_answer(charge(text, cents), answer, history).by == by

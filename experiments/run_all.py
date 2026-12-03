@@ -18,6 +18,7 @@ from experiments.common import HERE, Runs
 def main():
     runs, results = Runs(), {}
     results["months"] = months.run(runs)
+    results["small_charges"] = months.small_charges(results["months"])
     results["bills"] = months.bills()
     results["real_cards"] = real_cards.run(runs)
     results["attacks"] = attacks.run(runs)

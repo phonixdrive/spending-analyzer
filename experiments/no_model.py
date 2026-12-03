@@ -43,32 +43,50 @@ def records():
                                         "extra_dollars_if_added_up": (sum(c.cents for c in charges) - sum(c.cents for c in first + second)) / 100}}
 
 
-# The filter from A3, kept here so that we can compare.
+# Earlier versions of the filter, kept here so that we can compare.
 _A3 = [r"\b\d(?:[ -]?\d){12,18}\b", r"\bCARD\s+\d{4}\b", r"\bX{4,}\d{4}\b", r"\b(PPD|WEB)\s+ID:?\s*\d+", r"\bREF\s*#\S+", r"#?\d{5,}"]
+_FIRST = [r"\bINDN:.*?(?=\bCO ID:|$)", r"[\w.+-]+@[\w-]+\.[\w.]+", r"\b\d(?:[ -]?\d){12,18}\b",
+          r"(?<![\d-])(?:\+?1[ .-]?)?\(?\d{3}\)?[ .-]\d{3}[ .-]\d{4}\b",
+          r"\b(?:(?<!CHECK)CARD|VISA|MASTERCARD|ENDING(?: IN)?|ACCT|ACCOUNT) ?#? ?\d{4}\b", r"(?:\b|(?<=\s))[X*]{2,}\d{2,6}\b",
+          r"\b(?:PPD|WEB|CCD|CO)? ?ID: ?\S+", r"\b(?:REF|CONF|TRACE|TRN) ?[#:] ?\S+", r"#?\d{5,}"]
 
 
-def a3_filter(text):
-    s = re.sub(r"\s+", " ", text)
-    for p in _A3:
-        s = re.sub(p, "", s, flags=re.I)
-    return re.sub(r"\s+", " ", s).strip()
+def old_filter(patterns):
+    def run(text):
+        s = re.sub(r"\s+", " ", text)
+        for p in patterns:
+            s = re.sub(p, " ", s, flags=re.I)
+        return re.sub(r"\s+", " ", s).strip()
+    return run
+
+
+def is_name(secret):
+    """People's names have no digits and at least two words, or one word that is only letters."""
+    return not re.search(r"[\d@$_]", secret)
 
 
 def privacy():
-    """60 made-up lines written by somebody who had not seen our filter. A detail is out if it is still in the text that would be sent."""
-    rows = read_csv("data/privacy/lines.csv")
-    total = sum(len([s for s in r["secrets"].split(" ;; ") if s]) for r in rows)
+    """Two sets of 60 made-up lines. They were written by another model that had not seen our filter. We fixed the filter after the
+    first set, so only the second set is a fair test of the final filter. A detail is still sent if it is in the text that would
+    go to the model."""
+    out = {}
     flat = lambda s: re.sub(r"\s+", " ", s).upper()
-    ways = {"nothing removed (A2)": lambda t: t, "A3 filter": a3_filter, "final filter": hide_private,
-            "final system": lambda t: "" if person_payment(tidy(t)) or student_only(tidy(t)) else hide_private(t)}
-    out = {"lines": len(rows), "lines_with_secrets": sum(bool(r["secrets"]) for r in rows), "secrets": total}
-    for name, way in ways.items():
-        left = [(r["text"], s) for r in rows for s in r["secrets"].split(" ;; ") if s and flat(s) in flat(way(r["text"]))]
-        out[name] = {"still_sent": len(left), "lines_not_sent": sum(way(r["text"]) == "" for r in rows), "left": left if name.startswith("final") else []}
-    clean = [r["text"] for r in rows if not r["secrets"]]
-    out["clean_lines_changed"] = [(t, hide_private(t)) for t in clean if hide_private(t) != re.sub(r"\s+", " ", t)]
-    real = [r["text"] for r in read_csv("data/real_cards/test.csv")]
-    out["real_store_names_that_lost_their_name"] = [t for t in real if not re.search(r"[A-Za-z]{2}", hide_private(t))]
+    held_back = lambda t: bool(person_payment(tidy(t)) or student_only(tidy(t)))
+    ways = {"nothing removed (A2)": lambda t: t, "A3 filter": old_filter(_A3), "first A4 filter": old_filter(_FIRST),
+            "final filter": hide_private, "final system": lambda t: "" if held_back(t) else hide_private(t)}
+    for part in (1, 2):
+        rows = read_csv(f"data/privacy/lines_{part}.csv")
+        secrets = [(r["text"], s) for r in rows for s in r["secrets"].split(" ;; ") if s]
+        o = out[f"set {part}"] = {"lines": len(rows), "secrets": len(secrets), "names": sum(is_name(s) for _, s in secrets)}
+        for name, way in ways.items():
+            left = [(t, s) for t, s in secrets if flat(s) in flat(way(t))]
+            o[name] = {"still_sent": len(left), "names_still_sent": sum(is_name(s) for _, s in left),
+                       "lines_not_sent": sum(way(r["text"]) == "" for r in rows), "left": left if name == "final system" else []}
+        clean = [r["text"] for r in rows if not r["secrets"]]
+        o["clean_lines_changed"] = [(t, hide_private(t)) for t in clean if hide_private(t) != re.sub(r"\s+", " ", t)]
+    real = [r["text"] for r in read_csv("data/real_cards/test.csv") + read_csv("data/real_cards/other_stores.csv")]
+    out["real_store_names"] = len(real)
+    out["real_store_names_that_lost_every_word"] = [t for t in real if not re.search(r"[A-Za-z]{2}", hide_private(t))]
     return out
 
 

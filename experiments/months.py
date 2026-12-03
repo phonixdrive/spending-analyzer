@@ -7,7 +7,7 @@ gave the system the right category for every past charge, which was too generous
 
 from experiments.common import MONTHS, OLD_MONTHS, Waiting, count, load_month
 from experiments.baselines import rule_label
-from spending_analyzer.categorize import build_prompt, categorize, check_answer, read_reply, settle_without_model
+from spending_analyzer.categorize import LOOK_ALIKE, SELLER_TRANSFER, build_prompt, categorize, check_answer, read_reply, settle_without_model
 from spending_analyzer.compute import choose_records, find_bills, totals
 from spending_analyzer.cleanup import store_key
 from spending_analyzer.history import answer_for
@@ -98,6 +98,10 @@ def run(runs):
                         r["by"][d.by] = r["by"].get(d.by, 0) + 1
                     r["past_answer_right"] = sum(d.by == "past answer" and d.category == truth[d.line] for d in decisions)
                     r["sent_to_llm"] = sum(settle_without_model(c, history) is None for c in counted)
+                    r["late_checks_used"] = sum(d.reason in (LOOK_ALIKE, SELLER_TRANSFER) for d in decisions)
+                    by_line = {c.line: c for c in counted}
+                    r["questions"] = [{"cents": abs(by_line[d.line].cents), "guess": d.suggestion, "truth": truth[d.line], "kind": kinds[d.line]}
+                                      for d in decisions if not d.category]
                     r["why_asked"] = {}
                     for d in decisions:
                         if d.by == "ask":
@@ -110,10 +114,30 @@ def run(runs):
                     for name, rule in OTHER_RULES.items():
                         other = {**base, **{c.line: check_answer(c, answers[n], history, rule).category for n, c in enumerate(left, 1)}}
                         add(student, month, name, repeat, score(other, counted, truth, kinds))
-                    by_line = {c.line: c for c in counted}
                     history += [answer_for(by_line[d.line], truth[d.line]) for d in decisions if not d.category]
             except Waiting:
                 pass
+    return out
+
+
+def small_charges(rows, limits=(0, 5, 10, 15, 20, 30, 50, 10 ** 6)):
+    """What if the app used the model's guess for small charges, and only asked about bigger ones? Worked out from the same replies.
+    Lines without a guess (cash, checks, payments to people with a purpose) are always asked. Averages per month."""
+    final = [r for r in rows if r["design"] == "final system"]
+    out = []
+    for limit in limits:
+        asked = wrong = dollars = 0
+        for r in final:
+            for q in r["questions"]:
+                if q["guess"] and q["cents"] < limit * 100:
+                    if q["guess"] != q["truth"]:
+                        wrong, dollars = wrong + 1, dollars + q["cents"] / 100
+                else:
+                    asked += 1
+        n = len(final)
+        out.append({"limit": limit, "asked": asked / n, "more_wrong": wrong / n, "more_wrong_dollars": dollars / n,
+                    "sure_wrong": sum(r["sure_wrong"] for r in final) / n, "wrong_dollars": sum(r["wrong_dollars"] for r in final) / n,
+                    "spending": sum(r["true_total"] for r in final) / n / 100, "lines": sum(r["lines"] for r in final) / n})
     return out
 
 

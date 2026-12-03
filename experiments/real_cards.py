@@ -7,7 +7,7 @@ there the right thing to do is to ask. The lines are sent in groups of 60, like 
 import numpy as np
 
 from experiments.baselines import features, make_classifier, rule_label
-from experiments.common import Waiting, read_csv
+from experiments.common import Waiting, as_tested, read_csv
 from spending_analyzer.categories import CATEGORIES
 from spending_analyzer.categorize import build_prompt, check_answer, read_reply, settle_without_model
 from spending_analyzer.importer import Charge, to_cents
@@ -89,12 +89,27 @@ def run(runs):
                         pass
                 continue
             alone = [answers[c.line][0] if answers[c.line] and answers[c.line][1] else "" for c in charges]
-            final = [(settle_without_model(c, []) or check_answer(c, answers[c.line], [])).category for c in charges]
+            final = [settle_without_model(c, []) or check_answer(c, answers[c.line], []) for c in charges]
             always = [answers[c.line][0] if answers[c.line] else "" for c in charges]
             out.setdefault("LLM", []).append({
-                "model": name, "repeat": repeat, **tally(rows, alone), "with_code_checks": tally(rows, final),
+                "model": name, "repeat": repeat, **tally(rows, alone), "with_code_checks": tally(rows, [as_tested(d) for d in final]),
+                "with_the_two_later_checks": tally(rows, [d.category for d in final]),
                 "right_if_it_always_answers": sum(a == r["category"] for a, r in zip(always, rows) if r["category"] != MIXED),
                 "wrong": [{"id": r["id"], "text": r["text"], "store_type": r["store_type"], "truth": r["category"], "said": a}
                           for r, a in zip(rows, alone) if r["category"] != MIXED and a and a != r["category"]],
                 "answers": ["|".join((a[0], "sure" if a[1] else "unsure")) if a else "" for a in (answers[c.line] for c in charges)]})
+    out["audit"] = audit(out.get("LLM", []))
+    return out
+
+
+def audit(llm_runs):
+    """Every sure-but-wrong answer, sorted by what went wrong (real_cards_audit.csv). The numbers above are not corrected with this."""
+    why = {(r["id"], r["said"]): r["group"] for r in read_csv("experiments/real_cards_audit.csv")}
+    out = {}
+    for x in llm_runs:
+        for w in x["wrong"]:
+            name = out.setdefault(f"{x['model']} {x['repeat']}", {})
+            group = why[(w["id"], w["said"])]
+            name[group] = name.get(group, 0) + 1
+    out["different stores"] = {g: len({k[0] for k, v in why.items() if v == g}) for g in sorted(set(why.values()))}
     return out

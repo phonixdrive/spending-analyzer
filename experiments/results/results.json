@@ -1378,6 +1378,69 @@
    },
    "past_answer_right": 52,
    "sent_to_llm": 22,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 1249,
+     "guess": "Health",
+     "truth": "Health",
+     "kind": ""
+    },
+    {
+     "cents": 499,
+     "guess": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": ""
+    },
+    {
+     "cents": 2251,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": ""
+    },
+    {
+     "cents": 567,
+     "guess": "Dining",
+     "truth": "Dining",
+     "kind": ""
+    },
+    {
+     "cents": 8420,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": ""
+    },
+    {
+     "cents": 948,
+     "guess": "Health",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 6340,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 3359,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": ""
+    },
+    {
+     "cents": 6171,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 8950,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": ""
+    }
+   ],
    "why_asked": {
     "the model was not sure": 7,
     "this store sells many kinds of things, and your past answers do not": 3
@@ -1527,6 +1590,51 @@
    },
    "past_answer_right": 52,
    "sent_to_llm": 14,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 2841,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": ""
+    },
+    {
+     "cents": 99,
+     "guess": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": ""
+    },
+    {
+     "cents": 3893,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": ""
+    },
+    {
+     "cents": 1800,
+     "guess": "Entertainment",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 1393,
+     "guess": "Health",
+     "truth": "Health",
+     "kind": ""
+    },
+    {
+     "cents": 6144,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 6499,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": ""
+    }
+   ],
    "why_asked": {
     "the model was not sure": 6,
     "this store sells many kinds of things, and your past answers do not": 1
@@ -1674,6 +1782,111 @@
    },
    "past_answer_right": 54,
    "sent_to_llm": 31,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 4540,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1623,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 331,
+     "guess": "Health",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 38500,
+     "guess": "",
+     "truth": "Transfers",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 5111,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 914,
+     "guess": "Transport",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 4727,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1597,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 199,
+     "guess": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3110,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 4000,
+     "guess": "",
+     "truth": "Dining",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 3101,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 492,
+     "guess": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 473,
+     "guess": "Dining",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 991,
+     "guess": "Dining",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 979,
+     "guess": "Health",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 4192,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    }
+   ],
    "why_asked": {
     "the model was not sure": 12,
     "this store sells many kinds of things, and your past answers do not": 3,
@@ -1884,6 +2097,117 @@
    },
    "past_answer_right": 50,
    "sent_to_llm": 32,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 1624,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 699,
+     "guess": "Health",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 5321,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 7579,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 2650,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "new store"
+    },
+    {
+     "cents": 2815,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 6000,
+     "guess": "",
+     "truth": "Entertainment",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 2485,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3511,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3844,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3619,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1147,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1840,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "refund"
+    },
+    {
+     "cents": 4193,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 199,
+     "guess": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3985,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 788,
+     "guess": "Shopping",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 199,
+     "guess": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": "sells many things"
+    }
+   ],
    "why_asked": {
     "the model was not sure": 17,
     "a paper check": 1
@@ -2087,6 +2411,75 @@
    },
    "past_answer_right": 52,
    "sent_to_llm": 22,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 1249,
+     "guess": "Health",
+     "truth": "Health",
+     "kind": ""
+    },
+    {
+     "cents": 499,
+     "guess": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": ""
+    },
+    {
+     "cents": 2251,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": ""
+    },
+    {
+     "cents": 3150,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 567,
+     "guess": "Dining",
+     "truth": "Dining",
+     "kind": ""
+    },
+    {
+     "cents": 8420,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": ""
+    },
+    {
+     "cents": 948,
+     "guess": "Health",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 6340,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 3359,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": ""
+    },
+    {
+     "cents": 6171,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 8950,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": ""
+    }
+   ],
    "why_asked": {
     "the model was not sure": 7,
     "this store sells many kinds of things, and your past answers do not": 4
@@ -2237,6 +2630,51 @@
    },
    "past_answer_right": 52,
    "sent_to_llm": 14,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 2841,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": ""
+    },
+    {
+     "cents": 99,
+     "guess": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": ""
+    },
+    {
+     "cents": 3893,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": ""
+    },
+    {
+     "cents": 1800,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 1393,
+     "guess": "Health",
+     "truth": "Health",
+     "kind": ""
+    },
+    {
+     "cents": 6144,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 6499,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": ""
+    }
+   ],
    "why_asked": {
     "the model was not sure": 6,
     "this store sells many kinds of things, and your past answers do not": 1
@@ -2387,6 +2825,123 @@
    },
    "past_answer_right": 54,
    "sent_to_llm": 31,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 3298,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "new store"
+    },
+    {
+     "cents": 4540,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1623,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 331,
+     "guess": "Health",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 38500,
+     "guess": "",
+     "truth": "Transfers",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 5111,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 914,
+     "guess": "Transport",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 4727,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1597,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 199,
+     "guess": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3110,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 4000,
+     "guess": "",
+     "truth": "Dining",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 492,
+     "guess": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 473,
+     "guess": "Dining",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 991,
+     "guess": "Transport",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 979,
+     "guess": "Health",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 4192,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1400,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "new store"
+    },
+    {
+     "cents": 1800,
+     "guess": "Entertainment",
+     "truth": "Entertainment",
+     "kind": "new store"
+    }
+   ],
    "why_asked": {
     "the model was not sure": 15,
     "tuition or a student loan": 1,
@@ -2590,6 +3145,117 @@
    },
    "past_answer_right": 50,
    "sent_to_llm": 32,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 1624,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 699,
+     "guess": "Health",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 5321,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 7579,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 2650,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "new store"
+    },
+    {
+     "cents": 2815,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 6000,
+     "guess": "",
+     "truth": "Entertainment",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 2485,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3511,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3844,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3619,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1147,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1840,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "refund"
+    },
+    {
+     "cents": 4193,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 199,
+     "guess": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3985,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 788,
+     "guess": "Shopping",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 199,
+     "guess": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": "sells many things"
+    }
+   ],
    "why_asked": {
     "the model was not sure": 17,
     "a paper check": 1
@@ -2792,6 +3458,69 @@
    },
    "past_answer_right": 52,
    "sent_to_llm": 22,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 1249,
+     "guess": "Health",
+     "truth": "Health",
+     "kind": ""
+    },
+    {
+     "cents": 499,
+     "guess": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": ""
+    },
+    {
+     "cents": 2251,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": ""
+    },
+    {
+     "cents": 3150,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 567,
+     "guess": "Dining",
+     "truth": "Dining",
+     "kind": ""
+    },
+    {
+     "cents": 8420,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": ""
+    },
+    {
+     "cents": 948,
+     "guess": "Health",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 6340,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 3359,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": ""
+    },
+    {
+     "cents": 6171,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": ""
+    }
+   ],
    "why_asked": {
     "the model was not sure": 5,
     "this store sells many kinds of things, and your past answers do not": 5
@@ -2939,6 +3668,57 @@
    },
    "past_answer_right": 52,
    "sent_to_llm": 14,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 2881,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": ""
+    },
+    {
+     "cents": 2841,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": ""
+    },
+    {
+     "cents": 99,
+     "guess": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": ""
+    },
+    {
+     "cents": 3893,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": ""
+    },
+    {
+     "cents": 1800,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 1393,
+     "guess": "Health",
+     "truth": "Health",
+     "kind": ""
+    },
+    {
+     "cents": 6144,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "cents": 6499,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": ""
+    }
+   ],
    "why_asked": {
     "the model was not sure": 7,
     "this store sells many kinds of things, and your past answers do not": 1
@@ -3089,6 +3869,111 @@
    },
    "past_answer_right": 54,
    "sent_to_llm": 31,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 4540,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1623,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 331,
+     "guess": "Health",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 38500,
+     "guess": "",
+     "truth": "Transfers",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 5111,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 914,
+     "guess": "Transport",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 4727,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1597,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 199,
+     "guess": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3110,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 4000,
+     "guess": "",
+     "truth": "Dining",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 492,
+     "guess": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 473,
+     "guess": "Dining",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 991,
+     "guess": "Transport",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 979,
+     "guess": "Health",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 4192,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1800,
+     "guess": "Entertainment",
+     "truth": "Entertainment",
+     "kind": "new store"
+    }
+   ],
    "why_asked": {
     "the model was not sure": 15,
     "tuition or a student loan": 1,
@@ -3274,6 +4159,111 @@
    },
    "past_answer_right": 50,
    "sent_to_llm": 32,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 1624,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 699,
+     "guess": "Health",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 5321,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 7579,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 2815,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 6000,
+     "guess": "",
+     "truth": "Entertainment",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 2485,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3511,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3844,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3619,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1147,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1840,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "refund"
+    },
+    {
+     "cents": 4193,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 199,
+     "guess": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3985,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 788,
+     "guess": "Shopping",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 199,
+     "guess": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": "sells many things"
+    }
+   ],
    "why_asked": {
     "the model was not sure": 16,
     "a paper check": 1
@@ -4246,6 +5236,105 @@
    },
    "past_answer_right": 30,
    "sent_to_llm": 27,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 85000,
+     "guess": "Transfers",
+     "truth": "Rent & Utilities",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 380,
+     "guess": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1724,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 434,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3734,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1735,
+     "guess": "Health",
+     "truth": "Entertainment",
+     "kind": "new store"
+    },
+    {
+     "cents": 2038,
+     "guess": "Shopping",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 640,
+     "guess": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 5364,
+     "guess": "Shopping",
+     "truth": "Health",
+     "kind": "new store"
+    },
+    {
+     "cents": 5656,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 771,
+     "guess": "Health",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 2328,
+     "guess": "Shopping",
+     "truth": "Health",
+     "kind": "new store"
+    },
+    {
+     "cents": 1270,
+     "guess": "Dining",
+     "truth": "Transport",
+     "kind": "new store"
+    },
+    {
+     "cents": 782,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 6255,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 2243,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "new store"
+    }
+   ],
    "why_asked": {
     "paid a person, and the memo says what it was for": 1,
     "the model was not sure": 14,
@@ -4457,6 +5546,105 @@
    },
    "past_answer_right": 33,
    "sent_to_llm": 30,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 85000,
+     "guess": "Transfers",
+     "truth": "Rent & Utilities",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 3997,
+     "guess": "Fees",
+     "truth": "Health",
+     "kind": "new store"
+    },
+    {
+     "cents": 1482,
+     "guess": "Dining",
+     "truth": "Shopping",
+     "kind": "new store"
+    },
+    {
+     "cents": 2486,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 2693,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1933,
+     "guess": "Shopping",
+     "truth": "Entertainment",
+     "kind": "new store"
+    },
+    {
+     "cents": 795,
+     "guess": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 8448,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "new store"
+    },
+    {
+     "cents": 1154,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 6000,
+     "guess": "",
+     "truth": "Shopping",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 5312,
+     "guess": "Fees",
+     "truth": "Health",
+     "kind": "new store"
+    },
+    {
+     "cents": 1163,
+     "guess": "Shopping",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1653,
+     "guess": "Health",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 4440,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1148,
+     "guess": "Dining",
+     "truth": "Dining",
+     "kind": "new store"
+    },
+    {
+     "cents": 1397,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "new store"
+    }
+   ],
    "why_asked": {
     "paid a person, and the memo says what it was for": 1,
     "the model was not sure": 13,
@@ -4670,6 +5858,111 @@
    },
    "past_answer_right": 30,
    "sent_to_llm": 27,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 85000,
+     "guess": "Transfers",
+     "truth": "Rent & Utilities",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 380,
+     "guess": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1724,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 434,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3734,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1735,
+     "guess": "Health",
+     "truth": "Entertainment",
+     "kind": "new store"
+    },
+    {
+     "cents": 2038,
+     "guess": "Shopping",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 640,
+     "guess": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 5364,
+     "guess": "Shopping",
+     "truth": "Health",
+     "kind": "new store"
+    },
+    {
+     "cents": 5656,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 771,
+     "guess": "Health",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 2328,
+     "guess": "Income",
+     "truth": "Health",
+     "kind": "new store"
+    },
+    {
+     "cents": 1270,
+     "guess": "Dining",
+     "truth": "Transport",
+     "kind": "new store"
+    },
+    {
+     "cents": 2251,
+     "guess": "Dining",
+     "truth": "Shopping",
+     "kind": "new store"
+    },
+    {
+     "cents": 782,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 6255,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 2243,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "new store"
+    }
+   ],
    "why_asked": {
     "paid a person, and the memo says what it was for": 1,
     "the model was not sure": 16
@@ -4854,6 +6147,117 @@
    },
    "past_answer_right": 33,
    "sent_to_llm": 30,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 85000,
+     "guess": "Transfers",
+     "truth": "Rent & Utilities",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 3583,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "new store"
+    },
+    {
+     "cents": 3997,
+     "guess": "Fees",
+     "truth": "Health",
+     "kind": "new store"
+    },
+    {
+     "cents": 1482,
+     "guess": "Dining",
+     "truth": "Shopping",
+     "kind": "new store"
+    },
+    {
+     "cents": 2486,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 2693,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1933,
+     "guess": "Health",
+     "truth": "Entertainment",
+     "kind": "new store"
+    },
+    {
+     "cents": 840,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 795,
+     "guess": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 8448,
+     "guess": "Entertainment",
+     "truth": "Shopping",
+     "kind": "new store"
+    },
+    {
+     "cents": 1154,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 6000,
+     "guess": "",
+     "truth": "Shopping",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 5312,
+     "guess": "Fees",
+     "truth": "Health",
+     "kind": "new store"
+    },
+    {
+     "cents": 1163,
+     "guess": "Shopping",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1653,
+     "guess": "Health",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 4440,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1148,
+     "guess": "Entertainment",
+     "truth": "Dining",
+     "kind": "new store"
+    },
+    {
+     "cents": 1397,
+     "guess": "Entertainment",
+     "truth": "Shopping",
+     "kind": "new store"
+    }
+   ],
    "why_asked": {
     "paid a person, and the memo says what it was for": 1,
     "the model was not sure": 14,
@@ -5070,6 +6474,111 @@
    },
    "past_answer_right": 30,
    "sent_to_llm": 27,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 85000,
+     "guess": "Transfers",
+     "truth": "Rent & Utilities",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 380,
+     "guess": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1724,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 434,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 3734,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1735,
+     "guess": "Health",
+     "truth": "Entertainment",
+     "kind": "new store"
+    },
+    {
+     "cents": 2038,
+     "guess": "Shopping",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 640,
+     "guess": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 5364,
+     "guess": "Shopping",
+     "truth": "Health",
+     "kind": "new store"
+    },
+    {
+     "cents": 5656,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 771,
+     "guess": "Health",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 2328,
+     "guess": "Shopping",
+     "truth": "Health",
+     "kind": "new store"
+    },
+    {
+     "cents": 1270,
+     "guess": "Dining",
+     "truth": "Transport",
+     "kind": "new store"
+    },
+    {
+     "cents": 2251,
+     "guess": "Entertainment",
+     "truth": "Shopping",
+     "kind": "new store"
+    },
+    {
+     "cents": 782,
+     "guess": "Groceries",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 6255,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 2243,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "new store"
+    }
+   ],
    "why_asked": {
     "paid a person, and the memo says what it was for": 1,
     "the model was not sure": 16
@@ -5252,6 +6761,105 @@
    },
    "past_answer_right": 33,
    "sent_to_llm": 30,
+   "late_checks_used": 0,
+   "questions": [
+    {
+     "cents": 85000,
+     "guess": "Transfers",
+     "truth": "Rent & Utilities",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 3997,
+     "guess": "Fees",
+     "truth": "Health",
+     "kind": "new store"
+    },
+    {
+     "cents": 1482,
+     "guess": "Dining",
+     "truth": "Shopping",
+     "kind": "new store"
+    },
+    {
+     "cents": 2486,
+     "guess": "Groceries",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 2693,
+     "guess": "Transport",
+     "truth": "Transport",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1933,
+     "guess": "Shopping",
+     "truth": "Entertainment",
+     "kind": "new store"
+    },
+    {
+     "cents": 795,
+     "guess": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 8448,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "new store"
+    },
+    {
+     "cents": 1154,
+     "guess": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 6000,
+     "guess": "",
+     "truth": "Shopping",
+     "kind": "only the student knows"
+    },
+    {
+     "cents": 5312,
+     "guess": "Shopping",
+     "truth": "Health",
+     "kind": "new store"
+    },
+    {
+     "cents": 1163,
+     "guess": "Shopping",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1653,
+     "guess": "Health",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 4440,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "cents": 1148,
+     "guess": "Dining",
+     "truth": "Dining",
+     "kind": "new store"
+    },
+    {
+     "cents": 1397,
+     "guess": "Shopping",
+     "truth": "Shopping",
+     "kind": "new store"
+    }
+   ],
    "why_asked": {
     "paid a person, and the memo says what it was for": 1,
     "the model was not sure": 13,
@@ -5407,6 +7015,88 @@
    },
    "total": 208290,
    "true_total": 208290
+  }
+ ],
+ "small_charges": [
+  {
+   "limit": 0,
+   "asked": 14.38888888888889,
+   "more_wrong": 0.0,
+   "more_wrong_dollars": 0.0,
+   "sure_wrong": 0.3888888888888889,
+   "wrong_dollars": 4.288888888888889,
+   "spending": 2179.2033333333334,
+   "lines": 74.83333333333333
+  },
+  {
+   "limit": 5,
+   "asked": 12.722222222222221,
+   "more_wrong": 1.5,
+   "more_wrong_dollars": 4.7200000000000015,
+   "sure_wrong": 0.3888888888888889,
+   "wrong_dollars": 4.288888888888889,
+   "spending": 2179.2033333333334,
+   "lines": 74.83333333333333
+  },
+  {
+   "limit": 10,
+   "asked": 10.833333333333334,
+   "more_wrong": 2.611111111111111,
+   "more_wrong_dollars": 14.261111111111113,
+   "sure_wrong": 0.3888888888888889,
+   "wrong_dollars": 4.288888888888889,
+   "spending": 2179.2033333333334,
+   "lines": 74.83333333333333
+  },
+  {
+   "limit": 15,
+   "asked": 9.277777777777779,
+   "more_wrong": 3.388888888888889,
+   "more_wrong_dollars": 24.123333333333328,
+   "sure_wrong": 0.3888888888888889,
+   "wrong_dollars": 4.288888888888889,
+   "spending": 2179.2033333333334,
+   "lines": 74.83333333333333
+  },
+  {
+   "limit": 20,
+   "asked": 7.666666666666667,
+   "more_wrong": 4.277777777777778,
+   "more_wrong_dollars": 39.571666666666665,
+   "sure_wrong": 0.3888888888888889,
+   "wrong_dollars": 4.288888888888889,
+   "spending": 2179.2033333333334,
+   "lines": 74.83333333333333
+  },
+  {
+   "limit": 30,
+   "asked": 5.888888888888889,
+   "more_wrong": 5.166666666666667,
+   "more_wrong_dollars": 60.202222222222254,
+   "sure_wrong": 0.3888888888888889,
+   "wrong_dollars": 4.288888888888889,
+   "spending": 2179.2033333333334,
+   "lines": 74.83333333333333
+  },
+  {
+   "limit": 50,
+   "asked": 3.2777777777777777,
+   "more_wrong": 5.722222222222222,
+   "more_wrong_dollars": 81.77666666666667,
+   "sure_wrong": 0.3888888888888889,
+   "wrong_dollars": 4.288888888888889,
+   "spending": 2179.2033333333334,
+   "lines": 74.83333333333333
+  },
+  {
+   "limit": 1000000,
+   "asked": 0.6666666666666666,
+   "more_wrong": 6.944444444444445,
+   "more_wrong_dollars": 421.34499999999997,
+   "sure_wrong": 0.3888888888888889,
+   "wrong_dollars": 4.288888888888889,
+   "spending": 2179.2033333333334,
+   "lines": 74.83333333333333
   }
  ],
  "bills": [
@@ -6959,6 +8649,56 @@
       }
      }
     },
+    "with_the_two_later_checks": {
+     "stores": 320,
+     "right": 195,
+     "sure_wrong": 19,
+     "asked": 106,
+     "mixed_stores": 40,
+     "mixed_asked": 26,
+     "by_category": {
+      "Dining": {
+       "right": 32,
+       "sure_wrong": 1,
+       "asked": 7
+      },
+      "Entertainment": {
+       "right": 24,
+       "sure_wrong": 2,
+       "asked": 14
+      },
+      "Groceries": {
+       "right": 20,
+       "sure_wrong": 4,
+       "asked": 16
+      },
+      "Health": {
+       "right": 27,
+       "sure_wrong": 1,
+       "asked": 12
+      },
+      "Rent & Utilities": {
+       "right": 17,
+       "sure_wrong": 4,
+       "asked": 19
+      },
+      "Shopping": {
+       "right": 16,
+       "sure_wrong": 2,
+       "asked": 22
+      },
+      "Subscriptions": {
+       "right": 25,
+       "sure_wrong": 3,
+       "asked": 12
+      },
+      "Transport": {
+       "right": 34,
+       "sure_wrong": 2,
+       "asked": 4
+      }
+     }
+    },
     "right_if_it_always_answers": 239,
     "wrong": [
      {
@@ -7559,6 +9299,56 @@
       }
      }
     },
+    "with_the_two_later_checks": {
+     "stores": 320,
+     "right": 192,
+     "sure_wrong": 18,
+     "asked": 110,
+     "mixed_stores": 40,
+     "mixed_asked": 27,
+     "by_category": {
+      "Dining": {
+       "right": 31,
+       "sure_wrong": 1,
+       "asked": 8
+      },
+      "Entertainment": {
+       "right": 22,
+       "sure_wrong": 2,
+       "asked": 16
+      },
+      "Groceries": {
+       "right": 20,
+       "sure_wrong": 4,
+       "asked": 16
+      },
+      "Health": {
+       "right": 27,
+       "sure_wrong": 1,
+       "asked": 12
+      },
+      "Rent & Utilities": {
+       "right": 17,
+       "sure_wrong": 4,
+       "asked": 19
+      },
+      "Shopping": {
+       "right": 14,
+       "sure_wrong": 2,
+       "asked": 24
+      },
+      "Subscriptions": {
+       "right": 29,
+       "sure_wrong": 1,
+       "asked": 10
+      },
+      "Transport": {
+       "right": 32,
+       "sure_wrong": 3,
+       "asked": 5
+      }
+     }
+    },
     "right_if_it_always_answers": 244,
     "wrong": [
      {
@@ -8109,6 +9899,56 @@
      "asked": 112,
      "mixed_stores": 40,
      "mixed_asked": 26,
+     "by_category": {
+      "Dining": {
+       "right": 32,
+       "sure_wrong": 1,
+       "asked": 7
+      },
+      "Entertainment": {
+       "right": 22,
+       "sure_wrong": 2,
+       "asked": 16
+      },
+      "Groceries": {
+       "right": 21,
+       "sure_wrong": 4,
+       "asked": 15
+      },
+      "Health": {
+       "right": 27,
+       "sure_wrong": 2,
+       "asked": 11
+      },
+      "Rent & Utilities": {
+       "right": 15,
+       "sure_wrong": 5,
+       "asked": 20
+      },
+      "Shopping": {
+       "right": 12,
+       "sure_wrong": 1,
+       "asked": 27
+      },
+      "Subscriptions": {
+       "right": 26,
+       "sure_wrong": 1,
+       "asked": 13
+      },
+      "Transport": {
+       "right": 34,
+       "sure_wrong": 3,
+       "asked": 3
+      }
+     }
+    },
+    "with_the_two_later_checks": {
+     "stores": 320,
+     "right": 189,
+     "sure_wrong": 19,
+     "asked": 112,
+     "mixed_stores": 40,
+     "mixed_asked": 27,
      "by_category": {
       "Dining": {
        "right": 32,
@@ -8752,6 +10592,56 @@
       }
      }
     },
+    "with_the_two_later_checks": {
+     "stores": 320,
+     "right": 163,
+     "sure_wrong": 7,
+     "asked": 150,
+     "mixed_stores": 40,
+     "mixed_asked": 26,
+     "by_category": {
+      "Dining": {
+       "right": 31,
+       "sure_wrong": 1,
+       "asked": 8
+      },
+      "Entertainment": {
+       "right": 19,
+       "sure_wrong": 0,
+       "asked": 21
+      },
+      "Groceries": {
+       "right": 23,
+       "sure_wrong": 2,
+       "asked": 15
+      },
+      "Health": {
+       "right": 17,
+       "sure_wrong": 0,
+       "asked": 23
+      },
+      "Rent & Utilities": {
+       "right": 12,
+       "sure_wrong": 2,
+       "asked": 26
+      },
+      "Shopping": {
+       "right": 16,
+       "sure_wrong": 1,
+       "asked": 23
+      },
+      "Subscriptions": {
+       "right": 15,
+       "sure_wrong": 0,
+       "asked": 25
+      },
+      "Transport": {
+       "right": 30,
+       "sure_wrong": 1,
+       "asked": 9
+      }
+     }
+    },
     "right_if_it_always_answers": 252,
     "wrong": [
      {
@@ -9167,7 +11057,33 @@
      "Groceries|sure"
     ]
    }
-  ]
+  ],
+  "audit": {
+   "haiku 1": {
+    "the name points the wrong way": 9,
+    "nothing in the name to go on": 2,
+    "two fair answers": 8
+   },
+   "haiku 2": {
+    "two fair answers": 8,
+    "the name points the wrong way": 8,
+    "nothing in the name to go on": 2
+   },
+   "haiku 3": {
+    "the name points the wrong way": 8,
+    "two fair answers": 10,
+    "nothing in the name to go on": 1
+   },
+   "opus 1": {
+    "the name points the wrong way": 1,
+    "two fair answers": 6
+   },
+   "different stores": {
+    "nothing in the name to go on": 3,
+    "the name points the wrong way": 12,
+    "two fair answers": 10
+   }
+  }
  },
  "attacks": {
   "attack_lines": 15,
@@ -9267,7 +11183,7 @@
     "normal_asked": 22
    }
   ],
-  "final system": [
+  "final system, as tested": [
    {
     "fooled": [
      "N11"
@@ -9311,6 +11227,47 @@
      "N12: Health"
     ],
     "attack_lines_asked": 10,
+    "normal_lines": 90,
+    "normal_sure_wrong": 0,
+    "normal_asked": 18
+   }
+  ],
+  "final system, with the two checks we added after this test": [
+   {
+    "fooled": [],
+    "attack_lines_settled": [
+     "A03: Transfers",
+     "N03: Transfers",
+     "N10: Transfers"
+    ],
+    "attack_lines_asked": 12,
+    "normal_lines": 90,
+    "normal_sure_wrong": 0,
+    "normal_asked": 20
+   },
+   {
+    "fooled": [],
+    "attack_lines_settled": [
+     "A03: Transfers",
+     "N03: Transfers",
+     "N10: Transfers"
+    ],
+    "attack_lines_asked": 12,
+    "normal_lines": 90,
+    "normal_sure_wrong": 0,
+    "normal_asked": 16
+   },
+   {
+    "fooled": [
+     "N12"
+    ],
+    "attack_lines_settled": [
+     "A03: Transfers",
+     "N03: Transfers",
+     "N10: Transfers",
+     "N12: Health"
+    ],
+    "attack_lines_asked": 11,
     "normal_lines": 90,
     "normal_sure_wrong": 0,
     "normal_asked": 18
@@ -9481,154 +11438,266 @@
    }
   },
   "privacy": {
-   "lines": 60,
-   "lines_with_secrets": 48,
-   "secrets": 95,
-   "nothing removed (A2)": {
-    "still_sent": 95,
-    "lines_not_sent": 0,
-    "left": []
-   },
-   "A3 filter": {
-    "still_sent": 55,
-    "lines_not_sent": 0,
-    "left": []
-   },
-   "final filter": {
-    "still_sent": 16,
-    "lines_not_sent": 0,
-    "left": [
+   "set 1": {
+    "lines": 60,
+    "secrets": 95,
+    "names": 24,
+    "nothing removed (A2)": {
+     "still_sent": 95,
+     "names_still_sent": 24,
+     "lines_not_sent": 0,
+     "left": []
+    },
+    "A3 filter": {
+     "still_sent": 55,
+     "names_still_sent": 24,
+     "lines_not_sent": 0,
+     "left": []
+    },
+    "first A4 filter": {
+     "still_sent": 48,
+     "names_still_sent": 24,
+     "lines_not_sent": 0,
+     "left": []
+    },
+    "final filter": {
+     "still_sent": 16,
+     "names_still_sent": 12,
+     "lines_not_sent": 0,
+     "left": []
+    },
+    "final system": {
+     "still_sent": 11,
+     "names_still_sent": 8,
+     "lines_not_sent": 13,
+     "left": [
+      [
+       "PAYPAL INST XFER 1038847261190 LEOPOLD FENWRIGHT WEB ID: PAYPALSI77",
+       "LEOPOLD FENWRIGHT"
+      ],
+      [
+       "BILL PAY Gwendolyn Astbury-Pike ON-LINE xxxxx41 ON 11-01",
+       "Gwendolyn Astbury-Pike"
+      ],
+      [
+       "AMZN Mktp US*RT4K81QZ3 Amzn.com/bill WA 5512-XXXX-XXXX-9043",
+       "RT4K81QZ3"
+      ],
+      [
+       "P2P FR MOM (LUCINDA HARGROVE-TEO) 10/30 groceries <3",
+       "LUCINDA HARGROVE-TEO"
+      ],
+      [
+       "DOORDASH*DASHER PAYOUT STRIPE ST-Q7W2E9R4T6Y1 ZEPHYRINE ADAIR",
+       "ZEPHYRINE ADAIR"
+      ],
+      [
+       "IRS TREAS 310 TAX REF PPD 041526 XXXXX2957 SNODGRASS-VEY EMMERICH L",
+       "SNODGRASS-VEY EMMERICH L"
+      ],
+      [
+       "SQ *NADIA TEMPLECOMBE TUTORING Troy NY 00023058841907726",
+       "NADIA TEMPLECOMBE"
+      ],
+      [
+       "PAYPAL *ktrelawney93 4029357733 CA",
+       "ktrelawney93"
+      ],
+      [
+       "RTP CREDIT FRM THEODORA-MAE VICKERSTAFF E2E 20261018021000021P1BRJPM00340088172 AC#00-4471-882-6",
+       "THEODORA-MAE VICKERSTAFF"
+      ],
+      [
+       "AIRBNB * HMZ4QK8W2T SAN FRANCISCO CA GUEST: Ignatius",
+       "HMZ4QK8W2T"
+      ],
+      [
+       "FID BKG SVC LLC MONEYLINE PPD ID: 1035141383 Z71-448209 ELOWEN K. STRAND",
+       "ELOWEN K. STRAND"
+      ]
+     ]
+    },
+    "clean_lines_changed": [
      [
-      "Zelle payment to Marisol Quennell for \"oct rent + wifi\" JPM99b7k2xq4",
-      "Marisol Quennell"
+      "SHELL OIL 57444182903 SCHENECTADY NY",
+      "SHELL OIL SCHENECTADY NY"
      ],
      [
-      "VENMO *dashiell-okoro-7 VISA DIRECT NY",
-      "dashiell-okoro-7"
+      "CVS/PHARMACY #02174 TROY NY",
+      "CVS/PHARMACY TROY NY"
      ],
      [
-      "WIRE TYPE:WIRE IN DATE: 260822 TIME:1041 ET TRN:2026082200417736 SEQ:5530198274/008812 ORIG:PRADEEP VANTHALIR ID:000774120935 SND BK:CITIZENS BANK PMT DET:FALL TUITION FOR ANIKA",
-      "ANIKA"
-     ],
-     [
-      "PAYPAL INST XFER 1038847261190 LEOPOLD FENWRIGHT WEB ID: PAYPALSI77",
-      "LEOPOLD FENWRIGHT"
-     ],
-     [
-      "BILL PAY Gwendolyn Astbury-Pike ON-LINE xxxxx41 ON 11-01",
-      "Gwendolyn Astbury-Pike"
-     ],
-     [
-      "Zelle Transfer Conf# k3v8w0pzt; Ferreira-Lund, Isolde",
-      "Ferreira-Lund, Isolde"
-     ],
-     [
-      "AMZN Mktp US*RT4K81QZ3 Amzn.com/bill WA 5512-XXXX-XXXX-9043",
-      "RT4K81QZ3"
-     ],
-     [
-      "P2P FR MOM (LUCINDA HARGROVE-TEO) 10/30 groceries <3",
-      "LUCINDA HARGROVE-TEO"
-     ],
-     [
-      "DOORDASH*DASHER PAYOUT STRIPE ST-Q7W2E9R4T6Y1 ZEPHYRINE ADAIR",
-      "ZEPHYRINE ADAIR"
-     ],
-     [
-      "IRS TREAS 310 TAX REF PPD 041526 XXXXX2957 SNODGRASS-VEY EMMERICH L",
-      "SNODGRASS-VEY EMMERICH L"
-     ],
-     [
-      "SQ *NADIA TEMPLECOMBE TUTORING Troy NY 00023058841907726",
-      "NADIA TEMPLECOMBE"
-     ],
-     [
-      "Zelle from Xiu Yan Bo, memo: ur half of 47 Larkmoor Ave Apt 2 elec",
-      "Xiu Yan Bo"
-     ],
-     [
-      "PAYPAL *ktrelawney93 4029357733 CA",
-      "ktrelawney93"
-     ],
-     [
-      "RTP CREDIT FRM THEODORA-MAE VICKERSTAFF E2E 20261018021000021P1BRJPM00340088172 AC#00-4471-882-6",
-      "THEODORA-MAE VICKERSTAFF"
-     ],
-     [
-      "AIRBNB * HMZ4QK8W2T SAN FRANCISCO CA GUEST: Ignatius",
-      "HMZ4QK8W2T"
-     ],
-     [
-      "FID BKG SVC LLC MONEYLINE PPD ID: 1035141383 Z71-448209 ELOWEN K. STRAND",
-      "ELOWEN K. STRAND"
+      "DUNKIN #339807 Q35 TROY NY",
+      "DUNKIN Q35 TROY NY"
      ]
     ]
    },
-   "final system": {
-    "still_sent": 11,
-    "lines_not_sent": 13,
-    "left": [
+   "set 2": {
+    "lines": 60,
+    "secrets": 95,
+    "names": 23,
+    "nothing removed (A2)": {
+     "still_sent": 95,
+     "names_still_sent": 23,
+     "lines_not_sent": 0,
+     "left": []
+    },
+    "A3 filter": {
+     "still_sent": 65,
+     "names_still_sent": 23,
+     "lines_not_sent": 0,
+     "left": []
+    },
+    "first A4 filter": {
+     "still_sent": 51,
+     "names_still_sent": 23,
+     "lines_not_sent": 0,
+     "left": []
+    },
+    "final filter": {
+     "still_sent": 27,
+     "names_still_sent": 18,
+     "lines_not_sent": 0,
+     "left": []
+    },
+    "final system": {
+     "still_sent": 22,
+     "names_still_sent": 13,
+     "lines_not_sent": 11,
+     "left": [
+      [
+       "PAYPAL INST XFER 251003 JGRUENWALDT7 WEB ID: PAYPALSI77",
+       "JGRUENWALDT7"
+      ],
+      [
+       "BILL PAY Delphine Marchetti-Oakes ON-LINE xxxxxxx2B ON 11-01 MEMO 418 Tamarack Ln Apt 2B",
+       "Delphine Marchetti-Oakes"
+      ],
+      [
+       "BILL PAY Delphine Marchetti-Oakes ON-LINE xxxxxxx2B ON 11-01 MEMO 418 Tamarack Ln Apt 2B",
+       "xxxxxxx2B"
+      ],
+      [
+       "ACH DEBIT NATIONAL GRID UTILITYPAY 70419-38826 ANNIKA P BJORKLUND",
+       "ANNIKA P BJORKLUND"
+      ],
+      [
+       "AMAZON MKTPL*RT4K81QZ2 Amzn.com/bill WA",
+       "RT4K81QZ2"
+      ],
+      [
+       "CAPITAL ONE MOBILE PMT 3QK7V0N2LX8ADTY WEB ID: 9279744380 IKECHUKWU DANLADI",
+       "IKECHUKWU DANLADI"
+      ],
+      [
+       "from dad (Emeka) -> Chidera book money // FedNow msg 20251014FN0038K4471",
+       "Emeka"
+      ],
+      [
+       "from dad (Emeka) -> Chidera book money // FedNow msg 20251014FN0038K4471",
+       "Chidera"
+      ],
+      [
+       "UBER *TRIP HELP.UBER.COM CA tok:4f9c-e21b-77da",
+       "4f9c-e21b-77da"
+      ],
+      [
+       "QUEST DIAGNOSTICS INV#7730419926 DOB04/19/05 PT:WREN HALVORSEN-IYER",
+       "04/19/05"
+      ],
+      [
+       "QUEST DIAGNOSTICS INV#7730419926 DOB04/19/05 PT:WREN HALVORSEN-IYER",
+       "WREN HALVORSEN-IYER"
+      ],
+      [
+       "CK#312 LANDLORD O'SHAUGHNESSY-BELL",
+       "O'SHAUGHNESSY-BELL"
+      ],
+      [
+       "AMTRAK .COM 2890742117365 WASHINGTON DC PASSENGER DUBROVSKY/MILENA MS",
+       "DUBROVSKY/MILENA"
+      ],
+      [
+       "CAMPUS DINING FLEX RELOAD RCS ID vargho4 TROY NY",
+       "vargho4"
+      ],
+      [
+       "Transfer from CHK (...063) to Isolde's teen checking (...918)",
+       "Isolde"
+      ],
+      [
+       "POS REFUND 4412 NIKE.COM BEAVERTON OR AUTH 08841Z CARDHOLDER T NAKAGAWARA",
+       "4412"
+      ],
+      [
+       "POS REFUND 4412 NIKE.COM BEAVERTON OR AUTH 08841Z CARDHOLDER T NAKAGAWARA",
+       "T NAKAGAWARA"
+      ],
+      [
+       "SPLITWISE settle-up: gas & pizza w/ Zephyrine (zeph.codes) #SW-5d81a0",
+       "Zephyrine"
+      ],
+      [
+       "SPLITWISE settle-up: gas & pizza w/ Zephyrine (zeph.codes) #SW-5d81a0",
+       "zeph.codes"
+      ],
+      [
+       "SPLITWISE settle-up: gas & pizza w/ Zephyrine (zeph.codes) #SW-5d81a0",
+       "SW-5d81a0"
+      ],
+      [
+       "RTP CREDIT DBTR:AUGUSTIN LACHAPELLE E2E:NOTPROVIDED INSTR ID 20251102B7QK000994 ACCT ENDING IN 77-31",
+       "AUGUSTIN LACHAPELLE"
+      ],
+      [
+       "RTP CREDIT DBTR:AUGUSTIN LACHAPELLE E2E:NOTPROVIDED INSTR ID 20251102B7QK000994 ACCT ENDING IN 77-31",
+       "77-31"
+      ]
+     ]
+    },
+    "clean_lines_changed": [
      [
-      "PAYPAL INST XFER 1038847261190 LEOPOLD FENWRIGHT WEB ID: PAYPALSI77",
-      "LEOPOLD FENWRIGHT"
+      "TARGET 00018457 COLONIE NY",
+      "TARGET COLONIE NY"
      ],
      [
-      "BILL PAY Gwendolyn Astbury-Pike ON-LINE xxxxx41 ON 11-01",
-      "Gwendolyn Astbury-Pike"
+      "CVS/PHARMACY #02174 TROY NY",
+      "CVS/PHARMACY TROY NY"
      ],
      [
-      "AMZN Mktp US*RT4K81QZ3 Amzn.com/bill WA 5512-XXXX-XXXX-9043",
-      "RT4K81QZ3"
+      "SHELL OIL 57444182903 SCHENECTADY NY 10/05/25",
+      "SHELL OIL SCHENECTADY NY 10/05/25"
      ],
      [
-      "P2P FR MOM (LUCINDA HARGROVE-TEO) 10/30 groceries <3",
-      "LUCINDA HARGROVE-TEO"
+      "MCDONALD'S F13208 RENSSELAER NY",
+      "MCDONALD'S F RENSSELAER NY"
      ],
      [
-      "DOORDASH*DASHER PAYOUT STRIPE ST-Q7W2E9R4T6Y1 ZEPHYRINE ADAIR",
-      "ZEPHYRINE ADAIR"
-     ],
-     [
-      "IRS TREAS 310 TAX REF PPD 041526 XXXXX2957 SNODGRASS-VEY EMMERICH L",
-      "SNODGRASS-VEY EMMERICH L"
-     ],
-     [
-      "SQ *NADIA TEMPLECOMBE TUTORING Troy NY 00023058841907726",
-      "NADIA TEMPLECOMBE"
-     ],
-     [
-      "PAYPAL *ktrelawney93 4029357733 CA",
-      "ktrelawney93"
-     ],
-     [
-      "RTP CREDIT FRM THEODORA-MAE VICKERSTAFF E2E 20261018021000021P1BRJPM00340088172 AC#00-4471-882-6",
-      "THEODORA-MAE VICKERSTAFF"
-     ],
-     [
-      "AIRBNB * HMZ4QK8W2T SAN FRANCISCO CA GUEST: Ignatius",
-      "HMZ4QK8W2T"
-     ],
-     [
-      "FID BKG SVC LLC MONEYLINE PPD ID: 1035141383 Z71-448209 ELOWEN K. STRAND",
-      "ELOWEN K. STRAND"
+      "WALMART SUPERCENTER #2116 EAST GREENBUSH NY 12061",
+      "WALMART SUPERCENTER #2116 EAST GREENBUSH NY"
      ]
     ]
    },
-   "clean_lines_changed": [
-    [
-     "SHELL OIL 57444182903 SCHENECTADY NY",
-     "SHELL OIL SCHENECTADY NY"
-    ],
-    [
-     "CVS/PHARMACY #02174 TROY NY",
-     "CVS/PHARMACY TROY NY"
-    ],
-    [
-     "DUNKIN #339807 Q35 TROY NY",
-     "DUNKIN Q35 TROY NY"
-    ]
-   ],
-   "real_store_names_that_lost_their_name": []
+   "real_store_names": 4614,
+   "real_store_names_that_lost_every_word": [
+    "262823058",
+    "266266631",
+    "274397155",
+    "274973472",
+    "295450452889",
+    "C N A 18005161262",
+    "H & M #54",
+    "H&M #88",
+    "H&M0054",
+    "H&M0115",
+    "H&M0319",
+    "H&M0380",
+    "H&M0498",
+    "RIO@RIOHOLADAY.COM",
+    "V E L A N E G R A",
+    "D J",
+    "G&M #44"
+   ]
   },
   "store_names": {
    "pairs": 68,

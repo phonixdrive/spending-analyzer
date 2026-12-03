@@ -37,6 +37,11 @@ class Decision:
     suggestion: str = ""
 
 
+# Two checks that we added after the attack test (see experiments/attacks.py). The reasons are kept here so that the experiments
+# can also show the result without them.
+LOOK_ALIKE, SELLER_TRANSFER = "some letters only look like normal letters", "a payment to a seller is not a transfer"
+_OTHER_ALPHABET = re.compile(r"[\u0370-\u03ff\u0400-\u052f]")                              # Greek and Cyrillic
+_SELLER = re.compile(r"\b(SQ|TST|PAYPAL|PP|SP|ETSY|EBAY)\s*\*")
 _REFUND = re.compile(r"\b(REFUND|RETURN|REVERSAL|CHARGEBACK|(PURCHASE|MERCHANT|DISPUTE) CREDIT)\b")
 
 
@@ -156,6 +161,10 @@ def check_answer(charge, answer, history, rule=two_match_rule):
         return ask("the model was not sure", category)
     text, store = tidy(charge.text), store_key(charge.text)
     past = [p for p in history if p.store == store]
+    if _OTHER_ALPHABET.search(charge.text):
+        return ask(LOOK_ALIKE, category)
+    if category == "Transfers" and _SELLER.search(text):
+        return ask(SELLER_TRANSFER, category)
     if charge.cents < 0 and category == "Income":
         return ask("money going out cannot be income")
     refund = bool(_REFUND.search(text))
