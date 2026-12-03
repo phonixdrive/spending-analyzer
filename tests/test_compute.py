@@ -1,7 +1,7 @@
 from spending_analyzer.compute import choose_records, find_bills, totals
 from spending_analyzer.explain import build_prompt, data_block, explain, made_up_amounts
 from spending_analyzer.importer import Charge
-from spending_analyzer.llm import live_model
+from spending_analyzer.llm import NoSavedReply, live_model
 from spending_analyzer.pipeline import analyze
 
 
@@ -49,6 +49,9 @@ def test_summary_with_a_made_up_number_is_replaced():
     assert made_up_amounts("You asked about $150.", data, "Can you say $150?") == []
     assert explain("2026-09", REPORT, lambda p: "You spent $2,053.54.") == ("You spent $2,053.54.", "model")
     assert explain("2026-09", REPORT, lambda p: "You spent $9.99.")[1] == "code"
+    def nothing_saved(prompt):
+        raise NoSavedReply("none")
+    assert explain("2026-09", REPORT, nothing_saved)[1] == "code"
     assert "THE STUDENT ASKS" in build_prompt(data, "hi") and "THE STUDENT ASKS" not in build_prompt(data)
 
 
@@ -83,7 +86,7 @@ def test_live_model_reads_text_and_drops_cut_off_replies():
 
 
 def test_saved_replies_are_found_by_prompt(tmp_path):
-    from spending_analyzer.llm import NoSavedReply, prompt_id, saved_replies
+    from spending_analyzer.llm import prompt_id, saved_replies
     (tmp_path / "replies").mkdir()
     (tmp_path / "replies" / "a1.txt").write_text("1 | Dining | sure")
     (tmp_path / "run_log.csv").write_text(f"run,prompt_id\na1,{prompt_id('hello')}\n")

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spending Analyzer</title>
+<meta name="description" content="Sorts one month of a bank statement with code, a language model and your own answers. CSCI 4150 final project.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Spending Analyzer</h1>
+    <p>Code does the math, a language model reads the store names that code cannot settle, and you answer the rest.</p>
+  </div>
+  <nav class="tabs" aria-label="Statement">
+    <button type="button" data-sample="a">Student A</button>
+    <button type="button" data-sample="b">Student B</button>
+    <button type="button" data-sample="own">Your own file</button>
+  </nav>
+</header>
+
+<main>
+  <section class="panel open-file" id="own" hidden>
+    <h2>Open a bank export</h2>
+    <p>Pick a CSV file that you downloaded from your bank. It is read on this computer and never sent anywhere. The language model is off here, so you will get a question for every new store. Your answers are gone when you close the page.</p>
+    <p><input type="file" id="file" accept=".csv,text/csv" aria-label="CSV file"> <select id="month" hidden aria-label="Month"></select></p>
+    <p class="error" id="error" role="alert"></p>
+  </section>
+
+  <section class="panel statement" id="statement" aria-label="Charges">
+    <div class="statement-head">
+      <h2 id="title"></h2>
+      <div class="filters" id="filters" role="group" aria-label="Show"></div>
+    </div>
+    <ol id="rows"></ol>
+  </section>
+
+  <div class="side" id="side">
+    <section class="panel ask" id="ask" aria-live="polite"></section>
+    <section class="panel month" id="totals"></section>
+    <details class="panel saw" id="saw"><summary>What the language model saw</summary><div id="saw-body"></div></details>
+  </div>
+</main>
+
+<footer>
+  <p>Final project for CSCI 4150 at RPI. The students are made up. The answers of the model are saved from our tests with Claude Haiku 5.5, so this page does not call a model. <a href="https://github.com/phonixdrive/spending-analyzer">Code and data</a></p>
+</footer>
+<script src="rules.js"></script>
+<script src="samples.js"></script>
+<script src="pipeline.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

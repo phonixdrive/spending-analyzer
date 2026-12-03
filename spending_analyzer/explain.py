@@ -4,6 +4,7 @@ every dollar amount it writes is one that it was given."""
 import re
 
 from .categorize import dollars
+from .llm import NoSavedReply
 
 PROMPT = """You explain one month of a student's own spending in a budgeting app. The app already worked out every number below. Write under 120 words in plain language, and end with one suggestion for next month.
 
@@ -70,7 +71,10 @@ def explain(month, report, ask_model, question=""):
     """Returns (summary, who wrote it)."""
     if ask_model:
         data = data_block(month, report)
-        summary = ask_model(build_prompt(data, question)).strip()
+        try:
+            summary = ask_model(build_prompt(data, question)).strip()
+        except NoSavedReply:
+            summary = ""
         if summary and not made_up_amounts(summary, data, question):
             return summary, "model"
     return plain_summary(month, report), "code"

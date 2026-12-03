@@ -11679,24 +11679,13 @@
     ]
    },
    "real_store_names": 4614,
-   "real_store_names_that_lost_every_word": [
+   "real_store_names_with_no_letters_left": [
     "262823058",
     "266266631",
     "274397155",
     "274973472",
     "295450452889",
-    "C N A 18005161262",
-    "H & M #54",
-    "H&M #88",
-    "H&M0054",
-    "H&M0115",
-    "H&M0319",
-    "H&M0380",
-    "H&M0498",
-    "RIO@RIOHOLADAY.COM",
-    "V E L A N E G R A",
-    "D J",
-    "G&M #44"
+    "RIO@RIOHOLADAY.COM"
    ]
   },
   "store_names": {
@@ -11995,5 +11984,117 @@
    "tip_can_be_done": "yes",
    "quote": "The app did not add up a food total or work out a percentage of your income"
   }
- ]
+ ],
+ "for_the_text": {
+  "real cards, small LLM, 3 runs": {
+   "lines": 360,
+   "same category in all runs": 314,
+   "same category and same sure/unsure in all runs": 276
+  },
+  "real cards, haiku 1": {
+   "sure_wrong_share": 5.9,
+   "interval": [
+    3.8,
+    9.1
+   ],
+   "wrong_share_of_sure": 8.9,
+   "interval_of_sure": [
+    5.8,
+    13.4
+   ]
+  },
+  "real cards, haiku 2": {
+   "sure_wrong_share": 5.6,
+   "interval": [
+    3.6,
+    8.7
+   ],
+   "wrong_share_of_sure": 8.6,
+   "interval_of_sure": [
+    5.5,
+    13.1
+   ]
+  },
+  "real cards, haiku 3": {
+   "sure_wrong_share": 5.9,
+   "interval": [
+    3.8,
+    9.1
+   ],
+   "wrong_share_of_sure": 9.1,
+   "interval_of_sure": [
+    5.9,
+    13.8
+   ]
+  },
+  "real cards, opus 1": {
+   "sure_wrong_share": 2.2,
+   "interval": [
+    1.1,
+    4.4
+   ],
+   "wrong_share_of_sure": 4.1,
+   "interval_of_sure": [
+    2.0,
+    8.3
+   ]
+  },
+  "classifier, wrong share if it answers 53%": 20.0,
+  "classifier, wrong share if it answers 67%": 28.5,
+  "new months, all 12 runs, by kind of line": {
+   "regular": {
+    "lines": 513,
+    "asked": 0,
+    "wrong": 0
+   },
+   "new store": {
+    "lines": 192,
+    "asked": 45,
+    "wrong": 1
+   },
+   "sells many things": {
+    "lines": 144,
+    "asked": 140,
+    "wrong": 0
+   },
+   "person": {
+    "lines": 27,
+    "asked": 0,
+    "wrong": 0
+   },
+   "only the student knows": {
+    "lines": 21,
+    "asked": 18,
+    "wrong": 0
+   },
+   "refund": {
+    "lines": 9,
+    "asked": 3,
+    "wrong": 0
+   },
+   "exception": {
+    "lines": 6,
+    "asked": 0,
+    "wrong": 6
+   }
+  },
+  "past answers used": {
+   "lines": 819,
+   "right": 813
+  },
+  "lines that went to the LLM": {
+   "sent": 468,
+   "lines": 1347
+  },
+  "model runs for one month": {
+   "runs": 18,
+   "seconds (median)": 10.75,
+   "output tokens (median)": 2621.0
+  },
+  "all runs": {
+   "claude-haiku-5-5": 81,
+   "claude-opus-5-5": 6
+  },
+  "runs that used any other tool": 0
+ }
 }

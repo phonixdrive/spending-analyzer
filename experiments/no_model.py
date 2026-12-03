@@ -86,7 +86,7 @@ def privacy():
         o["clean_lines_changed"] = [(t, hide_private(t)) for t in clean if hide_private(t) != re.sub(r"\s+", " ", t)]
     real = [r["text"] for r in read_csv("data/real_cards/test.csv") + read_csv("data/real_cards/other_stores.csv")]
     out["real_store_names"] = len(real)
-    out["real_store_names_that_lost_every_word"] = [t for t in real if not re.search(r"[A-Za-z]{2}", hide_private(t))]
+    out["real_store_names_with_no_letters_left"] = [t for t in real if not re.search(r"[A-Za-z]", hide_private(t))]
     return out
 
 
