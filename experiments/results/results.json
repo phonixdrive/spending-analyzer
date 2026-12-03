@@ -12078,6 +12078,16 @@
     "wrong": 6
    }
   },
+  "new stores with invented names": {
+   "lines": 96,
+   "asked": 6,
+   "wrong": 0
+  },
+  "new stores with real names": {
+   "lines": 96,
+   "asked": 39,
+   "wrong": 1
+  },
   "past answers used": {
    "lines": 819,
    "right": 813

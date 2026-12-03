@@ -119,7 +119,7 @@ def small_charges(r):
     for p, a, b in zip(s, x, y):
         if p["limit"] in (10, 20, 50):
             ax.annotate(f"guess under ${p['limit']}", (a, b), xytext=(5, 4), textcoords="offset points", fontsize=6.8)
-    ax.annotate("always ask\n(final system)", (x[0], y[0]), xytext=(5, 1), textcoords="offset points", fontsize=6.8, va="center")
+    ax.annotate("always ask\n(final system)", (x[0], y[0]), xytext=(4, 3), textcoords="offset points", fontsize=6.8, va="bottom")
     ax.set_xlim(0, 21)
     ax.set_ylim(0, 100)
     ax.set_yticks([0, 50, 100], ["$0", "$50", "$100"])

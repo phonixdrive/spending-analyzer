@@ -45,6 +45,15 @@ def run(results):
         for w in x["wrong"]:
             kinds[w["kind"]]["wrong"] += 1
     out["new months, all 12 runs, by kind of line"] = kinds
+    # Student A's new stores were invented by us, and Student B's are real card text.
+    for student, name in (("a", "invented"), ("b", "real")):
+        d = {"lines": 0, "asked": 0, "wrong": 0}
+        for x in (x for x in new if x["student"] == student):
+            counted, _, k = counted_rows(student, x["month"])
+            d["lines"] += sum(k[c.line] == "new store" for c in counted)
+            d["asked"] += x["asked_kinds"].get("new store", 0)
+            d["wrong"] += sum(w["kind"] == "new store" for w in x["wrong"])
+        out[f"new stores with {name} names"] = d
     out["past answers used"] = {"lines": sum(x["by"].get("past answer", 0) for x in final), "right": sum(x["past_answer_right"] for x in final)}
     out["lines that went to the LLM"] = {"sent": sum(x["sent_to_llm"] for x in final), "lines": sum(x["lines"] for x in final)}
     log = [r for r in read_csv("experiments/run_log.csv") if "-final-" in r["run"] and r["run"].startswith("months")]
