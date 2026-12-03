@@ -21,7 +21,7 @@ CATEGORIES = list(DEFINITIONS)
 SPENDING = [c for c in CATEGORIES if c not in ("Income", "Transfers")]
 
 # Stores that sell many kinds of things. The name alone can never tell what was bought there.
-MIXED_STORES = ("TARGET", "WALMART", "COSTCO", "SAMS CLUB", "SAM'S CLUB", "BJS", "BJ'S", "MEIJER", "FRED MEYER",
+MIXED_STORES = ("TARGET", "WALMART", "COSTCO", "SAMS CLUB", "BJS WHOLESALE", "MEIJER", "FRED MEYER",
                 "CVS", "WALGREENS", "RITE AID", "DUANE READE", "DOLLAR TREE", "DOLLAR GENERAL", "FAMILY DOLLAR",
                 "FIVE BELOW", "BIG LOTS", "7-ELEVEN", "WAWA", "SHEETZ", "QUIKTRIP", "CUMBERLAND FARMS",
                 "STEWARTS SHOP", "SPEEDWAY", "APPLE.COM/BILL")
