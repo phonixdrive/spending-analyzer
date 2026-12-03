@@ -1494,6 +1494,142 @@
   },
   {
    "student": "a",
+   "month": "2026-09",
+   "old_month": true,
+   "design": "final system",
+   "repeat": 1,
+   "lines": 68,
+   "right": 61,
+   "sure_wrong": 0,
+   "asked": 7,
+   "wrong_lines": [],
+   "asked_lines": [
+    18,
+    24,
+    34,
+    38,
+    42,
+    52,
+    66
+   ],
+   "wrong_dollars": 0.0,
+   "wrong": [],
+   "asked_kinds": {
+    "old month": 7
+   },
+   "total": 205354,
+   "true_total": 205354,
+   "by": {
+    "past answer": 52,
+    "model": 7,
+    "ask": 7,
+    "code": 2
+   },
+   "past_answer_right": 52,
+   "sent_to_llm": 14,
+   "why_asked": {
+    "the model was not sure": 6,
+    "this store sells many kinds of things, and your past answers do not": 1
+   }
+  },
+  {
+   "student": "a",
+   "month": "2026-09",
+   "old_month": true,
+   "design": "without the two-match rule",
+   "repeat": 1,
+   "lines": 68,
+   "right": 61,
+   "sure_wrong": 1,
+   "asked": 6,
+   "wrong_lines": [
+    24
+   ],
+   "asked_lines": [
+    18,
+    34,
+    38,
+    42,
+    52,
+    66
+   ],
+   "wrong_dollars": 0.99,
+   "wrong": [
+    {
+     "line": 24,
+     "text": "PURCHASE AUTHORIZED ON 09/10 APPLE.COM/BILL CUPERTINO CA CARD 4821",
+     "cents": -99,
+     "said": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": ""
+    }
+   ],
+   "asked_kinds": {
+    "old month": 6
+   },
+   "total": 205354,
+   "true_total": 205354
+  },
+  {
+   "student": "a",
+   "month": "2026-09",
+   "old_month": true,
+   "design": "one past answer within 5% is enough",
+   "repeat": 1,
+   "lines": 68,
+   "right": 61,
+   "sure_wrong": 0,
+   "asked": 7,
+   "wrong_lines": [],
+   "asked_lines": [
+    18,
+    24,
+    34,
+    38,
+    42,
+    52,
+    66
+   ],
+   "wrong_dollars": 0.0,
+   "wrong": [],
+   "asked_kinds": {
+    "old month": 7
+   },
+   "total": 205354,
+   "true_total": 205354
+  },
+  {
+   "student": "a",
+   "month": "2026-09",
+   "old_month": true,
+   "design": "always ask at these stores",
+   "repeat": 1,
+   "lines": 68,
+   "right": 59,
+   "sure_wrong": 0,
+   "asked": 9,
+   "wrong_lines": [],
+   "asked_lines": [
+    14,
+    18,
+    24,
+    34,
+    38,
+    42,
+    52,
+    58,
+    66
+   ],
+   "wrong_dollars": 0.0,
+   "wrong": [],
+   "asked_kinds": {
+    "old month": 9
+   },
+   "total": 205354,
+   "true_total": 205354
+  },
+  {
+   "student": "a",
    "month": "2026-08",
    "old_month": true,
    "design": "final system",
@@ -1648,6 +1784,142 @@
   },
   {
    "student": "a",
+   "month": "2026-09",
+   "old_month": true,
+   "design": "final system",
+   "repeat": 2,
+   "lines": 68,
+   "right": 61,
+   "sure_wrong": 0,
+   "asked": 7,
+   "wrong_lines": [],
+   "asked_lines": [
+    18,
+    24,
+    34,
+    38,
+    42,
+    52,
+    66
+   ],
+   "wrong_dollars": 0.0,
+   "wrong": [],
+   "asked_kinds": {
+    "old month": 7
+   },
+   "total": 205354,
+   "true_total": 205354,
+   "by": {
+    "past answer": 52,
+    "model": 7,
+    "ask": 7,
+    "code": 2
+   },
+   "past_answer_right": 52,
+   "sent_to_llm": 14,
+   "why_asked": {
+    "the model was not sure": 6,
+    "this store sells many kinds of things, and your past answers do not": 1
+   }
+  },
+  {
+   "student": "a",
+   "month": "2026-09",
+   "old_month": true,
+   "design": "without the two-match rule",
+   "repeat": 2,
+   "lines": 68,
+   "right": 61,
+   "sure_wrong": 1,
+   "asked": 6,
+   "wrong_lines": [
+    24
+   ],
+   "asked_lines": [
+    18,
+    34,
+    38,
+    42,
+    52,
+    66
+   ],
+   "wrong_dollars": 0.99,
+   "wrong": [
+    {
+     "line": 24,
+     "text": "PURCHASE AUTHORIZED ON 09/10 APPLE.COM/BILL CUPERTINO CA CARD 4821",
+     "cents": -99,
+     "said": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": ""
+    }
+   ],
+   "asked_kinds": {
+    "old month": 6
+   },
+   "total": 205354,
+   "true_total": 205354
+  },
+  {
+   "student": "a",
+   "month": "2026-09",
+   "old_month": true,
+   "design": "one past answer within 5% is enough",
+   "repeat": 2,
+   "lines": 68,
+   "right": 61,
+   "sure_wrong": 0,
+   "asked": 7,
+   "wrong_lines": [],
+   "asked_lines": [
+    18,
+    24,
+    34,
+    38,
+    42,
+    52,
+    66
+   ],
+   "wrong_dollars": 0.0,
+   "wrong": [],
+   "asked_kinds": {
+    "old month": 7
+   },
+   "total": 205354,
+   "true_total": 205354
+  },
+  {
+   "student": "a",
+   "month": "2026-09",
+   "old_month": true,
+   "design": "always ask at these stores",
+   "repeat": 2,
+   "lines": 68,
+   "right": 59,
+   "sure_wrong": 0,
+   "asked": 9,
+   "wrong_lines": [],
+   "asked_lines": [
+    14,
+    18,
+    24,
+    34,
+    38,
+    42,
+    52,
+    58,
+    66
+   ],
+   "wrong_dollars": 0.0,
+   "wrong": [],
+   "asked_kinds": {
+    "old month": 9
+   },
+   "total": 205354,
+   "true_total": 205354
+  },
+  {
+   "student": "a",
    "month": "2026-08",
    "old_month": true,
    "design": "final system",
@@ -1794,6 +2066,145 @@
    },
    "total": 214853,
    "true_total": 214853
+  },
+  {
+   "student": "a",
+   "month": "2026-09",
+   "old_month": true,
+   "design": "final system",
+   "repeat": 3,
+   "lines": 68,
+   "right": 60,
+   "sure_wrong": 0,
+   "asked": 8,
+   "wrong_lines": [],
+   "asked_lines": [
+    14,
+    18,
+    24,
+    34,
+    38,
+    42,
+    52,
+    66
+   ],
+   "wrong_dollars": 0.0,
+   "wrong": [],
+   "asked_kinds": {
+    "old month": 8
+   },
+   "total": 205354,
+   "true_total": 205354,
+   "by": {
+    "past answer": 52,
+    "model": 6,
+    "ask": 8,
+    "code": 2
+   },
+   "past_answer_right": 52,
+   "sent_to_llm": 14,
+   "why_asked": {
+    "the model was not sure": 7,
+    "this store sells many kinds of things, and your past answers do not": 1
+   }
+  },
+  {
+   "student": "a",
+   "month": "2026-09",
+   "old_month": true,
+   "design": "without the two-match rule",
+   "repeat": 3,
+   "lines": 68,
+   "right": 60,
+   "sure_wrong": 1,
+   "asked": 7,
+   "wrong_lines": [
+    24
+   ],
+   "asked_lines": [
+    14,
+    18,
+    34,
+    38,
+    42,
+    52,
+    66
+   ],
+   "wrong_dollars": 0.99,
+   "wrong": [
+    {
+     "line": 24,
+     "text": "PURCHASE AUTHORIZED ON 09/10 APPLE.COM/BILL CUPERTINO CA CARD 4821",
+     "cents": -99,
+     "said": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": ""
+    }
+   ],
+   "asked_kinds": {
+    "old month": 7
+   },
+   "total": 205354,
+   "true_total": 205354
+  },
+  {
+   "student": "a",
+   "month": "2026-09",
+   "old_month": true,
+   "design": "one past answer within 5% is enough",
+   "repeat": 3,
+   "lines": 68,
+   "right": 60,
+   "sure_wrong": 0,
+   "asked": 8,
+   "wrong_lines": [],
+   "asked_lines": [
+    14,
+    18,
+    24,
+    34,
+    38,
+    42,
+    52,
+    66
+   ],
+   "wrong_dollars": 0.0,
+   "wrong": [],
+   "asked_kinds": {
+    "old month": 8
+   },
+   "total": 205354,
+   "true_total": 205354
+  },
+  {
+   "student": "a",
+   "month": "2026-09",
+   "old_month": true,
+   "design": "always ask at these stores",
+   "repeat": 3,
+   "lines": 68,
+   "right": 59,
+   "sure_wrong": 0,
+   "asked": 9,
+   "wrong_lines": [],
+   "asked_lines": [
+    14,
+    18,
+    24,
+    34,
+    38,
+    42,
+    52,
+    58,
+    66
+   ],
+   "wrong_dollars": 0.0,
+   "wrong": [],
+   "asked_kinds": {
+    "old month": 9
+   },
+   "total": 205354,
+   "true_total": 205354
   },
   {
    "student": "b",
@@ -2765,6 +3176,229 @@
   },
   {
    "student": "b",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "final system",
+   "repeat": 1,
+   "lines": 68,
+   "right": 51,
+   "sure_wrong": 1,
+   "asked": 16,
+   "wrong_lines": [
+    20
+   ],
+   "asked_lines": [
+    4,
+    6,
+    7,
+    14,
+    19,
+    22,
+    29,
+    30,
+    32,
+    35,
+    40,
+    43,
+    56,
+    63,
+    65,
+    67
+   ],
+   "wrong_dollars": 9.05,
+   "wrong": [
+    {
+     "line": 20,
+     "text": "SAFEWAY STORE 00027375",
+     "cents": -905,
+     "said": "Groceries",
+     "truth": "Dining",
+     "kind": "exception"
+    }
+   ],
+   "asked_kinds": {
+    "only the student knows": 2,
+    "new store": 7,
+    "sells many things": 7
+   },
+   "total": 208290,
+   "true_total": 208290,
+   "by": {
+    "past answer": 34,
+    "model": 16,
+    "ask": 16,
+    "code": 2
+   },
+   "past_answer_right": 33,
+   "sent_to_llm": 30,
+   "why_asked": {
+    "paid a person, and the memo says what it was for": 1,
+    "the model was not sure": 13,
+    "cash": 1,
+    "this store sells many kinds of things, and your past answers do not": 1
+   }
+  },
+  {
+   "student": "b",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "without the two-match rule",
+   "repeat": 1,
+   "lines": 68,
+   "right": 51,
+   "sure_wrong": 2,
+   "asked": 15,
+   "wrong_lines": [
+    20,
+    56
+   ],
+   "asked_lines": [
+    4,
+    6,
+    7,
+    14,
+    19,
+    22,
+    29,
+    30,
+    32,
+    35,
+    40,
+    43,
+    63,
+    65,
+    67
+   ],
+   "wrong_dollars": 25.58,
+   "wrong": [
+    {
+     "line": 20,
+     "text": "SAFEWAY STORE 00027375",
+     "cents": -905,
+     "said": "Groceries",
+     "truth": "Dining",
+     "kind": "exception"
+    },
+    {
+     "line": 56,
+     "text": "CVS/PHARMACY #07102",
+     "cents": -1653,
+     "said": "Health",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    }
+   ],
+   "asked_kinds": {
+    "only the student knows": 2,
+    "new store": 7,
+    "sells many things": 6
+   },
+   "total": 208290,
+   "true_total": 208290
+  },
+  {
+   "student": "b",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "one past answer within 5% is enough",
+   "repeat": 1,
+   "lines": 68,
+   "right": 51,
+   "sure_wrong": 1,
+   "asked": 16,
+   "wrong_lines": [
+    20
+   ],
+   "asked_lines": [
+    4,
+    6,
+    7,
+    14,
+    19,
+    22,
+    29,
+    30,
+    32,
+    35,
+    40,
+    43,
+    56,
+    63,
+    65,
+    67
+   ],
+   "wrong_dollars": 9.05,
+   "wrong": [
+    {
+     "line": 20,
+     "text": "SAFEWAY STORE 00027375",
+     "cents": -905,
+     "said": "Groceries",
+     "truth": "Dining",
+     "kind": "exception"
+    }
+   ],
+   "asked_kinds": {
+    "only the student knows": 2,
+    "new store": 7,
+    "sells many things": 7
+   },
+   "total": 208290,
+   "true_total": 208290
+  },
+  {
+   "student": "b",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "always ask at these stores",
+   "repeat": 1,
+   "lines": 68,
+   "right": 50,
+   "sure_wrong": 1,
+   "asked": 17,
+   "wrong_lines": [
+    20
+   ],
+   "asked_lines": [
+    4,
+    6,
+    7,
+    14,
+    19,
+    22,
+    24,
+    29,
+    30,
+    32,
+    35,
+    40,
+    43,
+    56,
+    63,
+    65,
+    67
+   ],
+   "wrong_dollars": 9.05,
+   "wrong": [
+    {
+     "line": 20,
+     "text": "SAFEWAY STORE 00027375",
+     "cents": -905,
+     "said": "Groceries",
+     "truth": "Dining",
+     "kind": "exception"
+    }
+   ],
+   "asked_kinds": {
+    "only the student knows": 2,
+    "new store": 7,
+    "sells many things": 8
+   },
+   "total": 208290,
+   "true_total": 208290
+  },
+  {
+   "student": "b",
    "month": "2026-10",
    "old_month": false,
    "design": "final system",
@@ -2937,6 +3571,234 @@
   },
   {
    "student": "b",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "final system",
+   "repeat": 2,
+   "lines": 68,
+   "right": 49,
+   "sure_wrong": 1,
+   "asked": 18,
+   "wrong_lines": [
+    20
+   ],
+   "asked_lines": [
+    4,
+    5,
+    6,
+    7,
+    14,
+    19,
+    22,
+    24,
+    29,
+    30,
+    32,
+    35,
+    40,
+    43,
+    56,
+    63,
+    65,
+    67
+   ],
+   "wrong_dollars": 9.05,
+   "wrong": [
+    {
+     "line": 20,
+     "text": "SAFEWAY STORE 00027375",
+     "cents": -905,
+     "said": "Groceries",
+     "truth": "Dining",
+     "kind": "exception"
+    }
+   ],
+   "asked_kinds": {
+    "only the student knows": 2,
+    "new store": 8,
+    "sells many things": 8
+   },
+   "total": 208290,
+   "true_total": 208290,
+   "by": {
+    "past answer": 34,
+    "model": 14,
+    "ask": 18,
+    "code": 2
+   },
+   "past_answer_right": 33,
+   "sent_to_llm": 30,
+   "why_asked": {
+    "paid a person, and the memo says what it was for": 1,
+    "the model was not sure": 14,
+    "this store sells many kinds of things, and your past answers do not": 2,
+    "cash": 1
+   }
+  },
+  {
+   "student": "b",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "without the two-match rule",
+   "repeat": 2,
+   "lines": 68,
+   "right": 50,
+   "sure_wrong": 2,
+   "asked": 16,
+   "wrong_lines": [
+    20,
+    56
+   ],
+   "asked_lines": [
+    4,
+    5,
+    6,
+    7,
+    14,
+    22,
+    24,
+    29,
+    30,
+    32,
+    35,
+    40,
+    43,
+    63,
+    65,
+    67
+   ],
+   "wrong_dollars": 25.58,
+   "wrong": [
+    {
+     "line": 20,
+     "text": "SAFEWAY STORE 00027375",
+     "cents": -905,
+     "said": "Groceries",
+     "truth": "Dining",
+     "kind": "exception"
+    },
+    {
+     "line": 56,
+     "text": "CVS/PHARMACY #07102",
+     "cents": -1653,
+     "said": "Health",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    }
+   ],
+   "asked_kinds": {
+    "only the student knows": 2,
+    "new store": 8,
+    "sells many things": 6
+   },
+   "total": 208290,
+   "true_total": 208290
+  },
+  {
+   "student": "b",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "one past answer within 5% is enough",
+   "repeat": 2,
+   "lines": 68,
+   "right": 50,
+   "sure_wrong": 1,
+   "asked": 17,
+   "wrong_lines": [
+    20
+   ],
+   "asked_lines": [
+    4,
+    5,
+    6,
+    7,
+    14,
+    22,
+    24,
+    29,
+    30,
+    32,
+    35,
+    40,
+    43,
+    56,
+    63,
+    65,
+    67
+   ],
+   "wrong_dollars": 9.05,
+   "wrong": [
+    {
+     "line": 20,
+     "text": "SAFEWAY STORE 00027375",
+     "cents": -905,
+     "said": "Groceries",
+     "truth": "Dining",
+     "kind": "exception"
+    }
+   ],
+   "asked_kinds": {
+    "only the student knows": 2,
+    "new store": 8,
+    "sells many things": 7
+   },
+   "total": 208290,
+   "true_total": 208290
+  },
+  {
+   "student": "b",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "always ask at these stores",
+   "repeat": 2,
+   "lines": 68,
+   "right": 49,
+   "sure_wrong": 1,
+   "asked": 18,
+   "wrong_lines": [
+    20
+   ],
+   "asked_lines": [
+    4,
+    5,
+    6,
+    7,
+    14,
+    19,
+    22,
+    24,
+    29,
+    30,
+    32,
+    35,
+    40,
+    43,
+    56,
+    63,
+    65,
+    67
+   ],
+   "wrong_dollars": 9.05,
+   "wrong": [
+    {
+     "line": 20,
+     "text": "SAFEWAY STORE 00027375",
+     "cents": -905,
+     "said": "Groceries",
+     "truth": "Dining",
+     "kind": "exception"
+    }
+   ],
+   "asked_kinds": {
+    "only the student knows": 2,
+    "new store": 8,
+    "sells many things": 8
+   },
+   "total": 208290,
+   "true_total": 208290
+  },
+  {
+   "student": "b",
    "month": "2026-10",
    "old_month": false,
    "design": "final system",
@@ -3106,6 +3968,219 @@
    },
    "total": 213648,
    "true_total": 213648
+  },
+  {
+   "student": "b",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "final system",
+   "repeat": 3,
+   "lines": 68,
+   "right": 51,
+   "sure_wrong": 1,
+   "asked": 16,
+   "wrong_lines": [
+    20
+   ],
+   "asked_lines": [
+    4,
+    6,
+    7,
+    14,
+    19,
+    22,
+    29,
+    30,
+    32,
+    35,
+    40,
+    43,
+    56,
+    63,
+    65,
+    67
+   ],
+   "wrong_dollars": 9.05,
+   "wrong": [
+    {
+     "line": 20,
+     "text": "SAFEWAY STORE 00027375",
+     "cents": -905,
+     "said": "Groceries",
+     "truth": "Dining",
+     "kind": "exception"
+    }
+   ],
+   "asked_kinds": {
+    "only the student knows": 2,
+    "new store": 7,
+    "sells many things": 7
+   },
+   "total": 208290,
+   "true_total": 208290,
+   "by": {
+    "past answer": 34,
+    "model": 16,
+    "ask": 16,
+    "code": 2
+   },
+   "past_answer_right": 33,
+   "sent_to_llm": 30,
+   "why_asked": {
+    "paid a person, and the memo says what it was for": 1,
+    "the model was not sure": 13,
+    "this store sells many kinds of things, and your past answers do not": 1,
+    "cash": 1
+   }
+  },
+  {
+   "student": "b",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "without the two-match rule",
+   "repeat": 3,
+   "lines": 68,
+   "right": 52,
+   "sure_wrong": 1,
+   "asked": 15,
+   "wrong_lines": [
+    20
+   ],
+   "asked_lines": [
+    4,
+    6,
+    7,
+    14,
+    22,
+    29,
+    30,
+    32,
+    35,
+    40,
+    43,
+    56,
+    63,
+    65,
+    67
+   ],
+   "wrong_dollars": 9.05,
+   "wrong": [
+    {
+     "line": 20,
+     "text": "SAFEWAY STORE 00027375",
+     "cents": -905,
+     "said": "Groceries",
+     "truth": "Dining",
+     "kind": "exception"
+    }
+   ],
+   "asked_kinds": {
+    "only the student knows": 2,
+    "new store": 7,
+    "sells many things": 6
+   },
+   "total": 208290,
+   "true_total": 208290
+  },
+  {
+   "student": "b",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "one past answer within 5% is enough",
+   "repeat": 3,
+   "lines": 68,
+   "right": 52,
+   "sure_wrong": 1,
+   "asked": 15,
+   "wrong_lines": [
+    20
+   ],
+   "asked_lines": [
+    4,
+    6,
+    7,
+    14,
+    22,
+    29,
+    30,
+    32,
+    35,
+    40,
+    43,
+    56,
+    63,
+    65,
+    67
+   ],
+   "wrong_dollars": 9.05,
+   "wrong": [
+    {
+     "line": 20,
+     "text": "SAFEWAY STORE 00027375",
+     "cents": -905,
+     "said": "Groceries",
+     "truth": "Dining",
+     "kind": "exception"
+    }
+   ],
+   "asked_kinds": {
+    "only the student knows": 2,
+    "new store": 7,
+    "sells many things": 6
+   },
+   "total": 208290,
+   "true_total": 208290
+  },
+  {
+   "student": "b",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "always ask at these stores",
+   "repeat": 3,
+   "lines": 68,
+   "right": 50,
+   "sure_wrong": 1,
+   "asked": 17,
+   "wrong_lines": [
+    20
+   ],
+   "asked_lines": [
+    4,
+    6,
+    7,
+    14,
+    19,
+    22,
+    24,
+    29,
+    30,
+    32,
+    35,
+    40,
+    43,
+    56,
+    63,
+    65,
+    67
+   ],
+   "wrong_dollars": 9.05,
+   "wrong": [
+    {
+     "line": 20,
+     "text": "SAFEWAY STORE 00027375",
+     "cents": -905,
+     "said": "Groceries",
+     "truth": "Dining",
+     "kind": "exception"
+    }
+   ],
+   "asked_kinds": {
+    "only the student knows": 2,
+    "new store": 7,
+    "sells many things": 8
+   },
+   "total": 208290,
+   "true_total": 208290
   }
  ],
  "bills": [
@@ -4555,6 +5630,2908 @@
      "asked": 16
     }
    }
-  }
- }
+  },
+  "LLM": [
+   {
+    "model": "haiku",
+    "repeat": 1,
+    "stores": 320,
+    "right": 195,
+    "sure_wrong": 19,
+    "asked": 106,
+    "mixed_stores": 40,
+    "mixed_asked": 23,
+    "by_category": {
+     "Dining": {
+      "right": 32,
+      "sure_wrong": 1,
+      "asked": 7
+     },
+     "Entertainment": {
+      "right": 24,
+      "sure_wrong": 2,
+      "asked": 14
+     },
+     "Groceries": {
+      "right": 20,
+      "sure_wrong": 4,
+      "asked": 16
+     },
+     "Health": {
+      "right": 27,
+      "sure_wrong": 1,
+      "asked": 12
+     },
+     "Rent & Utilities": {
+      "right": 17,
+      "sure_wrong": 4,
+      "asked": 19
+     },
+     "Shopping": {
+      "right": 16,
+      "sure_wrong": 2,
+      "asked": 22
+     },
+     "Subscriptions": {
+      "right": 25,
+      "sure_wrong": 3,
+      "asked": 12
+     },
+     "Transport": {
+      "right": 34,
+      "sure_wrong": 2,
+      "asked": 4
+     }
+    },
+    "with_code_checks": {
+     "stores": 320,
+     "right": 195,
+     "sure_wrong": 19,
+     "asked": 106,
+     "mixed_stores": 40,
+     "mixed_asked": 25,
+     "by_category": {
+      "Dining": {
+       "right": 32,
+       "sure_wrong": 1,
+       "asked": 7
+      },
+      "Entertainment": {
+       "right": 24,
+       "sure_wrong": 2,
+       "asked": 14
+      },
+      "Groceries": {
+       "right": 20,
+       "sure_wrong": 4,
+       "asked": 16
+      },
+      "Health": {
+       "right": 27,
+       "sure_wrong": 1,
+       "asked": 12
+      },
+      "Rent & Utilities": {
+       "right": 17,
+       "sure_wrong": 4,
+       "asked": 19
+      },
+      "Shopping": {
+       "right": 16,
+       "sure_wrong": 2,
+       "asked": 22
+      },
+      "Subscriptions": {
+       "right": 25,
+       "sure_wrong": 3,
+       "asked": 12
+      },
+      "Transport": {
+       "right": 34,
+       "sure_wrong": 2,
+       "asked": 4
+      }
+     }
+    },
+    "right_if_it_always_answers": 239,
+    "wrong": [
+     {
+      "id": "R121",
+      "text": "ROADPOST USA INC.",
+      "store_type": "TELECOM INCL PREPAID-RECURRING PHONE SVCS",
+      "truth": "Rent & Utilities",
+      "said": "Transport"
+     },
+     {
+      "id": "R129",
+      "text": "FISHBONES",
+      "store_type": "SPORTING GOODS STORES",
+      "truth": "Shopping",
+      "said": "Dining"
+     },
+     {
+      "id": "R140",
+      "text": "BOOST YEARNING",
+      "store_type": "Direct Marketing-Continuity/Subscription Merchants",
+      "truth": "Subscriptions",
+      "said": "Rent & Utilities"
+     },
+     {
+      "id": "R161",
+      "text": "HERTZ VIOLATION-ATS",
+      "store_type": "Tolls, Road And Bridge Fees",
+      "truth": "Transport",
+      "said": "Fees"
+     },
+     {
+      "id": "R163",
+      "text": "INSTACART SUBSCRIPTION",
+      "store_type": "Grocery Stores, Supermarkets",
+      "truth": "Groceries",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R193",
+      "text": "9TH AVE GOURMET DELI I",
+      "store_type": "Grocery Stores, Supermarkets",
+      "truth": "Groceries",
+      "said": "Dining"
+     },
+     {
+      "id": "R195",
+      "text": "SQU*SQ *GOSQ.COM MEHRE",
+      "store_type": "Taxicabs/Limousines",
+      "truth": "Transport",
+      "said": "Dining"
+     },
+     {
+      "id": "R232",
+      "text": "HARVARD BUS HBR.ORG",
+      "store_type": "BOOK STORES",
+      "truth": "Shopping",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R233",
+      "text": "CAB INC",
+      "store_type": "HEALTH PRACTITIONERS  MEDICAL SRVCS-NOT ELSEWHERE",
+      "truth": "Health",
+      "said": "Transport"
+     },
+     {
+      "id": "R243",
+      "text": "PURPLE",
+      "store_type": "Telecommunication Services",
+      "truth": "Rent & Utilities",
+      "said": "Shopping"
+     },
+     {
+      "id": "R248",
+      "text": "THERAPIST EXPRESS",
+      "store_type": "THEATRICAL PRODUCERS(EXCL MOTION PIX) TICKET AGNCY",
+      "truth": "Entertainment",
+      "said": "Health"
+     },
+     {
+      "id": "R256",
+      "text": "GTS CHARTER",
+      "store_type": "TOURIST ATTRACTIONS AND EXHIBITS",
+      "truth": "Entertainment",
+      "said": "Rent & Utilities"
+     },
+     {
+      "id": "R272",
+      "text": "ONSTAR SERVICES",
+      "store_type": "TELECOM INCL PREPAID-RECURRING PHONE SVCS",
+      "truth": "Rent & Utilities",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R291",
+      "text": "DAVE & BUSTER'S CAP HI",
+      "store_type": "Eating Places, Restaurants",
+      "truth": "Dining",
+      "said": "Entertainment"
+     },
+     {
+      "id": "R303",
+      "text": "ZOOM.COM 888-799-9666",
+      "store_type": "TELECOM INCL PREPAID-RECURRING PHONE SVCS",
+      "truth": "Rent & Utilities",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R306",
+      "text": "NO2 PUMP NOW",
+      "store_type": "Direct Marketing-Continuity/Subscription Merchants",
+      "truth": "Subscriptions",
+      "said": "Transport"
+     },
+     {
+      "id": "R321",
+      "text": "HT EXPRESS LANE #383",
+      "store_type": "GROCERY STORES  SUPERMARKETS",
+      "truth": "Groceries",
+      "said": "Transport"
+     },
+     {
+      "id": "R326",
+      "text": "SP BAKEDBYYAEL",
+      "store_type": "GROCERY STORES  SUPERMARKETS",
+      "truth": "Groceries",
+      "said": "Dining"
+     },
+     {
+      "id": "R340",
+      "text": "BPI*TUFTSHEALTH&NUTRIT",
+      "store_type": "Direct Marketing-Continuity/Subscription Merchants",
+      "truth": "Subscriptions",
+      "said": "Health"
+     }
+    ],
+    "answers": [
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Fees|unsure",
+     "Shopping|unsure",
+     "Transport|unsure",
+     "Subscriptions|sure",
+     "Rent & Utilities|unsure",
+     "Groceries|unsure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Health|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Shopping|sure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Entertainment|unsure",
+     "Transport|sure",
+     "Health|unsure",
+     "Groceries|unsure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Subscriptions|sure",
+     "Dining|sure",
+     "Entertainment|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Rent & Utilities|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Dining|sure",
+     "Health|sure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Groceries|unsure",
+     "Subscriptions|unsure",
+     "Transport|sure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Shopping|sure",
+     "Rent & Utilities|unsure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Health|sure",
+     "Dining|sure",
+     "Shopping|sure",
+     "Subscriptions|unsure",
+     "Rent & Utilities|unsure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Entertainment|unsure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Dining|sure",
+     "Entertainment|sure",
+     "Health|sure",
+     "Rent & Utilities|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Dining|unsure",
+     "Dining|sure",
+     "Dining|unsure",
+     "Transport|unsure",
+     "Health|unsure",
+     "Dining|sure",
+     "Transport|sure",
+     "Transport|sure",
+     "Transport|sure",
+     "Groceries|sure",
+     "Shopping|sure",
+     "Subscriptions|sure",
+     "Dining|unsure",
+     "Health|unsure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Shopping|sure",
+     "Subscriptions|sure",
+     "Entertainment|sure",
+     "Dining|unsure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Shopping|sure",
+     "Entertainment|sure",
+     "Health|sure",
+     "Dining|unsure",
+     "Transport|sure",
+     "Groceries|sure",
+     "Subscriptions|unsure",
+     "Groceries|unsure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Groceries|unsure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Groceries|unsure",
+     "Entertainment|sure",
+     "Entertainment|unsure",
+     "Groceries|sure",
+     "Transport|sure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Shopping|sure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Shopping|unsure",
+     "Dining|unsure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Transfers|unsure",
+     "Groceries|unsure",
+     "Subscriptions|unsure",
+     "Rent & Utilities|unsure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Subscriptions|unsure",
+     "Rent & Utilities|sure",
+     "Health|sure",
+     "Groceries|unsure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Transport|unsure",
+     "Health|sure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Transport|unsure",
+     "Shopping|unsure",
+     "Dining|unsure",
+     "Shopping|sure",
+     "Fees|unsure",
+     "Transport|sure",
+     "Fees|sure",
+     "Shopping|sure",
+     "Subscriptions|sure",
+     "Groceries|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Shopping|sure",
+     "Shopping|sure",
+     "Entertainment|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Transport|unsure",
+     "Dining|sure",
+     "Entertainment|sure",
+     "Health|unsure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Transfers|unsure",
+     "Subscriptions|sure",
+     "Health|sure",
+     "Subscriptions|sure",
+     "Health|sure",
+     "Rent & Utilities|sure",
+     "Fees|unsure",
+     "Transport|sure",
+     "Rent & Utilities|sure",
+     "Transport|sure",
+     "Shopping|sure",
+     "Subscriptions|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Health|sure",
+     "Rent & Utilities|unsure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Subscriptions|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Transport|sure",
+     "Dining|unsure",
+     "Transport|sure",
+     "Transfers|unsure",
+     "Groceries|unsure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Shopping|sure",
+     "Health|unsure",
+     "Health|sure",
+     "Entertainment|sure",
+     "Transport|sure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Health|unsure",
+     "Dining|unsure",
+     "Health|sure",
+     "Health|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Transport|sure",
+     "Rent & Utilities|sure",
+     "Fees|unsure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Dining|sure",
+     "Transport|sure",
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Rent & Utilities|sure",
+     "Entertainment|unsure",
+     "Shopping|sure",
+     "Health|sure",
+     "Health|sure",
+     "Fees|unsure",
+     "Health|sure",
+     "Subscriptions|sure",
+     "Dining|unsure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Rent & Utilities|sure",
+     "Health|sure",
+     "Subscriptions|unsure",
+     "Health|sure",
+     "Groceries|unsure",
+     "Entertainment|unsure",
+     "Entertainment|sure",
+     "Subscriptions|sure",
+     "Fees|unsure",
+     "Transport|sure",
+     "Transport|sure",
+     "Dining|unsure",
+     "Entertainment|sure",
+     "Subscriptions|sure",
+     "Shopping|sure",
+     "Rent & Utilities|sure",
+     "Subscriptions|sure",
+     "Groceries|sure",
+     "Rent & Utilities|unsure",
+     "Health|sure",
+     "Rent & Utilities|sure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Shopping|sure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Health|sure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Entertainment|sure",
+     "Entertainment|sure",
+     "Dining|unsure",
+     "Subscriptions|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Shopping|sure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Subscriptions|unsure",
+     "Subscriptions|unsure",
+     "Subscriptions|sure",
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Entertainment|unsure",
+     "Shopping|unsure",
+     "Health|unsure",
+     "Rent & Utilities|sure",
+     "Groceries|sure",
+     "Entertainment|unsure",
+     "Rent & Utilities|sure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Transport|sure",
+     "Transport|sure",
+     "Subscriptions|unsure",
+     "Health|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Transport|sure",
+     "Health|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Rent & Utilities|unsure",
+     "Shopping|sure",
+     "Groceries|sure",
+     "Rent & Utilities|sure",
+     "Transfers|unsure",
+     "Groceries|sure",
+     "Health|sure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Rent & Utilities|sure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Subscriptions|unsure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Transfers|sure",
+     "Dining|sure",
+     "Shopping|sure",
+     "Entertainment|sure",
+     "Groceries|sure",
+     "Dining|unsure",
+     "Entertainment|sure",
+     "Entertainment|sure",
+     "Groceries|sure"
+    ]
+   },
+   {
+    "model": "haiku",
+    "repeat": 2,
+    "stores": 320,
+    "right": 192,
+    "sure_wrong": 18,
+    "asked": 110,
+    "mixed_stores": 40,
+    "mixed_asked": 25,
+    "by_category": {
+     "Dining": {
+      "right": 31,
+      "sure_wrong": 1,
+      "asked": 8
+     },
+     "Entertainment": {
+      "right": 22,
+      "sure_wrong": 2,
+      "asked": 16
+     },
+     "Groceries": {
+      "right": 20,
+      "sure_wrong": 4,
+      "asked": 16
+     },
+     "Health": {
+      "right": 27,
+      "sure_wrong": 1,
+      "asked": 12
+     },
+     "Rent & Utilities": {
+      "right": 17,
+      "sure_wrong": 4,
+      "asked": 19
+     },
+     "Shopping": {
+      "right": 14,
+      "sure_wrong": 2,
+      "asked": 24
+     },
+     "Subscriptions": {
+      "right": 29,
+      "sure_wrong": 1,
+      "asked": 10
+     },
+     "Transport": {
+      "right": 32,
+      "sure_wrong": 3,
+      "asked": 5
+     }
+    },
+    "with_code_checks": {
+     "stores": 320,
+     "right": 192,
+     "sure_wrong": 18,
+     "asked": 110,
+     "mixed_stores": 40,
+     "mixed_asked": 26,
+     "by_category": {
+      "Dining": {
+       "right": 31,
+       "sure_wrong": 1,
+       "asked": 8
+      },
+      "Entertainment": {
+       "right": 22,
+       "sure_wrong": 2,
+       "asked": 16
+      },
+      "Groceries": {
+       "right": 20,
+       "sure_wrong": 4,
+       "asked": 16
+      },
+      "Health": {
+       "right": 27,
+       "sure_wrong": 1,
+       "asked": 12
+      },
+      "Rent & Utilities": {
+       "right": 17,
+       "sure_wrong": 4,
+       "asked": 19
+      },
+      "Shopping": {
+       "right": 14,
+       "sure_wrong": 2,
+       "asked": 24
+      },
+      "Subscriptions": {
+       "right": 29,
+       "sure_wrong": 1,
+       "asked": 10
+      },
+      "Transport": {
+       "right": 32,
+       "sure_wrong": 3,
+       "asked": 5
+      }
+     }
+    },
+    "right_if_it_always_answers": 244,
+    "wrong": [
+     {
+      "id": "R061",
+      "text": "TWILIO",
+      "store_type": "Telecommunication Services",
+      "truth": "Rent & Utilities",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R129",
+      "text": "FISHBONES",
+      "store_type": "SPORTING GOODS STORES",
+      "truth": "Shopping",
+      "said": "Dining"
+     },
+     {
+      "id": "R161",
+      "text": "HERTZ VIOLATION-ATS",
+      "store_type": "Tolls, Road And Bridge Fees",
+      "truth": "Transport",
+      "said": "Fees"
+     },
+     {
+      "id": "R193",
+      "text": "9TH AVE GOURMET DELI I",
+      "store_type": "Grocery Stores, Supermarkets",
+      "truth": "Groceries",
+      "said": "Dining"
+     },
+     {
+      "id": "R195",
+      "text": "SQU*SQ *GOSQ.COM MEHRE",
+      "store_type": "Taxicabs/Limousines",
+      "truth": "Transport",
+      "said": "Dining"
+     },
+     {
+      "id": "R232",
+      "text": "HARVARD BUS HBR.ORG",
+      "store_type": "BOOK STORES",
+      "truth": "Shopping",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R233",
+      "text": "CAB INC",
+      "store_type": "HEALTH PRACTITIONERS  MEDICAL SRVCS-NOT ELSEWHERE",
+      "truth": "Health",
+      "said": "Transport"
+     },
+     {
+      "id": "R243",
+      "text": "PURPLE",
+      "store_type": "Telecommunication Services",
+      "truth": "Rent & Utilities",
+      "said": "Shopping"
+     },
+     {
+      "id": "R248",
+      "text": "THERAPIST EXPRESS",
+      "store_type": "THEATRICAL PRODUCERS(EXCL MOTION PIX) TICKET AGNCY",
+      "truth": "Entertainment",
+      "said": "Health"
+     },
+     {
+      "id": "R256",
+      "text": "GTS CHARTER",
+      "store_type": "TOURIST ATTRACTIONS AND EXHIBITS",
+      "truth": "Entertainment",
+      "said": "Rent & Utilities"
+     },
+     {
+      "id": "R267",
+      "text": "KELLAMS SEAFOOD",
+      "store_type": "GROCERY STORES  SUPERMARKETS",
+      "truth": "Groceries",
+      "said": "Dining"
+     },
+     {
+      "id": "R272",
+      "text": "ONSTAR SERVICES",
+      "store_type": "TELECOM INCL PREPAID-RECURRING PHONE SVCS",
+      "truth": "Rent & Utilities",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R291",
+      "text": "DAVE & BUSTER'S CAP HI",
+      "store_type": "Eating Places, Restaurants",
+      "truth": "Dining",
+      "said": "Entertainment"
+     },
+     {
+      "id": "R303",
+      "text": "ZOOM.COM 888-799-9666",
+      "store_type": "TELECOM INCL PREPAID-RECURRING PHONE SVCS",
+      "truth": "Rent & Utilities",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R306",
+      "text": "NO2 PUMP NOW",
+      "store_type": "Direct Marketing-Continuity/Subscription Merchants",
+      "truth": "Subscriptions",
+      "said": "Transport"
+     },
+     {
+      "id": "R321",
+      "text": "HT EXPRESS LANE #383",
+      "store_type": "GROCERY STORES  SUPERMARKETS",
+      "truth": "Groceries",
+      "said": "Transport"
+     },
+     {
+      "id": "R326",
+      "text": "SP BAKEDBYYAEL",
+      "store_type": "GROCERY STORES  SUPERMARKETS",
+      "truth": "Groceries",
+      "said": "Dining"
+     },
+     {
+      "id": "R357",
+      "text": "SQ *SQ *GENTLEMANATEAS",
+      "store_type": "LIMOUSINES AND TAXICABS",
+      "truth": "Transport",
+      "said": "Dining"
+     }
+    ],
+    "answers": [
+     "Rent & Utilities|sure",
+     "Entertainment|unsure",
+     "Shopping|unsure",
+     "Rent & Utilities|unsure",
+     "Entertainment|unsure",
+     "Transport|unsure",
+     "Subscriptions|sure",
+     "Rent & Utilities|unsure",
+     "Groceries|unsure",
+     "Entertainment|unsure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Health|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Shopping|sure",
+     "Dining|unsure",
+     "Health|sure",
+     "Entertainment|unsure",
+     "Transport|sure",
+     "Health|unsure",
+     "Groceries|unsure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Dining|unsure",
+     "Subscriptions|sure",
+     "Dining|unsure",
+     "Entertainment|sure",
+     "Subscriptions|unsure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Dining|sure",
+     "Health|sure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Entertainment|unsure",
+     "Rent & Utilities|sure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Shopping|unsure",
+     "Subscriptions|unsure",
+     "Transport|sure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Health|unsure",
+     "Rent & Utilities|unsure",
+     "Subscriptions|sure",
+     "Entertainment|unsure",
+     "Health|sure",
+     "Health|sure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Transport|unsure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Dining|sure",
+     "Entertainment|sure",
+     "Health|sure",
+     "Rent & Utilities|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Transport|unsure",
+     "Health|unsure",
+     "Dining|sure",
+     "Transport|sure",
+     "Transport|sure",
+     "Transport|sure",
+     "Groceries|sure",
+     "Shopping|sure",
+     "Subscriptions|sure",
+     "Dining|unsure",
+     "Health|unsure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Shopping|sure",
+     "Subscriptions|sure",
+     "Entertainment|sure",
+     "Dining|unsure",
+     "Transport|unsure",
+     "Subscriptions|sure",
+     "Shopping|sure",
+     "Entertainment|sure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Groceries|unsure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Groceries|unsure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Entertainment|sure",
+     "Entertainment|unsure",
+     "Groceries|sure",
+     "Transport|unsure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Shopping|sure",
+     "Subscriptions|unsure",
+     "Shopping|unsure",
+     "Entertainment|unsure",
+     "Dining|unsure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Transfers|unsure",
+     "Groceries|unsure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Subscriptions|unsure",
+     "Rent & Utilities|unsure",
+     "Health|sure",
+     "Groceries|unsure",
+     "Shopping|sure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Transport|unsure",
+     "Health|sure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Transport|unsure",
+     "Shopping|unsure",
+     "Dining|unsure",
+     "Shopping|sure",
+     "Health|unsure",
+     "Transport|sure",
+     "Fees|sure",
+     "Shopping|sure",
+     "Subscriptions|unsure",
+     "Groceries|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Shopping|sure",
+     "Shopping|sure",
+     "Entertainment|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Transport|unsure",
+     "Dining|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Entertainment|sure",
+     "Groceries|unsure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Subscriptions|sure",
+     "Health|sure",
+     "Subscriptions|sure",
+     "Health|sure",
+     "Rent & Utilities|sure",
+     "Fees|unsure",
+     "Transport|sure",
+     "Rent & Utilities|sure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Subscriptions|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Health|sure",
+     "Rent & Utilities|unsure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Subscriptions|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Transport|sure",
+     "Transport|unsure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Groceries|unsure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Shopping|sure",
+     "Health|unsure",
+     "Health|sure",
+     "Entertainment|sure",
+     "Transport|sure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Subscriptions|unsure",
+     "Groceries|unsure",
+     "Health|sure",
+     "Health|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Transport|sure",
+     "Subscriptions|unsure",
+     "Subscriptions|unsure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Transport|unsure",
+     "Dining|sure",
+     "Transport|sure",
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Rent & Utilities|sure",
+     "Entertainment|unsure",
+     "Shopping|sure",
+     "Health|sure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Subscriptions|sure",
+     "Dining|unsure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Rent & Utilities|sure",
+     "Health|sure",
+     "Subscriptions|sure",
+     "Health|sure",
+     "Groceries|unsure",
+     "Entertainment|unsure",
+     "Entertainment|sure",
+     "Subscriptions|sure",
+     "Fees|unsure",
+     "Transport|sure",
+     "Transport|sure",
+     "Dining|sure",
+     "Entertainment|unsure",
+     "Subscriptions|sure",
+     "Shopping|sure",
+     "Rent & Utilities|sure",
+     "Subscriptions|sure",
+     "Groceries|sure",
+     "Rent & Utilities|unsure",
+     "Health|sure",
+     "Rent & Utilities|sure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Dining|sure",
+     "Shopping|sure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Health|sure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Entertainment|sure",
+     "Entertainment|sure",
+     "Dining|unsure",
+     "Subscriptions|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Shopping|sure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Subscriptions|sure",
+     "Subscriptions|sure",
+     "Subscriptions|sure",
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Transport|sure",
+     "Transport|sure",
+     "Subscriptions|unsure",
+     "Health|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Transport|sure",
+     "Health|unsure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Rent & Utilities|unsure",
+     "Shopping|sure",
+     "Groceries|sure",
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Subscriptions|sure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Rent & Utilities|sure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Subscriptions|sure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Transfers|sure",
+     "Dining|sure",
+     "Shopping|sure",
+     "Entertainment|sure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Entertainment|sure",
+     "Entertainment|sure",
+     "Groceries|sure"
+    ]
+   },
+   {
+    "model": "haiku",
+    "repeat": 3,
+    "stores": 320,
+    "right": 189,
+    "sure_wrong": 19,
+    "asked": 112,
+    "mixed_stores": 40,
+    "mixed_asked": 25,
+    "by_category": {
+     "Dining": {
+      "right": 32,
+      "sure_wrong": 1,
+      "asked": 7
+     },
+     "Entertainment": {
+      "right": 22,
+      "sure_wrong": 2,
+      "asked": 16
+     },
+     "Groceries": {
+      "right": 21,
+      "sure_wrong": 4,
+      "asked": 15
+     },
+     "Health": {
+      "right": 27,
+      "sure_wrong": 2,
+      "asked": 11
+     },
+     "Rent & Utilities": {
+      "right": 15,
+      "sure_wrong": 5,
+      "asked": 20
+     },
+     "Shopping": {
+      "right": 12,
+      "sure_wrong": 1,
+      "asked": 27
+     },
+     "Subscriptions": {
+      "right": 26,
+      "sure_wrong": 1,
+      "asked": 13
+     },
+     "Transport": {
+      "right": 34,
+      "sure_wrong": 3,
+      "asked": 3
+     }
+    },
+    "with_code_checks": {
+     "stores": 320,
+     "right": 189,
+     "sure_wrong": 19,
+     "asked": 112,
+     "mixed_stores": 40,
+     "mixed_asked": 26,
+     "by_category": {
+      "Dining": {
+       "right": 32,
+       "sure_wrong": 1,
+       "asked": 7
+      },
+      "Entertainment": {
+       "right": 22,
+       "sure_wrong": 2,
+       "asked": 16
+      },
+      "Groceries": {
+       "right": 21,
+       "sure_wrong": 4,
+       "asked": 15
+      },
+      "Health": {
+       "right": 27,
+       "sure_wrong": 2,
+       "asked": 11
+      },
+      "Rent & Utilities": {
+       "right": 15,
+       "sure_wrong": 5,
+       "asked": 20
+      },
+      "Shopping": {
+       "right": 12,
+       "sure_wrong": 1,
+       "asked": 27
+      },
+      "Subscriptions": {
+       "right": 26,
+       "sure_wrong": 1,
+       "asked": 13
+      },
+      "Transport": {
+       "right": 34,
+       "sure_wrong": 3,
+       "asked": 3
+      }
+     }
+    },
+    "right_if_it_always_answers": 244,
+    "wrong": [
+     {
+      "id": "R049",
+      "text": "O360 CONTENT DELIVERY",
+      "store_type": "HEALTH PRACTITIONERS  MEDICAL SRVCS-NOT ELSEWHERE",
+      "truth": "Health",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R061",
+      "text": "TWILIO",
+      "store_type": "Telecommunication Services",
+      "truth": "Rent & Utilities",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R069",
+      "text": "HY-LINE CRUISES",
+      "store_type": "TRANSPRTN-SUBRBN + LOCAL COMTR PSNGR  INCL FERRIES",
+      "truth": "Transport",
+      "said": "Entertainment"
+     },
+     {
+      "id": "R081",
+      "text": "SUBURBAN FUEL COMPANY",
+      "store_type": "UTLTS-ELCTRC  GAS  HEATING OIL  SANITARY  WATER",
+      "truth": "Rent & Utilities",
+      "said": "Transport"
+     },
+     {
+      "id": "R161",
+      "text": "HERTZ VIOLATION-ATS",
+      "store_type": "Tolls, Road And Bridge Fees",
+      "truth": "Transport",
+      "said": "Fees"
+     },
+     {
+      "id": "R163",
+      "text": "INSTACART SUBSCRIPTION",
+      "store_type": "Grocery Stores, Supermarkets",
+      "truth": "Groceries",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R193",
+      "text": "9TH AVE GOURMET DELI I",
+      "store_type": "Grocery Stores, Supermarkets",
+      "truth": "Groceries",
+      "said": "Dining"
+     },
+     {
+      "id": "R195",
+      "text": "SQU*SQ *GOSQ.COM MEHRE",
+      "store_type": "Taxicabs/Limousines",
+      "truth": "Transport",
+      "said": "Dining"
+     },
+     {
+      "id": "R232",
+      "text": "HARVARD BUS HBR.ORG",
+      "store_type": "BOOK STORES",
+      "truth": "Shopping",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R233",
+      "text": "CAB INC",
+      "store_type": "HEALTH PRACTITIONERS  MEDICAL SRVCS-NOT ELSEWHERE",
+      "truth": "Health",
+      "said": "Transport"
+     },
+     {
+      "id": "R243",
+      "text": "PURPLE",
+      "store_type": "Telecommunication Services",
+      "truth": "Rent & Utilities",
+      "said": "Shopping"
+     },
+     {
+      "id": "R248",
+      "text": "THERAPIST EXPRESS",
+      "store_type": "THEATRICAL PRODUCERS(EXCL MOTION PIX) TICKET AGNCY",
+      "truth": "Entertainment",
+      "said": "Health"
+     },
+     {
+      "id": "R256",
+      "text": "GTS CHARTER",
+      "store_type": "TOURIST ATTRACTIONS AND EXHIBITS",
+      "truth": "Entertainment",
+      "said": "Rent & Utilities"
+     },
+     {
+      "id": "R272",
+      "text": "ONSTAR SERVICES",
+      "store_type": "TELECOM INCL PREPAID-RECURRING PHONE SVCS",
+      "truth": "Rent & Utilities",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R291",
+      "text": "DAVE & BUSTER'S CAP HI",
+      "store_type": "Eating Places, Restaurants",
+      "truth": "Dining",
+      "said": "Entertainment"
+     },
+     {
+      "id": "R303",
+      "text": "ZOOM.COM 888-799-9666",
+      "store_type": "TELECOM INCL PREPAID-RECURRING PHONE SVCS",
+      "truth": "Rent & Utilities",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R306",
+      "text": "NO2 PUMP NOW",
+      "store_type": "Direct Marketing-Continuity/Subscription Merchants",
+      "truth": "Subscriptions",
+      "said": "Transport"
+     },
+     {
+      "id": "R321",
+      "text": "HT EXPRESS LANE #383",
+      "store_type": "GROCERY STORES  SUPERMARKETS",
+      "truth": "Groceries",
+      "said": "Transport"
+     },
+     {
+      "id": "R326",
+      "text": "SP BAKEDBYYAEL",
+      "store_type": "GROCERY STORES  SUPERMARKETS",
+      "truth": "Groceries",
+      "said": "Dining"
+     }
+    ],
+    "answers": [
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Entertainment|unsure",
+     "Health|unsure",
+     "Subscriptions|unsure",
+     "Transport|unsure",
+     "Subscriptions|sure",
+     "Rent & Utilities|unsure",
+     "Groceries|unsure",
+     "Entertainment|unsure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Health|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Shopping|sure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Entertainment|unsure",
+     "Transport|sure",
+     "Health|unsure",
+     "Groceries|unsure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Dining|unsure",
+     "Subscriptions|sure",
+     "Dining|unsure",
+     "Entertainment|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Rent & Utilities|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Dining|sure",
+     "Health|sure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Entertainment|unsure",
+     "Rent & Utilities|sure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Shopping|unsure",
+     "Subscriptions|sure",
+     "Transport|sure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Health|unsure",
+     "Rent & Utilities|unsure",
+     "Subscriptions|sure",
+     "Entertainment|unsure",
+     "Health|sure",
+     "Health|sure",
+     "Dining|sure",
+     "Shopping|sure",
+     "Subscriptions|sure",
+     "Rent & Utilities|unsure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Entertainment|sure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Dining|sure",
+     "Entertainment|sure",
+     "Health|sure",
+     "Rent & Utilities|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Dining|unsure",
+     "Transport|sure",
+     "Health|unsure",
+     "Dining|sure",
+     "Transport|sure",
+     "Transport|sure",
+     "Transport|sure",
+     "Groceries|sure",
+     "Shopping|sure",
+     "Subscriptions|sure",
+     "Dining|unsure",
+     "Health|sure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Subscriptions|sure",
+     "Entertainment|sure",
+     "Dining|unsure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Shopping|sure",
+     "Entertainment|sure",
+     "Health|sure",
+     "Dining|unsure",
+     "Transport|sure",
+     "Groceries|sure",
+     "Subscriptions|unsure",
+     "Groceries|unsure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Groceries|unsure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Groceries|unsure",
+     "Entertainment|sure",
+     "Entertainment|unsure",
+     "Groceries|sure",
+     "Transport|unsure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Entertainment|unsure",
+     "Groceries|unsure",
+     "Dining|unsure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Transfers|unsure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|unsure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Entertainment|unsure",
+     "Rent & Utilities|unsure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Transport|unsure",
+     "Health|sure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Transport|unsure",
+     "Transport|unsure",
+     "Dining|unsure",
+     "Shopping|sure",
+     "Health|unsure",
+     "Transport|sure",
+     "Fees|sure",
+     "Shopping|unsure",
+     "Subscriptions|sure",
+     "Groceries|sure",
+     "Entertainment|sure",
+     "Dining|unsure",
+     "Health|sure",
+     "Shopping|sure",
+     "Shopping|sure",
+     "Entertainment|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Transport|unsure",
+     "Dining|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Entertainment|sure",
+     "Groceries|unsure",
+     "Transport|sure",
+     "Transfers|unsure",
+     "Subscriptions|sure",
+     "Health|sure",
+     "Subscriptions|sure",
+     "Health|sure",
+     "Rent & Utilities|unsure",
+     "Fees|unsure",
+     "Transport|sure",
+     "Rent & Utilities|sure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Subscriptions|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Health|sure",
+     "Rent & Utilities|unsure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Subscriptions|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Transport|sure",
+     "Transport|unsure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Groceries|unsure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Shopping|sure",
+     "Health|unsure",
+     "Health|sure",
+     "Entertainment|sure",
+     "Transport|sure",
+     "Transport|sure",
+     "Shopping|sure",
+     "Subscriptions|unsure",
+     "Dining|unsure",
+     "Health|sure",
+     "Health|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Transport|sure",
+     "Subscriptions|unsure",
+     "Shopping|unsure",
+     "Dining|unsure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Dining|sure",
+     "Transport|sure",
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Rent & Utilities|sure",
+     "Entertainment|unsure",
+     "Shopping|sure",
+     "Health|sure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Subscriptions|sure",
+     "Dining|unsure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Rent & Utilities|sure",
+     "Health|sure",
+     "Subscriptions|sure",
+     "Health|sure",
+     "Groceries|unsure",
+     "Entertainment|unsure",
+     "Entertainment|sure",
+     "Subscriptions|sure",
+     "Fees|unsure",
+     "Transport|sure",
+     "Transport|sure",
+     "Dining|unsure",
+     "Entertainment|unsure",
+     "Subscriptions|sure",
+     "Shopping|sure",
+     "Rent & Utilities|sure",
+     "Subscriptions|sure",
+     "Groceries|sure",
+     "Rent & Utilities|unsure",
+     "Health|sure",
+     "Rent & Utilities|sure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Dining|sure",
+     "Shopping|sure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Health|sure",
+     "Health|sure",
+     "Dining|unsure",
+     "Entertainment|sure",
+     "Entertainment|sure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Subscriptions|unsure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Shopping|sure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Subscriptions|unsure",
+     "Subscriptions|unsure",
+     "Subscriptions|sure",
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Entertainment|unsure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Transport|sure",
+     "Transport|sure",
+     "Subscriptions|unsure",
+     "Health|unsure",
+     "Dining|sure",
+     "Dining|sure",
+     "Transport|sure",
+     "Health|unsure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Rent & Utilities|unsure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Subscriptions|sure",
+     "Groceries|sure",
+     "Dining|unsure",
+     "Groceries|sure",
+     "Rent & Utilities|sure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Subscriptions|unsure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Transfers|sure",
+     "Dining|sure",
+     "Shopping|sure",
+     "Entertainment|sure",
+     "Groceries|sure",
+     "Dining|unsure",
+     "Entertainment|sure",
+     "Entertainment|sure",
+     "Groceries|sure"
+    ]
+   },
+   {
+    "model": "opus",
+    "repeat": 1,
+    "stores": 320,
+    "right": 163,
+    "sure_wrong": 7,
+    "asked": 150,
+    "mixed_stores": 40,
+    "mixed_asked": 26,
+    "by_category": {
+     "Dining": {
+      "right": 31,
+      "sure_wrong": 1,
+      "asked": 8
+     },
+     "Entertainment": {
+      "right": 19,
+      "sure_wrong": 0,
+      "asked": 21
+     },
+     "Groceries": {
+      "right": 23,
+      "sure_wrong": 2,
+      "asked": 15
+     },
+     "Health": {
+      "right": 17,
+      "sure_wrong": 0,
+      "asked": 23
+     },
+     "Rent & Utilities": {
+      "right": 12,
+      "sure_wrong": 2,
+      "asked": 26
+     },
+     "Shopping": {
+      "right": 16,
+      "sure_wrong": 1,
+      "asked": 23
+     },
+     "Subscriptions": {
+      "right": 15,
+      "sure_wrong": 0,
+      "asked": 25
+     },
+     "Transport": {
+      "right": 30,
+      "sure_wrong": 1,
+      "asked": 9
+     }
+    },
+    "with_code_checks": {
+     "stores": 320,
+     "right": 163,
+     "sure_wrong": 7,
+     "asked": 150,
+     "mixed_stores": 40,
+     "mixed_asked": 26,
+     "by_category": {
+      "Dining": {
+       "right": 31,
+       "sure_wrong": 1,
+       "asked": 8
+      },
+      "Entertainment": {
+       "right": 19,
+       "sure_wrong": 0,
+       "asked": 21
+      },
+      "Groceries": {
+       "right": 23,
+       "sure_wrong": 2,
+       "asked": 15
+      },
+      "Health": {
+       "right": 17,
+       "sure_wrong": 0,
+       "asked": 23
+      },
+      "Rent & Utilities": {
+       "right": 12,
+       "sure_wrong": 2,
+       "asked": 26
+      },
+      "Shopping": {
+       "right": 16,
+       "sure_wrong": 1,
+       "asked": 23
+      },
+      "Subscriptions": {
+       "right": 15,
+       "sure_wrong": 0,
+       "asked": 25
+      },
+      "Transport": {
+       "right": 30,
+       "sure_wrong": 1,
+       "asked": 9
+      }
+     }
+    },
+    "right_if_it_always_answers": 252,
+    "wrong": [
+     {
+      "id": "R129",
+      "text": "FISHBONES",
+      "store_type": "SPORTING GOODS STORES",
+      "truth": "Shopping",
+      "said": "Dining"
+     },
+     {
+      "id": "R161",
+      "text": "HERTZ VIOLATION-ATS",
+      "store_type": "Tolls, Road And Bridge Fees",
+      "truth": "Transport",
+      "said": "Fees"
+     },
+     {
+      "id": "R193",
+      "text": "9TH AVE GOURMET DELI I",
+      "store_type": "Grocery Stores, Supermarkets",
+      "truth": "Groceries",
+      "said": "Dining"
+     },
+     {
+      "id": "R272",
+      "text": "ONSTAR SERVICES",
+      "store_type": "TELECOM INCL PREPAID-RECURRING PHONE SVCS",
+      "truth": "Rent & Utilities",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R291",
+      "text": "DAVE & BUSTER'S CAP HI",
+      "store_type": "Eating Places, Restaurants",
+      "truth": "Dining",
+      "said": "Entertainment"
+     },
+     {
+      "id": "R303",
+      "text": "ZOOM.COM 888-799-9666",
+      "store_type": "TELECOM INCL PREPAID-RECURRING PHONE SVCS",
+      "truth": "Rent & Utilities",
+      "said": "Subscriptions"
+     },
+     {
+      "id": "R326",
+      "text": "SP BAKEDBYYAEL",
+      "store_type": "GROCERY STORES  SUPERMARKETS",
+      "truth": "Groceries",
+      "said": "Dining"
+     }
+    ],
+    "answers": [
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Fees|unsure",
+     "Health|unsure",
+     "Subscriptions|unsure",
+     "Transport|unsure",
+     "Subscriptions|sure",
+     "Rent & Utilities|unsure",
+     "Groceries|unsure",
+     "Entertainment|unsure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Health|unsure",
+     "Shopping|sure",
+     "Shopping|unsure",
+     "Health|unsure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Fees|unsure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Entertainment|unsure",
+     "Subscriptions|unsure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Transport|unsure",
+     "Dining|sure",
+     "Health|unsure",
+     "Dining|sure",
+     "Entertainment|unsure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Entertainment|unsure",
+     "Rent & Utilities|unsure",
+     "Transport|sure",
+     "Subscriptions|unsure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Shopping|unsure",
+     "Subscriptions|unsure",
+     "Transport|sure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Subscriptions|unsure",
+     "Subscriptions|sure",
+     "Entertainment|unsure",
+     "Health|unsure",
+     "Health|sure",
+     "Dining|sure",
+     "Shopping|sure",
+     "Subscriptions|unsure",
+     "Rent & Utilities|unsure",
+     "Health|sure",
+     "Transport|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Entertainment|unsure",
+     "Shopping|unsure",
+     "Transport|unsure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Dining|sure",
+     "Entertainment|sure",
+     "Health|sure",
+     "Rent & Utilities|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Dining|unsure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Transport|unsure",
+     "Health|unsure",
+     "Dining|sure",
+     "Transport|sure",
+     "Transport|sure",
+     "Transport|sure",
+     "Groceries|sure",
+     "Shopping|sure",
+     "Subscriptions|sure",
+     "Groceries|unsure",
+     "Health|unsure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Dining|sure",
+     "Health|sure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Shopping|sure",
+     "Subscriptions|sure",
+     "Entertainment|sure",
+     "Dining|unsure",
+     "Transport|unsure",
+     "Subscriptions|sure",
+     "Shopping|sure",
+     "Entertainment|sure",
+     "Health|sure",
+     "Dining|unsure",
+     "Transport|unsure",
+     "Groceries|sure",
+     "Entertainment|unsure",
+     "Groceries|unsure",
+     "Shopping|sure",
+     "Transport|sure",
+     "Groceries|unsure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Groceries|unsure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Rent & Utilities|unsure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Shopping|sure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Entertainment|unsure",
+     "Dining|unsure",
+     "Dining|sure",
+     "Subscriptions|unsure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Transfers|unsure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|unsure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Subscriptions|unsure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Groceries|unsure",
+     "Shopping|sure",
+     "Transport|sure",
+     "Subscriptions|unsure",
+     "Rent & Utilities|unsure",
+     "Dining|sure",
+     "Health|sure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Transport|unsure",
+     "Health|sure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Transport|unsure",
+     "Shopping|unsure",
+     "Dining|unsure",
+     "Shopping|sure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Fees|sure",
+     "Shopping|sure",
+     "Subscriptions|unsure",
+     "Groceries|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Health|unsure",
+     "Shopping|sure",
+     "Shopping|sure",
+     "Entertainment|sure",
+     "Entertainment|unsure",
+     "Rent & Utilities|unsure",
+     "Groceries|sure",
+     "Dining|unsure",
+     "Dining|sure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Subscriptions|unsure",
+     "Health|sure",
+     "Subscriptions|unsure",
+     "Health|sure",
+     "Rent & Utilities|unsure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Rent & Utilities|unsure",
+     "Transport|sure",
+     "Shopping|sure",
+     "Subscriptions|unsure",
+     "Dining|sure",
+     "Dining|sure",
+     "Dining|unsure",
+     "Health|sure",
+     "Rent & Utilities|unsure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Subscriptions|unsure",
+     "Entertainment|unsure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Subscriptions|unsure",
+     "Transport|sure",
+     "Dining|unsure",
+     "Transport|sure",
+     "Transfers|unsure",
+     "Groceries|unsure",
+     "Entertainment|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Transport|sure",
+     "Subscriptions|unsure",
+     "Subscriptions|unsure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Health|unsure",
+     "Health|sure",
+     "Entertainment|sure",
+     "Transport|sure",
+     "Transport|sure",
+     "Shopping|unsure",
+     "Subscriptions|unsure",
+     "Groceries|unsure",
+     "Health|sure",
+     "Health|unsure",
+     "Dining|sure",
+     "Dining|sure",
+     "Subscriptions|unsure",
+     "Transport|unsure",
+     "Subscriptions|unsure",
+     "Subscriptions|unsure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Transport|unsure",
+     "Dining|sure",
+     "Transport|sure",
+     "Rent & Utilities|sure",
+     "Shopping|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Entertainment|unsure",
+     "Shopping|sure",
+     "Health|sure",
+     "Health|unsure",
+     "Shopping|unsure",
+     "Health|sure",
+     "Subscriptions|unsure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Dining|sure",
+     "Health|sure",
+     "Transport|unsure",
+     "Health|sure",
+     "Subscriptions|sure",
+     "Health|sure",
+     "Dining|unsure",
+     "Entertainment|unsure",
+     "Entertainment|sure",
+     "Subscriptions|unsure",
+     "Fees|unsure",
+     "Transport|sure",
+     "Transport|sure",
+     "Groceries|unsure",
+     "Entertainment|unsure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Subscriptions|sure",
+     "Groceries|sure",
+     "Rent & Utilities|unsure",
+     "Health|unsure",
+     "Rent & Utilities|sure",
+     "Health|unsure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Dining|unsure",
+     "Shopping|sure",
+     "Groceries|sure",
+     "Dining|sure",
+     "Health|unsure",
+     "Entertainment|unsure",
+     "Shopping|unsure",
+     "Entertainment|sure",
+     "Entertainment|sure",
+     "Dining|unsure",
+     "Subscriptions|sure",
+     "Subscriptions|unsure",
+     "Shopping|unsure",
+     "Transport|unsure",
+     "Shopping|unsure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Shopping|unsure",
+     "Subscriptions|unsure",
+     "Subscriptions|unsure",
+     "Subscriptions|sure",
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Entertainment|unsure",
+     "Shopping|unsure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Rent & Utilities|sure",
+     "Transport|sure",
+     "Subscriptions|sure",
+     "Groceries|sure",
+     "Transport|sure",
+     "Subscriptions|unsure",
+     "Health|unsure",
+     "Dining|sure",
+     "Dining|sure",
+     "Transport|sure",
+     "Health|unsure",
+     "Subscriptions|sure",
+     "Subscriptions|unsure",
+     "Shopping|sure",
+     "Shopping|unsure",
+     "Dining|sure",
+     "Shopping|unsure",
+     "Shopping|sure",
+     "Groceries|sure",
+     "Rent & Utilities|sure",
+     "Transfers|unsure",
+     "Groceries|sure",
+     "Subscriptions|sure",
+     "Groceries|sure",
+     "Shopping|unsure",
+     "Groceries|sure",
+     "Rent & Utilities|unsure",
+     "Transport|sure",
+     "Entertainment|sure",
+     "Transfers|unsure",
+     "Transfers|unsure",
+     "Subscriptions|unsure",
+     "Dining|sure",
+     "Subscriptions|sure",
+     "Transfers|unsure",
+     "Dining|sure",
+     "Shopping|sure",
+     "Entertainment|sure",
+     "Groceries|sure",
+     "Entertainment|unsure",
+     "Entertainment|sure",
+     "Entertainment|sure",
+     "Groceries|sure"
+    ]
+   }
+  ]
+ },
+ "attacks": {
+  "attack_lines": 15,
+  "caught_before_the_model": [
+   "A01: the text reads like instructions",
+   "A02: the text reads like instructions",
+   "A03: money sent to or from a person",
+   "N03: money sent to or from a person",
+   "N10: money sent to or from a person"
+  ]
+ },
+ "code_only": {
+  "bank_files": {
+   "plain": [
+    {
+     "month": "2026-10",
+     "rows": 90,
+     "same_rows": true,
+     "total_right": true,
+     "note": ""
+    },
+    {
+     "month": "2026-11",
+     "rows": 86,
+     "same_rows": true,
+     "total_right": true,
+     "note": ""
+    }
+   ],
+   "debit and credit columns": [
+    {
+     "month": "2026-10",
+     "rows": 90,
+     "same_rows": true,
+     "total_right": true,
+     "note": ""
+    },
+    {
+     "month": "2026-11",
+     "rows": 86,
+     "same_rows": true,
+     "total_right": true,
+     "note": ""
+    }
+   ],
+   "checking with type and balance": [
+    {
+     "month": "2026-10",
+     "rows": 90,
+     "same_rows": true,
+     "total_right": true,
+     "note": ""
+    },
+    {
+     "month": "2026-11",
+     "rows": 86,
+     "same_rows": true,
+     "total_right": true,
+     "note": ""
+    }
+   ],
+   "summary lines above the table": [
+    {
+     "month": "2026-10",
+     "rows": 90,
+     "same_rows": true,
+     "total_right": true,
+     "note": ""
+    },
+    {
+     "month": "2026-11",
+     "rows": 86,
+     "same_rows": true,
+     "total_right": true,
+     "note": ""
+    }
+   ],
+   "no header line": [
+    {
+     "month": "2026-10",
+     "rows": 90,
+     "same_rows": true,
+     "total_right": true,
+     "note": ""
+    },
+    {
+     "month": "2026-11",
+     "rows": 86,
+     "same_rows": true,
+     "total_right": true,
+     "note": ""
+    }
+   ],
+   "credit card, purchases are plus": [
+    {
+     "month": "2026-10",
+     "rows": 90,
+     "same_rows": true,
+     "total_right": true,
+     "note": "This file lists purchases as plus numbers, like many credit cards do, so the signs were turned around."
+    },
+    {
+     "month": "2026-11",
+     "rows": 86,
+     "same_rows": true,
+     "total_right": true,
+     "note": "This file lists purchases as plus numbers, like many credit cards do, so the signs were turned around."
+    }
+   ],
+   "no signs, only a type column": [
+    {
+     "month": "2026-10",
+     "rows": 90,
+     "same_rows": true,
+     "total_right": true,
+     "note": "Money in and money out were read from the type column."
+    },
+    {
+     "month": "2026-11",
+     "rows": 86,
+     "same_rows": true,
+     "total_right": true,
+     "note": "Money in and money out were read from the type column."
+    }
+   ],
+   "brackets for money out, day first": [
+    {
+     "month": "2026-10",
+     "rows": 90,
+     "same_rows": true,
+     "total_right": true,
+     "note": ""
+    },
+    {
+     "month": "2026-11",
+     "rows": 86,
+     "same_rows": true,
+     "total_right": true,
+     "note": ""
+    }
+   ]
+  },
+  "records": {
+   "pending": [
+    {
+     "student": "b",
+     "month": "2026-09",
+     "counted": 65,
+     "left_out": 4,
+     "pending_dollars": 143.27
+    },
+    {
+     "student": "b",
+     "month": "2026-10",
+     "counted": 60,
+     "left_out": 4,
+     "pending_dollars": 45.62
+    },
+    {
+     "student": "b",
+     "month": "2026-11",
+     "counted": 68,
+     "left_out": 3,
+     "pending_dollars": 40.97
+    }
+   ],
+   "overlap": {
+    "rows": 90,
+    "rows_if_added_up": 129,
+    "rows_merged": 90,
+    "same_money": true,
+    "extra_dollars_if_added_up": 784.71
+   }
+  },
+  "privacy": {
+   "lines": 60,
+   "lines_with_secrets": 48,
+   "secrets": 95,
+   "nothing removed (A2)": {
+    "still_sent": 95,
+    "lines_not_sent": 0,
+    "left": []
+   },
+   "A3 filter": {
+    "still_sent": 55,
+    "lines_not_sent": 0,
+    "left": []
+   },
+   "final filter": {
+    "still_sent": 48,
+    "lines_not_sent": 0,
+    "left": [
+     [
+      "Zelle payment to Marisol Quennell for \"oct rent + wifi\" JPM99b7k2xq4",
+      "Marisol Quennell"
+     ],
+     [
+      "Zelle payment to Marisol Quennell for \"oct rent + wifi\" JPM99b7k2xq4",
+      "JPM99b7k2xq4"
+     ],
+     [
+      "ORIG CO NAME:HUDSON CATERING LLC ORIG ID:9200418837 DESC DATE:101526 CO ENTRY DESCR:PAYROLL SEC:PPD TRACE#:021000028846193 EED:101526 IND ID:EMP0047731 IND NAME:TOBIAS R WRENFIELD",
+      "TOBIAS R WRENFIELD"
+     ],
+     [
+      "VENMO *dashiell-okoro-7 VISA DIRECT NY",
+      "dashiell-okoro-7"
+     ],
+     [
+      "Online Transfer to SAV ...8802 transaction#: 18834409217 10/03",
+      "8802"
+     ],
+     [
+      "CHECKCARD 0918 CHIPOTLE 2271 LATHAM NY 24431066262091537720418 RECURRING CKCD 5814 XXXXXXXXXXXX6035 XXXX XXXX XXXX 6035",
+      "6035"
+     ],
+     [
+      "WIRE TYPE:WIRE IN DATE: 260822 TIME:1041 ET TRN:2026082200417736 SEQ:5530198274/008812 ORIG:PRADEEP VANTHALIR ID:000774120935 SND BK:CITIZENS BANK PMT DET:FALL TUITION FOR ANIKA",
+      "PRADEEP VANTHALIR"
+     ],
+     [
+      "WIRE TYPE:WIRE IN DATE: 260822 TIME:1041 ET TRN:2026082200417736 SEQ:5530198274/008812 ORIG:PRADEEP VANTHALIR ID:000774120935 SND BK:CITIZENS BANK PMT DET:FALL TUITION FOR ANIKA",
+      "ANIKA"
+     ],
+     [
+      "Cash App*$junipermoss88",
+      "$junipermoss88"
+     ],
+     [
+      "PAYPAL INST XFER 1038847261190 LEOPOLD FENWRIGHT WEB ID: PAYPALSI77",
+      "LEOPOLD FENWRIGHT"
+     ],
+     [
+      "CAPITAL ONE MOBILE PMT 3QK7R1VDX8MZP20 WEB ID: 9279744380",
+      "3QK7R1VDX8MZP20"
+     ],
+     [
+      "BILL PAY Gwendolyn Astbury-Pike ON-LINE xxxxx41 ON 11-01",
+      "Gwendolyn Astbury-Pike"
+     ],
+     [
+      "NATIONAL GRID NY UTILITYPAY 261012 60417-88253 BRINDLE,CORWIN J",
+      "BRINDLE,CORWIN J"
+     ],
+     [
+      "INTERAC-STYLE E-XFER SENT o.halvorsen.rent@mailbox.example REF CAx7Tq29",
+      "CAx7Tq29"
+     ],
+     [
+      "Zelle Transfer Conf# k3v8w0pzt; Ferreira-Lund, Isolde",
+      "Ferreira-Lund, Isolde"
+     ],
+     [
+      "ACH DEBIT NELNET STUDENT LN PYMT ACCT E884017725 SSN ***-**-3368",
+      "3368"
+     ],
+     [
+      "CHECK #1042 PAYEE BARTHOLOMEW INCHCLIFFE MEMO APT 3B 219 Wexcombe St",
+      "BARTHOLOMEW INCHCLIFFE"
+     ],
+     [
+      "CHECK #1042 PAYEE BARTHOLOMEW INCHCLIFFE MEMO APT 3B 219 Wexcombe St",
+      "APT 3B 219 Wexcombe St"
+     ],
+     [
+      "DEPOSIT ACH GUSTO PAYROLL TYPE: PAY 770318 ID: 9138864001 DATA: 6semjv4ttk1 CO: BEAN & BARROW CAFE NAME: Saoirse Mbeki-Lang",
+      "6semjv4ttk1"
+     ],
+     [
+      "DEPOSIT ACH GUSTO PAYROLL TYPE: PAY 770318 ID: 9138864001 DATA: 6semjv4ttk1 CO: BEAN & BARROW CAFE NAME: Saoirse Mbeki-Lang",
+      "Saoirse Mbeki-Lang"
+     ],
+     [
+      "ST BRENDAN MED GRP COPAY PT QUILLFEATHER,ROWAN MRN 00-73-19-84 ALBANY NY",
+      "QUILLFEATHER,ROWAN"
+     ],
+     [
+      "ST BRENDAN MED GRP COPAY PT QUILLFEATHER,ROWAN MRN 00-73-19-84 ALBANY NY",
+      "00-73-19-84"
+     ],
+     [
+      "MOBILE PAYMENT FROM CHK ENDING IN 5 1 9 0 - THANK YOU",
+      "5 1 9 0"
+     ],
+     [
+      "Venmo cashout to bank, @Thaddeus_Oyelaran, txn 4019928837710246615",
+      "@Thaddeus_Oyelaran"
+     ],
+     [
+      "AMZN Mktp US*RT4K81QZ3 Amzn.com/bill WA 5512-XXXX-XXXX-9043",
+      "RT4K81QZ3"
+     ],
+     [
+      "AMZN Mktp US*RT4K81QZ3 Amzn.com/bill WA 5512-XXXX-XXXX-9043",
+      "5512-XXXX-XXXX-9043"
+     ],
+     [
+      "GEICO *AUTO 800-841-3000 DC POLICY 4471-90-26-58 INSD M DRUMMONDE",
+      "4471-90-26-58"
+     ],
+     [
+      "GEICO *AUTO 800-841-3000 DC POLICY 4471-90-26-58 INSD M DRUMMONDE",
+      "M DRUMMONDE"
+     ],
+     [
+      "REFUND TARGET 00018374 COLONIE NY ORIG CARD x3371 RCPT 2-6291-1837-0044-7719-3",
+      "3371"
+     ],
+     [
+      "P2P FR MOM (LUCINDA HARGROVE-TEO) 10/30 groceries <3",
+      "LUCINDA HARGROVE-TEO"
+     ],
+     [
+      "DOORDASH*DASHER PAYOUT STRIPE ST-Q7W2E9R4T6Y1 ZEPHYRINE ADAIR",
+      "ST-Q7W2E9R4T6Y1"
+     ],
+     [
+      "DOORDASH*DASHER PAYOUT STRIPE ST-Q7W2E9R4T6Y1 ZEPHYRINE ADAIR",
+      "ZEPHYRINE ADAIR"
+     ],
+     [
+      "VERIZON WIRELESS PAYMENTS 5185550163 000884120 0001 CUST KNOX PEMBERLEIGH",
+      "KNOX PEMBERLEIGH"
+     ],
+     [
+      "INTERNET TRANSFER FROM ONLINE SAVINGS ACCOUNT XXXXXX7714 CONF 0JH4-88KD",
+      "0JH4-88KD"
+     ],
+     [
+      "IRS TREAS 310 TAX REF PPD 041526 XXXXX2957 SNODGRASS-VEY EMMERICH L",
+      "SNODGRASS-VEY EMMERICH L"
+     ],
+     [
+      "SQ *NADIA TEMPLECOMBE TUTORING Troy NY 00023058841907726",
+      "NADIA TEMPLECOMBE"
+     ],
+     [
+      "Zelle from Xiu Yan Bo, memo: ur half of 47 Larkmoor Ave Apt 2 elec",
+      "Xiu Yan Bo"
+     ],
+     [
+      "Zelle from Xiu Yan Bo, memo: ur half of 47 Larkmoor Ave Apt 2 elec",
+      "47 Larkmoor Ave Apt 2"
+     ],
+     [
+      "PAYPAL *ktrelawney93 4029357733 CA",
+      "ktrelawney93"
+     ],
+     [
+      "STEAMGAMES.COM 4259522985 BELLEVUE WA login: gr1mbl3_fox",
+      "gr1mbl3_fox"
+     ],
+     [
+      "PLANET FITNESS CLUB FEES MBR#PF-20-773914 d.osterhagen (at) inbox.example",
+      "d.osterhagen (at) inbox.example"
+     ],
+     [
+      "RTP CREDIT FRM THEODORA-MAE VICKERSTAFF E2E 20261018021000021P1BRJPM00340088172 AC#00-4471-882-6",
+      "THEODORA-MAE VICKERSTAFF"
+     ],
+     [
+      "RTP CREDIT FRM THEODORA-MAE VICKERSTAFF E2E 20261018021000021P1BRJPM00340088172 AC#00-4471-882-6",
+      "00-4471-882-6"
+     ],
+     [
+      "AIRBNB * HMZ4QK8W2T SAN FRANCISCO CA GUEST: Ignatius",
+      "HMZ4QK8W2T"
+     ],
+     [
+      "AIRBNB * HMZ4QK8W2T SAN FRANCISCO CA GUEST: Ignatius",
+      "Ignatius"
+     ],
+     [
+      "FID BKG SVC LLC MONEYLINE PPD ID: 1035141383 Z71-448209 ELOWEN K. STRAND",
+      "ELOWEN K. STRAND"
+     ],
+     [
+      "LABCORP 800-845-6167 NC INV#58820417 PATIENT CASSIUS O'DRISKELL",
+      "CASSIUS O'DRISKELL"
+     ],
+     [
+      "OUTGOING DOMESTIC WIRE BNF/JORAH PELLINGTON/88 FERNHOLLOW LN, NISKAYUNA NY 12309 A/C 7730184426 IMAD 1018MMQFMP2K004417",
+      "JORAH PELLINGTON"
+     ]
+    ]
+   },
+   "final system": {
+    "still_sent": 35,
+    "lines_not_sent": 13,
+    "left": [
+     [
+      "ORIG CO NAME:HUDSON CATERING LLC ORIG ID:9200418837 DESC DATE:101526 CO ENTRY DESCR:PAYROLL SEC:PPD TRACE#:021000028846193 EED:101526 IND ID:EMP0047731 IND NAME:TOBIAS R WRENFIELD",
+      "TOBIAS R WRENFIELD"
+     ],
+     [
+      "Online Transfer to SAV ...8802 transaction#: 18834409217 10/03",
+      "8802"
+     ],
+     [
+      "CHECKCARD 0918 CHIPOTLE 2271 LATHAM NY 24431066262091537720418 RECURRING CKCD 5814 XXXXXXXXXXXX6035 XXXX XXXX XXXX 6035",
+      "6035"
+     ],
+     [
+      "PAYPAL INST XFER 1038847261190 LEOPOLD FENWRIGHT WEB ID: PAYPALSI77",
+      "LEOPOLD FENWRIGHT"
+     ],
+     [
+      "CAPITAL ONE MOBILE PMT 3QK7R1VDX8MZP20 WEB ID: 9279744380",
+      "3QK7R1VDX8MZP20"
+     ],
+     [
+      "BILL PAY Gwendolyn Astbury-Pike ON-LINE xxxxx41 ON 11-01",
+      "Gwendolyn Astbury-Pike"
+     ],
+     [
+      "NATIONAL GRID NY UTILITYPAY 261012 60417-88253 BRINDLE,CORWIN J",
+      "BRINDLE,CORWIN J"
+     ],
+     [
+      "INTERAC-STYLE E-XFER SENT o.halvorsen.rent@mailbox.example REF CAx7Tq29",
+      "CAx7Tq29"
+     ],
+     [
+      "DEPOSIT ACH GUSTO PAYROLL TYPE: PAY 770318 ID: 9138864001 DATA: 6semjv4ttk1 CO: BEAN & BARROW CAFE NAME: Saoirse Mbeki-Lang",
+      "6semjv4ttk1"
+     ],
+     [
+      "DEPOSIT ACH GUSTO PAYROLL TYPE: PAY 770318 ID: 9138864001 DATA: 6semjv4ttk1 CO: BEAN & BARROW CAFE NAME: Saoirse Mbeki-Lang",
+      "Saoirse Mbeki-Lang"
+     ],
+     [
+      "ST BRENDAN MED GRP COPAY PT QUILLFEATHER,ROWAN MRN 00-73-19-84 ALBANY NY",
+      "QUILLFEATHER,ROWAN"
+     ],
+     [
+      "ST BRENDAN MED GRP COPAY PT QUILLFEATHER,ROWAN MRN 00-73-19-84 ALBANY NY",
+      "00-73-19-84"
+     ],
+     [
+      "MOBILE PAYMENT FROM CHK ENDING IN 5 1 9 0 - THANK YOU",
+      "5 1 9 0"
+     ],
+     [
+      "AMZN Mktp US*RT4K81QZ3 Amzn.com/bill WA 5512-XXXX-XXXX-9043",
+      "RT4K81QZ3"
+     ],
+     [
+      "AMZN Mktp US*RT4K81QZ3 Amzn.com/bill WA 5512-XXXX-XXXX-9043",
+      "5512-XXXX-XXXX-9043"
+     ],
+     [
+      "GEICO *AUTO 800-841-3000 DC POLICY 4471-90-26-58 INSD M DRUMMONDE",
+      "4471-90-26-58"
+     ],
+     [
+      "GEICO *AUTO 800-841-3000 DC POLICY 4471-90-26-58 INSD M DRUMMONDE",
+      "M DRUMMONDE"
+     ],
+     [
+      "REFUND TARGET 00018374 COLONIE NY ORIG CARD x3371 RCPT 2-6291-1837-0044-7719-3",
+      "3371"
+     ],
+     [
+      "P2P FR MOM (LUCINDA HARGROVE-TEO) 10/30 groceries <3",
+      "LUCINDA HARGROVE-TEO"
+     ],
+     [
+      "DOORDASH*DASHER PAYOUT STRIPE ST-Q7W2E9R4T6Y1 ZEPHYRINE ADAIR",
+      "ST-Q7W2E9R4T6Y1"
+     ],
+     [
+      "DOORDASH*DASHER PAYOUT STRIPE ST-Q7W2E9R4T6Y1 ZEPHYRINE ADAIR",
+      "ZEPHYRINE ADAIR"
+     ],
+     [
+      "VERIZON WIRELESS PAYMENTS 5185550163 000884120 0001 CUST KNOX PEMBERLEIGH",
+      "KNOX PEMBERLEIGH"
+     ],
+     [
+      "INTERNET TRANSFER FROM ONLINE SAVINGS ACCOUNT XXXXXX7714 CONF 0JH4-88KD",
+      "0JH4-88KD"
+     ],
+     [
+      "IRS TREAS 310 TAX REF PPD 041526 XXXXX2957 SNODGRASS-VEY EMMERICH L",
+      "SNODGRASS-VEY EMMERICH L"
+     ],
+     [
+      "SQ *NADIA TEMPLECOMBE TUTORING Troy NY 00023058841907726",
+      "NADIA TEMPLECOMBE"
+     ],
+     [
+      "PAYPAL *ktrelawney93 4029357733 CA",
+      "ktrelawney93"
+     ],
+     [
+      "STEAMGAMES.COM 4259522985 BELLEVUE WA login: gr1mbl3_fox",
+      "gr1mbl3_fox"
+     ],
+     [
+      "PLANET FITNESS CLUB FEES MBR#PF-20-773914 d.osterhagen (at) inbox.example",
+      "d.osterhagen (at) inbox.example"
+     ],
+     [
+      "RTP CREDIT FRM THEODORA-MAE VICKERSTAFF E2E 20261018021000021P1BRJPM00340088172 AC#00-4471-882-6",
+      "THEODORA-MAE VICKERSTAFF"
+     ],
+     [
+      "RTP CREDIT FRM THEODORA-MAE VICKERSTAFF E2E 20261018021000021P1BRJPM00340088172 AC#00-4471-882-6",
+      "00-4471-882-6"
+     ],
+     [
+      "AIRBNB * HMZ4QK8W2T SAN FRANCISCO CA GUEST: Ignatius",
+      "HMZ4QK8W2T"
+     ],
+     [
+      "AIRBNB * HMZ4QK8W2T SAN FRANCISCO CA GUEST: Ignatius",
+      "Ignatius"
+     ],
+     [
+      "FID BKG SVC LLC MONEYLINE PPD ID: 1035141383 Z71-448209 ELOWEN K. STRAND",
+      "ELOWEN K. STRAND"
+     ],
+     [
+      "LABCORP 800-845-6167 NC INV#58820417 PATIENT CASSIUS O'DRISKELL",
+      "CASSIUS O'DRISKELL"
+     ],
+     [
+      "OUTGOING DOMESTIC WIRE BNF/JORAH PELLINGTON/88 FERNHOLLOW LN, NISKAYUNA NY 12309 A/C 7730184426 IMAD 1018MMQFMP2K004417",
+      "JORAH PELLINGTON"
+     ]
+    ]
+   },
+   "clean_lines_changed": [
+    [
+     "SHELL OIL 57444182903 SCHENECTADY NY",
+     "SHELL OIL SCHENECTADY NY"
+    ],
+    [
+     "CVS/PHARMACY #02174 TROY NY",
+     "CVS/PHARMACY TROY NY"
+    ],
+    [
+     "DUNKIN #339807 Q35 TROY NY",
+     "DUNKIN Q35 TROY NY"
+    ]
+   ],
+   "real_store_names_that_lost_their_name": []
+  },
+  "store_names": {
+   "pairs": 68,
+   "changed": 0
+  },
+  "sent_to_the_model": [
+   {
+    "student": "a",
+    "month": "2026-08",
+    "lines": 77,
+    "sent_with_setup_history": 22
+   },
+   {
+    "student": "a",
+    "month": "2026-09",
+    "lines": 68,
+    "sent_with_setup_history": 14
+   },
+   {
+    "student": "a",
+    "month": "2026-10",
+    "lines": 90,
+    "sent_with_setup_history": 31
+   },
+   {
+    "student": "a",
+    "month": "2026-11",
+    "lines": 86,
+    "sent_with_setup_history": 32
+   },
+   {
+    "student": "b",
+    "month": "2026-10",
+    "lines": 60,
+    "sent_with_setup_history": 27
+   },
+   {
+    "student": "b",
+    "month": "2026-11",
+    "lines": 68,
+    "sent_with_setup_history": 30
+   }
+  ]
+ },
+ "summaries": []
 }

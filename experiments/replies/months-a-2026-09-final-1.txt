@@ -1,0 +1,14 @@
+1 | Fees | sure
+2 | Shopping | sure
+3 | Transport | sure
+4 | Groceries | unsure
+5 | Subscriptions | sure
+6 | Entertainment | sure
+7 | Groceries | unsure
+8 | Entertainment | unsure
+9 | Health | unsure
+10 | Dining | sure
+11 | Shopping | unsure
+12 | Health | sure
+13 | Dining | sure
+14 | Groceries | unsure

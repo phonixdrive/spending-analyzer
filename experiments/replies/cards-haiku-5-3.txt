@@ -1,0 +1,60 @@
+1 | Rent & Utilities | sure
+2 | Shopping | unsure
+3 | Shopping | sure
+4 | Rent & Utilities | sure
+5 | Entertainment | unsure
+6 | Shopping | sure
+7 | Health | sure
+8 | Health | sure
+9 | Shopping | unsure
+10 | Health | sure
+11 | Subscriptions | sure
+12 | Dining | unsure
+13 | Shopping | unsure
+14 | Dining | sure
+15 | Health | sure
+16 | Rent & Utilities | sure
+17 | Health | sure
+18 | Subscriptions | sure
+19 | Health | sure
+20 | Groceries | unsure
+21 | Entertainment | unsure
+22 | Entertainment | sure
+23 | Subscriptions | sure
+24 | Fees | unsure
+25 | Transport | sure
+26 | Transport | sure
+27 | Dining | unsure
+28 | Entertainment | unsure
+29 | Subscriptions | sure
+30 | Shopping | sure
+31 | Rent & Utilities | sure
+32 | Subscriptions | sure
+33 | Groceries | sure
+34 | Rent & Utilities | unsure
+35 | Health | sure
+36 | Rent & Utilities | sure
+37 | Health | sure
+38 | Shopping | unsure
+39 | Shopping | unsure
+40 | Groceries | sure
+41 | Shopping | unsure
+42 | Shopping | sure
+43 | Dining | sure
+44 | Shopping | sure
+45 | Groceries | sure
+46 | Dining | sure
+47 | Health | sure
+48 | Health | sure
+49 | Dining | unsure
+50 | Entertainment | sure
+51 | Entertainment | sure
+52 | Dining | sure
+53 | Subscriptions | sure
+54 | Subscriptions | unsure
+55 | Shopping | unsure
+56 | Transport | sure
+57 | Shopping | sure
+58 | Transport | sure
+59 | Subscriptions | sure
+60 | Shopping | unsure
