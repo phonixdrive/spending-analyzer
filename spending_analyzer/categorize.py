@@ -140,7 +140,13 @@ def read_reply(reply, n_lines):
 
 
 # ---------- after the model ----------
-def check_answer(charge, answer, history):
+def two_match_rule(charge, category, past):
+    """Are there enough past answers at this store with the same category and a close amount?"""
+    close = [p for p in past if p.category == category and abs(abs(p.cents) - abs(charge.cents)) <= CLOSE * abs(charge.cents)]
+    return len(close) >= MATCHES_NEEDED
+
+
+def check_answer(charge, answer, history, rule=two_match_rule):
     """Code decides whether the model's answer may stand. Returns a Decision."""
     ask = lambda reason, guess="": Decision(charge.line, "", "ask", reason, guess)
     if answer is None:
@@ -158,14 +164,13 @@ def check_answer(charge, answer, history):
     if charge.cents > 0 and category in SPENDING and not past and not refund:
         return ask("money in, but the model called it spending", category)
     if is_mixed(store) or len({p.category for p in past}) > 1:
-        close = [p for p in past if p.category == category and abs(abs(p.cents) - abs(charge.cents)) <= CLOSE * abs(charge.cents)]
-        if len(close) < MATCHES_NEEDED:
-            return ask(f"this store sells many kinds of things, and only {len(close)} past answer(s) back up {category}", category)
-        return Decision(charge.line, category, "model", f"{len(close)} past answers with a close amount agree")
+        if not rule(charge, category, past):
+            return ask(f"this store sells many kinds of things, and your past answers do not back up {category} yet", category)
+        return Decision(charge.line, category, "model", "the model was sure, and past answers with a close amount agree")
     return Decision(charge.line, category, "model", "the model was sure")
 
 
-def categorize(charges, history, ask_model, hide_words=()):
+def categorize(charges, history, ask_model, hide_words=(), rule=two_match_rule):
     """ask_model is a function that takes a prompt and returns the reply, or None to turn the model off."""
     decided = {c.line: settle_without_model(c, history) for c in charges}
     left = [c for c in charges if decided[c.line] is None]
@@ -173,6 +178,6 @@ def categorize(charges, history, ask_model, hide_words=()):
     if left and ask_model:
         answers = read_reply(ask_model(build_prompt(left, history, hide_words)), len(left))
     for n, c in enumerate(left, 1):
-        decided[c.line] = check_answer(c, answers.get(n), history) if ask_model else \
+        decided[c.line] = check_answer(c, answers.get(n), history, rule) if ask_model else \
             Decision(c.line, "", "ask", "the language model is turned off")
     return [decided[c.line] for c in charges]

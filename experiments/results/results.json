@@ -1,0 +1,1097 @@
+{
+ "months": [
+  {
+   "student": "a",
+   "month": "2026-08",
+   "old_month": true,
+   "design": "keyword rules",
+   "repeat": 1,
+   "lines": 77,
+   "right": 65,
+   "sure_wrong": 6,
+   "asked": 6,
+   "wrong_lines": [
+    7,
+    9,
+    15,
+    23,
+    25,
+    40
+   ],
+   "asked_lines": [
+    14,
+    33,
+    49,
+    51,
+    64,
+    68
+   ],
+   "wrong_dollars": 62.64,
+   "wrong": [
+    {
+     "line": 7,
+     "text": "POS PURCHASE APPLE.COM/BILL CUPERTINO CA",
+     "cents": -499,
+     "said": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": ""
+    },
+    {
+     "line": 9,
+     "text": "TARGET T-1849 LATHAM NY",
+     "cents": -2251,
+     "said": "Shopping",
+     "truth": "Groceries",
+     "kind": ""
+    },
+    {
+     "line": 15,
+     "text": "CHECKCARD 0808 STEWARTS SHOP 345 TROY NY 50423871012",
+     "cents": -567,
+     "said": "Transport",
+     "truth": "Dining",
+     "kind": ""
+    },
+    {
+     "line": 23,
+     "text": "DOORDASH*DASHPASS SAN FRANCISCO CA",
+     "cents": -499,
+     "said": "Dining",
+     "truth": "Subscriptions",
+     "kind": ""
+    },
+    {
+     "line": 25,
+     "text": "POS PURCHASE CVS/PHARMACY #01234 TROY NY",
+     "cents": -948,
+     "said": "Health",
+     "truth": "Shopping",
+     "kind": ""
+    },
+    {
+     "line": 40,
+     "text": "CHECKCARD 0817 PLANET FIT CLUB FEES TROY NY 25860741191",
+     "cents": -1500,
+     "said": "Fees",
+     "truth": "Health",
+     "kind": ""
+    }
+   ],
+   "asked_kinds": {
+    "old month": 6
+   },
+   "total": 214853,
+   "true_total": 214853
+  },
+  {
+   "student": "a",
+   "month": "2026-08",
+   "old_month": true,
+   "design": "past answers, no LLM",
+   "repeat": 1,
+   "lines": 77,
+   "right": 55,
+   "sure_wrong": 0,
+   "asked": 22,
+   "wrong_lines": [],
+   "asked_lines": [
+    5,
+    7,
+    9,
+    13,
+    15,
+    19,
+    25,
+    27,
+    29,
+    34,
+    37,
+    42,
+    43,
+    48,
+    51,
+    55,
+    60,
+    63,
+    65,
+    68,
+    71,
+    73
+   ],
+   "wrong_dollars": 0.0,
+   "wrong": [],
+   "asked_kinds": {
+    "old month": 22
+   },
+   "total": 214853,
+   "true_total": 214853
+  },
+  {
+   "student": "a",
+   "month": "2026-09",
+   "old_month": true,
+   "design": "keyword rules",
+   "repeat": 1,
+   "lines": 68,
+   "right": 56,
+   "sure_wrong": 7,
+   "asked": 5,
+   "wrong_lines": [
+    18,
+    24,
+    26,
+    34,
+    39,
+    58,
+    66
+   ],
+   "asked_lines": [
+    7,
+    22,
+    38,
+    48,
+    53
+   ],
+   "wrong_dollars": 158.84,
+   "wrong": [
+    {
+     "line": 18,
+     "text": "PURCHASE AUTHORIZED ON 09/08 TARGET T-1849 LATHAM NY CARD 4821",
+     "cents": -2841,
+     "said": "Shopping",
+     "truth": "Groceries",
+     "kind": ""
+    },
+    {
+     "line": 24,
+     "text": "PURCHASE AUTHORIZED ON 09/10 APPLE.COM/BILL CUPERTINO CA CARD 4821",
+     "cents": -99,
+     "said": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": ""
+    },
+    {
+     "line": 26,
+     "text": "DOORDASH*DASHPASS SAN FRANCISCO CA",
+     "cents": -499,
+     "said": "Dining",
+     "truth": "Subscriptions",
+     "kind": ""
+    },
+    {
+     "line": 34,
+     "text": "WM SUPERCENTER #2341 TROY NY",
+     "cents": -3893,
+     "said": "Shopping",
+     "truth": "Groceries",
+     "kind": ""
+    },
+    {
+     "line": 39,
+     "text": "PLANET FIT CLUB FEES TROY NY",
+     "cents": -1500,
+     "said": "Fees",
+     "truth": "Health",
+     "kind": ""
+    },
+    {
+     "line": 58,
+     "text": "STEWARTS SHOP 345 TROY NY",
+     "cents": -553,
+     "said": "Transport",
+     "truth": "Dining",
+     "kind": ""
+    },
+    {
+     "line": 66,
+     "text": "POS PURCHASE COSTCO WHSE #1088 COLONIE NY",
+     "cents": -6499,
+     "said": "Groceries",
+     "truth": "Shopping",
+     "kind": ""
+    }
+   ],
+   "asked_kinds": {
+    "old month": 5
+   },
+   "total": 205354,
+   "true_total": 205354
+  },
+  {
+   "student": "a",
+   "month": "2026-09",
+   "old_month": true,
+   "design": "past answers, no LLM",
+   "repeat": 1,
+   "lines": 68,
+   "right": 55,
+   "sure_wrong": 0,
+   "asked": 13,
+   "wrong_lines": [],
+   "asked_lines": [
+    4,
+    5,
+    14,
+    18,
+    24,
+    29,
+    34,
+    38,
+    42,
+    52,
+    56,
+    58,
+    66
+   ],
+   "wrong_dollars": 0.0,
+   "wrong": [],
+   "asked_kinds": {
+    "old month": 13
+   },
+   "total": 205354,
+   "true_total": 205354
+  },
+  {
+   "student": "a",
+   "month": "2026-10",
+   "old_month": false,
+   "design": "keyword rules",
+   "repeat": 1,
+   "lines": 90,
+   "right": 64,
+   "sure_wrong": 12,
+   "asked": 14,
+   "wrong_lines": [
+    11,
+    22,
+    29,
+    35,
+    38,
+    39,
+    50,
+    59,
+    60,
+    63,
+    64,
+    70
+   ],
+   "asked_lines": [
+    3,
+    4,
+    14,
+    23,
+    48,
+    51,
+    56,
+    66,
+    71,
+    77,
+    78,
+    83,
+    86,
+    87
+   ],
+   "wrong_dollars": 131.55,
+   "wrong": [
+    {
+     "line": 11,
+     "text": "TARGET T-1849 LATHAM NY",
+     "cents": -4540,
+     "said": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "line": 22,
+     "text": "PURCHASE AUTHORIZED ON 10/08 CVS/PHARMACY #01234 TROY NY CARD 4821",
+     "cents": -331,
+     "said": "Health",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "line": 29,
+     "text": "CHECKCARD 1011 DOORDASH*DASHPASS SAN FRANCISCO CA 78464194701",
+     "cents": -499,
+     "said": "Dining",
+     "truth": "Subscriptions",
+     "kind": "regular"
+    },
+    {
+     "line": 35,
+     "text": "CHECKCARD 1012 STEWARTS SHOP 345 TROY NY 16763424963",
+     "cents": -914,
+     "said": "Transport",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "line": 38,
+     "text": "WM SUPERCENTER #2341 TROY NY",
+     "cents": -1597,
+     "said": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "line": 39,
+     "text": "APPLE.COM/BILL CUPERTINO CA",
+     "cents": -199,
+     "said": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": "sells many things"
+    },
+    {
+     "line": 50,
+     "text": "PLANET FIT CLUB FEES TROY NY",
+     "cents": -1500,
+     "said": "Fees",
+     "truth": "Health",
+     "kind": "regular"
+    },
+    {
+     "line": 59,
+     "text": "PURCHASE AUTHORIZED ON 10/20 CVS/PHARMACY #01234 TROY NY CARD 4821",
+     "cents": -492,
+     "said": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "line": 60,
+     "text": "CHECKCARD 1020 SQ *BLUE HERON COFFEE ALBANY NY 98465359160",
+     "cents": -640,
+     "said": "Fees",
+     "truth": "Dining",
+     "kind": "new store"
+    },
+    {
+     "line": 63,
+     "text": "CHECKCARD 1021 STEWARTS SHOP 345 TROY NY 11385848695",
+     "cents": -473,
+     "said": "Transport",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "line": 64,
+     "text": "PURCHASE AUTHORIZED ON 10/21 STEWARTS SHOP 345 TROY NY CARD 4821",
+     "cents": -991,
+     "said": "Transport",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "line": 70,
+     "text": "POS PURCHASE WALGREENS #12345 TROY NY",
+     "cents": -979,
+     "said": "Health",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    }
+   ],
+   "asked_kinds": {
+    "new store": 9,
+    "only the student knows": 2,
+    "regular": 3
+   },
+   "total": 218866,
+   "true_total": 218866
+  },
+  {
+   "student": "a",
+   "month": "2026-10",
+   "old_month": false,
+   "design": "past answers, no LLM",
+   "repeat": 1,
+   "lines": 90,
+   "right": 57,
+   "sure_wrong": 0,
+   "asked": 33,
+   "wrong_lines": [],
+   "asked_lines": [
+    3,
+    4,
+    11,
+    14,
+    15,
+    22,
+    23,
+    28,
+    35,
+    37,
+    38,
+    39,
+    42,
+    43,
+    44,
+    49,
+    51,
+    54,
+    56,
+    59,
+    60,
+    63,
+    64,
+    70,
+    71,
+    74,
+    76,
+    77,
+    78,
+    82,
+    83,
+    87,
+    88
+   ],
+   "wrong_dollars": 0.0,
+   "wrong": [],
+   "asked_kinds": {
+    "new store": 16,
+    "sells many things": 15,
+    "only the student knows": 2
+   },
+   "total": 218866,
+   "true_total": 218866
+  },
+  {
+   "student": "a",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "keyword rules",
+   "repeat": 1,
+   "lines": 86,
+   "right": 61,
+   "sure_wrong": 11,
+   "asked": 14,
+   "wrong_lines": [
+    5,
+    14,
+    15,
+    25,
+    30,
+    37,
+    38,
+    49,
+    78,
+    81,
+    82
+   ],
+   "asked_lines": [
+    8,
+    16,
+    20,
+    21,
+    23,
+    26,
+    28,
+    31,
+    48,
+    53,
+    54,
+    65,
+    66,
+    75
+   ],
+   "wrong_dollars": 246.23,
+   "wrong": [
+    {
+     "line": 5,
+     "text": "CHECKCARD 1101 TARGET T-1849 LATHAM NY 55425418155",
+     "cents": -1624,
+     "said": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "line": 14,
+     "text": "POS PURCHASE WM SUPERCENTER #2341 TROY NY",
+     "cents": -5321,
+     "said": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "line": 15,
+     "text": "COSTCO WHSE #1088 COLONIE NY",
+     "cents": -7579,
+     "said": "Groceries",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "line": 25,
+     "text": "PURCHASE AUTHORIZED ON 11/11 DOORDASH*DASHPASS SAN FRANCISCO CA CARD 4821",
+     "cents": -499,
+     "said": "Dining",
+     "truth": "Subscriptions",
+     "kind": "regular"
+    },
+    {
+     "line": 30,
+     "text": "SQ *RIVER ST MARKET TROY NY",
+     "cents": -918,
+     "said": "Groceries",
+     "truth": "Dining",
+     "kind": "exception"
+    },
+    {
+     "line": 37,
+     "text": "CHECKCARD 1114 TARGET T-1849 LATHAM NY 89726120953",
+     "cents": -2485,
+     "said": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "line": 38,
+     "text": "PURCHASE AUTHORIZED ON 11/14 WM SUPERCENTER #2341 TROY NY CARD 4821",
+     "cents": -3511,
+     "said": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "line": 49,
+     "text": "PLANET FIT CLUB FEES TROY NY",
+     "cents": -1500,
+     "said": "Fees",
+     "truth": "Health",
+     "kind": "regular"
+    },
+    {
+     "line": 78,
+     "text": "APPLE.COM/BILL CUPERTINO CA",
+     "cents": -199,
+     "said": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": "sells many things"
+    },
+    {
+     "line": 81,
+     "text": "PURCHASE AUTHORIZED ON 11/29 TARGET T-1849 LATHAM NY CARD 4821",
+     "cents": -788,
+     "said": "Shopping",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "line": 82,
+     "text": "CHECKCARD 1129 APPLE.COM/BILL CUPERTINO CA 32009324221",
+     "cents": -199,
+     "said": "Subscriptions",
+     "truth": "Entertainment",
+     "kind": "sells many things"
+    }
+   ],
+   "asked_kinds": {
+    "regular": 3,
+    "new store": 8,
+    "only the student knows": 2,
+    "sells many things": 1
+   },
+   "total": 246511,
+   "true_total": 246511
+  },
+  {
+   "student": "a",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "past answers, no LLM",
+   "repeat": 1,
+   "lines": 86,
+   "right": 54,
+   "sure_wrong": 1,
+   "asked": 31,
+   "wrong_lines": [
+    30
+   ],
+   "asked_lines": [
+    5,
+    10,
+    11,
+    14,
+    15,
+    16,
+    20,
+    23,
+    24,
+    27,
+    28,
+    31,
+    37,
+    38,
+    39,
+    45,
+    48,
+    51,
+    54,
+    64,
+    65,
+    66,
+    68,
+    70,
+    75,
+    78,
+    79,
+    81,
+    82,
+    83,
+    86
+   ],
+   "wrong_dollars": 9.18,
+   "wrong": [
+    {
+     "line": 30,
+     "text": "SQ *RIVER ST MARKET TROY NY",
+     "cents": -918,
+     "said": "Groceries",
+     "truth": "Dining",
+     "kind": "exception"
+    }
+   ],
+   "asked_kinds": {
+    "sells many things": 15,
+    "new store": 14,
+    "only the student knows": 1,
+    "refund": 1
+   },
+   "total": 246511,
+   "true_total": 246511
+  },
+  {
+   "student": "b",
+   "month": "2026-10",
+   "old_month": false,
+   "design": "keyword rules",
+   "repeat": 1,
+   "lines": 60,
+   "right": 25,
+   "sure_wrong": 7,
+   "asked": 28,
+   "wrong_lines": [
+    3,
+    9,
+    14,
+    16,
+    26,
+    30,
+    42
+   ],
+   "asked_lines": [
+    2,
+    4,
+    7,
+    8,
+    12,
+    17,
+    18,
+    19,
+    21,
+    23,
+    24,
+    27,
+    28,
+    33,
+    34,
+    39,
+    43,
+    46,
+    47,
+    49,
+    50,
+    51,
+    52,
+    54,
+    55,
+    57,
+    59,
+    60
+   ],
+   "wrong_dollars": 935.31,
+   "wrong": [
+    {
+     "line": 3,
+     "text": "ZELLE PAYMENT TO JORDAN MILLER RENT CONF# Q7X2T9KD",
+     "cents": -85000,
+     "said": "Transfers",
+     "truth": "Rent & Utilities",
+     "kind": "only the student knows"
+    },
+    {
+     "line": 9,
+     "text": "CVS/PHARMACY #07102",
+     "cents": -380,
+     "said": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "line": 14,
+     "text": "AMAZONPRIME MEMBERSHIP",
+     "cents": -749,
+     "said": "Shopping",
+     "truth": "Subscriptions",
+     "kind": "regular"
+    },
+    {
+     "line": 16,
+     "text": "TARGET 00018903",
+     "cents": -1724,
+     "said": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "line": 26,
+     "text": "TARGET 00018903",
+     "cents": -2038,
+     "said": "Shopping",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "line": 30,
+     "text": "WALGREENS #15360",
+     "cents": -640,
+     "said": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "line": 42,
+     "text": "TMOBILE POSTPAID WEB",
+     "cents": -3000,
+     "said": "Transport",
+     "truth": "Rent & Utilities",
+     "kind": "regular"
+    }
+   ],
+   "asked_kinds": {
+    "new store": 12,
+    "regular": 12,
+    "sells many things": 3,
+    "refund": 1
+   },
+   "total": 128648,
+   "true_total": 213648
+  },
+  {
+   "student": "b",
+   "month": "2026-10",
+   "old_month": false,
+   "design": "past answers, no LLM",
+   "repeat": 1,
+   "lines": 60,
+   "right": 32,
+   "sure_wrong": 0,
+   "asked": 28,
+   "wrong_lines": [],
+   "asked_lines": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    9,
+    11,
+    16,
+    17,
+    18,
+    19,
+    21,
+    23,
+    26,
+    28,
+    30,
+    33,
+    35,
+    45,
+    47,
+    49,
+    50,
+    51,
+    52,
+    53,
+    55,
+    59,
+    60
+   ],
+   "wrong_dollars": 0.0,
+   "wrong": [],
+   "asked_kinds": {
+    "regular": 2,
+    "new store": 14,
+    "only the student knows": 1,
+    "sells many things": 10,
+    "refund": 1
+   },
+   "total": 213648,
+   "true_total": 213648
+  },
+  {
+   "student": "b",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "keyword rules",
+   "repeat": 1,
+   "lines": 68,
+   "right": 24,
+   "sure_wrong": 9,
+   "asked": 35,
+   "wrong_lines": [
+    3,
+    4,
+    13,
+    28,
+    29,
+    32,
+    43,
+    56,
+    58
+   ],
+   "asked_lines": [
+    2,
+    5,
+    6,
+    7,
+    9,
+    16,
+    17,
+    19,
+    20,
+    21,
+    22,
+    24,
+    25,
+    27,
+    30,
+    31,
+    33,
+    34,
+    35,
+    37,
+    40,
+    41,
+    42,
+    44,
+    46,
+    48,
+    49,
+    50,
+    54,
+    57,
+    59,
+    60,
+    62,
+    65,
+    67
+   ],
+   "wrong_dollars": 970.84,
+   "wrong": [
+    {
+     "line": 3,
+     "text": "SPALDING",
+     "cents": -730,
+     "said": "Groceries",
+     "truth": "Shopping",
+     "kind": "new store"
+    },
+    {
+     "line": 4,
+     "text": "ZELLE PAYMENT TO JORDAN MILLER RENT CONF# Q7X2T9KD",
+     "cents": -85000,
+     "said": "Transfers",
+     "truth": "Rent & Utilities",
+     "kind": "only the student knows"
+    },
+    {
+     "line": 13,
+     "text": "RESTAURANTDEPOT.COM",
+     "cents": -2840,
+     "said": "Dining",
+     "truth": "Groceries",
+     "kind": "new store"
+    },
+    {
+     "line": 28,
+     "text": "AMAZONPRIME MEMBERSHIP",
+     "cents": -749,
+     "said": "Shopping",
+     "truth": "Subscriptions",
+     "kind": "regular"
+    },
+    {
+     "line": 29,
+     "text": "WALGREENS #15360",
+     "cents": -795,
+     "said": "Health",
+     "truth": "Dining",
+     "kind": "sells many things"
+    },
+    {
+     "line": 32,
+     "text": "TARGET 00018903",
+     "cents": -1154,
+     "said": "Shopping",
+     "truth": "Groceries",
+     "kind": "sells many things"
+    },
+    {
+     "line": 43,
+     "text": "WALMART.COM",
+     "cents": -1163,
+     "said": "Shopping",
+     "truth": "Health",
+     "kind": "sells many things"
+    },
+    {
+     "line": 56,
+     "text": "CVS/PHARMACY #07102",
+     "cents": -1653,
+     "said": "Health",
+     "truth": "Shopping",
+     "kind": "sells many things"
+    },
+    {
+     "line": 58,
+     "text": "TMOBILE POSTPAID WEB",
+     "cents": -3000,
+     "said": "Transport",
+     "truth": "Rent & Utilities",
+     "kind": "regular"
+    }
+   ],
+   "asked_kinds": {
+    "regular": 16,
+    "new store": 15,
+    "sells many things": 2,
+    "exception": 1,
+    "only the student knows": 1
+   },
+   "total": 123290,
+   "true_total": 208290
+  },
+  {
+   "student": "b",
+   "month": "2026-11",
+   "old_month": false,
+   "design": "past answers, no LLM",
+   "repeat": 1,
+   "lines": 68,
+   "right": 39,
+   "sure_wrong": 1,
+   "asked": 28,
+   "wrong_lines": [
+    20
+   ],
+   "asked_lines": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    13,
+    14,
+    19,
+    22,
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    33,
+    35,
+    40,
+    43,
+    44,
+    46,
+    49,
+    50,
+    55,
+    56,
+    63,
+    65,
+    67
+   ],
+   "wrong_dollars": 9.05,
+   "wrong": [
+    {
+     "line": 20,
+     "text": "SAFEWAY STORE 00027375",
+     "cents": -905,
+     "said": "Groceries",
+     "truth": "Dining",
+     "kind": "exception"
+    }
+   ],
+   "asked_kinds": {
+    "new store": 18,
+    "only the student knows": 2,
+    "sells many things": 8
+   },
+   "total": 208290,
+   "true_total": 208290
+  }
+ ],
+ "bills": [
+  {
+   "student": "a",
+   "month": "2026-08",
+   "real": 13,
+   "found": 13,
+   "missed": [],
+   "extra": [
+    "MCDONALDS",
+    "PANERA BREAD"
+   ]
+  },
+  {
+   "student": "a",
+   "month": "2026-09",
+   "real": 13,
+   "found": 13,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "student": "a",
+   "month": "2026-10",
+   "real": 13,
+   "found": 13,
+   "missed": [],
+   "extra": [
+    "STARBUCKS"
+   ]
+  },
+  {
+   "student": "a",
+   "month": "2026-11",
+   "real": 14,
+   "found": 14,
+   "missed": [],
+   "extra": []
+  },
+  {
+   "student": "b",
+   "month": "2026-10",
+   "real": 6,
+   "found": 6,
+   "missed": [],
+   "extra": [
+    "STARBUCKS"
+   ]
+  },
+  {
+   "student": "b",
+   "month": "2026-11",
+   "real": 6,
+   "found": 6,
+   "missed": [],
+   "extra": [
+    "STARBUCKS"
+   ]
+  }
+ ]
+}
