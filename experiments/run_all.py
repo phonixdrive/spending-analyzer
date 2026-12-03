@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
-from experiments import months
+from experiments import months, real_cards
 from experiments.common import HERE, Runs
 
 
@@ -19,6 +19,7 @@ def main():
     runs, results = Runs(), {}
     results["months"] = months.run(runs)
     results["bills"] = months.bills()
+    results["real_cards"] = real_cards.run(runs)
     (HERE / "results").mkdir(exist_ok=True)
     (HERE / "results/results.json").write_text(json.dumps(results, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     shutil.rmtree(HERE / "todo", ignore_errors=True)
