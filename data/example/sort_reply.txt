@@ -1,0 +1,13 @@
+1 | Groceries | sure
+2 | Groceries | sure
+3 | Groceries | sure
+4 | Groceries | sure
+5 | Groceries | unsure
+6 | Entertainment | sure
+7 | Groceries | unsure
+8 | Groceries | unsure
+9 | Groceries | sure
+10 | Health | sure
+11 | Groceries | sure
+12 | Groceries | sure
+13 | Groceries | sure

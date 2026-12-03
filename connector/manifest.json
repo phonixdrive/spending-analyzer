@@ -1,0 +1,28 @@
+{
+  "manifest_version": "0.3",
+  "name": "spending-analyzer",
+  "display_name": "Spending Analyzer",
+  "version": "2.0.0",
+  "description": "Sorts your bank files with you, finds your bills and answers questions about your budget.",
+  "long_description": "Reads CSV exports and PDF statements on your computer, asks you about the charges that only you can know, and works out what is left to spend, which bills are coming and what a savings goal changes. Your data is one file on your computer. The AI app you use it with reads the charges and numbers that it needs.",
+  "author": { "name": "phonixdrive", "url": "https://github.com/phonixdrive" },
+  "repository": { "type": "git", "url": "https://github.com/phonixdrive/spending-analyzer" },
+  "homepage": "https://phonixdrive.github.io/spending-analyzer/",
+  "server": {
+    "type": "node",
+    "entry_point": "server/index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/server/index.js"],
+      "env": { "SPENDING_ANALYZER_FOLDER": "${user_config.folder}", "SPENDING_ANALYZER_HIDE": "${user_config.hide}" }
+    }
+  },
+  "tools_generated": false,
+  "tools": [],
+  "user_config": {
+    "folder": { "type": "directory", "title": "Folder for your data", "description": "The app saves one file in this folder.", "required": false, "default": "${HOME}/Spending Analyzer" },
+    "hide": { "type": "string", "title": "Names to hide", "description": "Names of people that should be taken out before the AI app sorts your charges, with commas between them.", "required": false, "default": "" }
+  },
+  "compatibility": { "platforms": ["darwin", "win32", "linux"], "runtimes": { "node": ">=18.0.0" } },
+  "license": "MIT"
+}

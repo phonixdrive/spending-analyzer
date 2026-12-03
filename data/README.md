@@ -1,6 +1,21 @@
 # Data
 
-Nobody's real bank data is in this folder.
+No original bank file is in this folder. `example` is a changed copy of real card statements. `student_a` and `student_b` are made up.
+
+## example
+
+This is the student that opens first on the website. It has 212 charges from July 1 to November 20, 2026. It is not part of the tests in our paper.
+
+It started with six real credit card statements of one of us, from June to December 2026. This is what we changed.
+
+- We left out the name, the address, the account number, some stores and about every tenth charge.
+- We moved the dates of single charges by up to three days.
+- We changed the amounts, most of them by up to 20%, and gave every order a new random number. Subscriptions have a normal list price.
+- We added a checking account that is completely made up. It has the rent of $650, power, phone, pay from a campus job, money from family, savings, groceries and food.
+- The card payments are calculated from the new amounts, so they match in both accounts.
+- We added the answers (`answers.csv`), because a bank statement does not say what was bought.
+
+`sort_prompt.txt` and `sort_reply.txt` are the prompt and the reply of the language model for November. `ask_prompts.json` and `ask_replies.json` are the ones for the questions on the Ask page.
 
 ## student_a and student_b
 

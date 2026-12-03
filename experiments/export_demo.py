@@ -1,7 +1,7 @@
-"""Writes the files that the browser demo needs, straight from the Python code and the saved runs:
+"""Writes the files that the website needs, straight from the Python code and the saved runs:
 
 docs/rules.js     every word list, pattern and prompt, so that the demo cannot drift away from the Python version
-docs/samples.js   two sample months with the student's past answers and the saved reply of the model
+tests/samples.js   two months with the student's past answers and the saved reply of the model, for tests/test_demo.mjs
 data/student_*/answers_before_october.csv   the same past answers, for trying the app on the command line
 tests/demo_check.json   what the Python version says about thousands of texts and 22 files, for tests/test_demo.mjs
 """
@@ -15,7 +15,7 @@ from experiments.bank_layouts import layouts
 from experiments.common import MONTHS, ROOT, Runs, load_month, read_csv
 from experiments.months import counted_rows, setup_history
 from experiments.summaries import situations
-from spending_analyzer import categories, categorize, cleanup, explain, importer
+from spending_analyzer import ask, categories, categorize, cleanup, explain, importer, plan
 from spending_analyzer.cleanup import hide_private, store_key
 from spending_analyzer.compute import choose_records, find_bills, totals
 from spending_analyzer.history import answer_for, save_history
@@ -36,7 +36,7 @@ def rules():
         "invest": pattern(categories._INVEST), "steering": pattern(categories._STEERING), "refund": pattern(categorize._REFUND),
         "otherAlphabet": pattern(categorize._OTHER_ALPHABET), "seller": pattern(categorize._SELLER), "matchesNeeded": categorize.MATCHES_NEEDED,
         "close": categorize.CLOSE, "prompt": categorize.PROMPT, "historyRule": categorize.HISTORY_RULE, "lookAlike": categorize.LOOK_ALIKE,
-        "sellerTransfer": categorize.SELLER_TRANSFER, "explainPrompt": explain.PROMPT, "columnNames": importer._NAMES,
+        "sellerTransfer": categorize.SELLER_TRANSFER, "names": plan._NAMES, "keepUpper": sorted(plan._KEEP_UPPER), "askPrompt": ask.PROMPT, "explainPrompt": explain.PROMPT, "columnNames": importer._NAMES,
     }
 
 
@@ -81,7 +81,7 @@ def main():
     dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
     note = "// Made by experiments/export_demo.py. Do not edit by hand.\n"
     (ROOT / "docs/rules.js").write_text(note + "var RULES = " + json.dumps(rules(), ensure_ascii=False, indent=1) + ";\nif (typeof module !== 'undefined') module.exports = RULES;\n", encoding="utf-8")
-    (ROOT / "docs/samples.js").write_text(note + "var SAMPLES = " + dump(samples) + ";\nif (typeof module !== 'undefined') module.exports = SAMPLES;\n", encoding="utf-8")
+    (ROOT / "tests/samples.js").write_text(note + "var SAMPLES = " + dump(samples) + ";\nif (typeof module !== 'undefined') module.exports = SAMPLES;\n", encoding="utf-8")
 
     texts = [r["text"] for r in read_csv("data/real_cards/test.csv") + read_csv("data/real_cards/other_stores.csv")]
     texts += [r["text"] for n in (1, 2) for r in read_csv(f"data/privacy/lines_{n}.csv")]

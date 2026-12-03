@@ -1,0 +1,93 @@
+{
+ "bills": [
+  {
+   "student": "a",
+   "month": "2026-08",
+   "marked": 13,
+   "found": 13,
+   "missed": [],
+   "extra": [
+    "CAPITAL ONE MOBILE PMT",
+    "ONLINE TRANSFER TO SAV"
+   ]
+  },
+  {
+   "student": "a",
+   "month": "2026-09",
+   "marked": 13,
+   "found": 13,
+   "missed": [],
+   "extra": [
+    "CAPITAL ONE MOBILE PMT",
+    "ONLINE TRANSFER TO SAV"
+   ]
+  },
+  {
+   "student": "a",
+   "month": "2026-10",
+   "marked": 13,
+   "found": 13,
+   "missed": [],
+   "extra": [
+    "CAPITAL ONE MOBILE PMT",
+    "ONLINE TRANSFER TO SAV"
+   ]
+  },
+  {
+   "student": "a",
+   "month": "2026-11",
+   "marked": 14,
+   "found": 14,
+   "missed": [],
+   "extra": [
+    "CAPITAL ONE MOBILE PMT",
+    "ONLINE TRANSFER TO SAV",
+    "UNIV BURSAR TUITION PLAN PMT"
+   ]
+  },
+  {
+   "student": "b",
+   "month": "2026-10",
+   "marked": 6,
+   "found": 6,
+   "missed": [],
+   "extra": [
+    "ONLINE BANKING TRANSFER TO SAV"
+   ]
+  },
+  {
+   "student": "b",
+   "month": "2026-11",
+   "marked": 6,
+   "found": 6,
+   "missed": [],
+   "extra": [
+    "ONLINE BANKING TRANSFER TO SAV"
+   ]
+  }
+ ],
+ "november": {
+  "a": {
+   "bills expected": 113946,
+   "bills real": 118004,
+   "bills that came": 15,
+   "bills expected count": 15,
+   "most days off": 0,
+   "pay expected": 68098,
+   "pay real": 67149,
+   "other spending expected": 112863,
+   "other spending real": 152770
+  },
+  "b": {
+   "bills expected": 101365,
+   "bills real": 101372,
+   "bills that came": 7,
+   "bills expected count": 7,
+   "most days off": 0,
+   "pay expected": 90848,
+   "pay real": 89495,
+   "other spending expected": 114346,
+   "other spending real": 109856
+  }
+ }
+}

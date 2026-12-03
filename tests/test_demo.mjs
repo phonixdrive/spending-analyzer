@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { isDeepStrictEqual } from "node:util";
 const require = createRequire(import.meta.url);
-const P = require("../docs/pipeline.js"), SAMPLES = require("../docs/samples.js");
+const P = require("../docs/pipeline.js"), SAMPLES = require("./samples.js");
 const check = JSON.parse(readFileSync(new URL("./demo_check.json", import.meta.url), "utf8"));
 let good = 0;
 const bad = [];
