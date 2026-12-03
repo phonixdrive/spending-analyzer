@@ -1,0 +1,388 @@
+month,line,category,kind,note,bill
+2026-07,1,Rent & Utilities,,,1
+2026-07,2,Subscriptions,,,1
+2026-07,3,Dining,,,0
+2026-07,4,Transport,,,0
+2026-07,5,Income,,,0
+2026-07,6,Transport,,gas,0
+2026-07,7,Transfers,,,0
+2026-07,8,Subscriptions,,,1
+2026-07,9,Groceries,,,0
+2026-07,10,Dining,,,0
+2026-07,11,Groceries,,food run,0
+2026-07,12,Groceries,,,0
+2026-07,13,Dining,,,0
+2026-07,14,Transport,,,0
+2026-07,15,Dining,,,0
+2026-07,16,Subscriptions,,,1
+2026-07,17,Transport,,,0
+2026-07,18,Entertainment,,,0
+2026-07,19,Dining,,,0
+2026-07,20,Dining,,,0
+2026-07,21,Shopping,,,0
+2026-07,22,Subscriptions,,DashPass student plan,1
+2026-07,23,Dining,,,0
+2026-07,24,Transport,,,0
+2026-07,25,Dining,,,0
+2026-07,26,Dining,,,0
+2026-07,27,Dining,,,0
+2026-07,28,Dining,,,0
+2026-07,29,Rent & Utilities,,,1
+2026-07,30,Dining,,,0
+2026-07,31,Groceries,,food run,0
+2026-07,32,Dining,,,0
+2026-07,33,Dining,,,0
+2026-07,34,Transfers,,,0
+2026-07,35,Dining,,,0
+2026-07,36,Rent & Utilities,,,1
+2026-07,37,Health,,allergy meds,0
+2026-07,38,Income,,,0
+2026-07,39,Health,,gym membership,1
+2026-07,40,Subscriptions,,iCloud+ 50GB plan,1
+2026-07,41,Dining,,,0
+2026-07,42,Dining,,,0
+2026-07,43,Entertainment,,,0
+2026-07,44,Dining,,,0
+2026-07,45,Groceries,,,0
+2026-07,46,Dining,,,0
+2026-07,47,Subscriptions,,,1
+2026-07,48,Dining,,,0
+2026-07,49,Shopping,,apartment / dorm stuff,0
+2026-07,50,Dining,,,0
+2026-07,51,Rent & Utilities,,,1
+2026-07,52,Transfers,,,0
+2026-07,53,Transport,,,0
+2026-07,54,Groceries,,,0
+2026-07,55,Dining,,ice cream / coffee,0
+2026-07,56,Subscriptions,,Prime Student,1
+2026-07,57,Transport,,,0
+2026-07,58,Fees,,,0
+2026-07,59,Shopping,,,0
+2026-07,60,Shopping,,,0
+2026-07,61,Shopping,,,0
+2026-07,62,Groceries,,,0
+2026-07,63,Groceries,,,0
+2026-07,64,Transfers,,,0
+2026-07,65,Income,,,0
+2026-07,66,Fees,,,1
+2026-08,1,Rent & Utilities,,,1
+2026-08,2,Subscriptions,,,1
+2026-08,3,Dining,,,0
+2026-08,4,Dining,,,0
+2026-08,5,Health,,,0
+2026-08,6,Dining,,,0
+2026-08,7,Entertainment,,in-app purchase in a game,0
+2026-08,8,Dining,,,0
+2026-08,9,Groceries,,food run,0
+2026-08,10,Subscriptions,,,1
+2026-08,11,Dining,,,0
+2026-08,12,Dining,,,0
+2026-08,13,Shopping,,,0
+2026-08,14,Dining,,,0
+2026-08,15,Dining,,ice cream / coffee,0
+2026-08,16,Dining,,,0
+2026-08,17,Transport,,,0
+2026-08,18,Subscriptions,,,1
+2026-08,19,Groceries,,bulk food,0
+2026-08,20,Dining,,,0
+2026-08,21,Transfers,,,0
+2026-08,22,Transport,,,0
+2026-08,23,Subscriptions,,DashPass student plan,1
+2026-08,24,Dining,,,0
+2026-08,25,Shopping,,toiletries,0
+2026-08,26,Shopping,,,0
+2026-08,27,Fees,,,0
+2026-08,28,Dining,,,0
+2026-08,29,Dining,,,0
+2026-08,30,Groceries,,,0
+2026-08,31,Income,,,0
+2026-08,32,Rent & Utilities,,,1
+2026-08,33,Dining,,,0
+2026-08,34,Transport,,,0
+2026-08,35,Transfers,,,0
+2026-08,36,Rent & Utilities,,,1
+2026-08,37,Transport,,,0
+2026-08,38,Dining,,,0
+2026-08,39,Groceries,,,0
+2026-08,40,Health,,gym membership,1
+2026-08,41,Subscriptions,,iCloud+ 50GB plan,1
+2026-08,42,Transport,,,0
+2026-08,43,Shopping,,headphones,0
+2026-08,44,Dining,,,0
+2026-08,45,Dining,,,0
+2026-08,46,Subscriptions,,,1
+2026-08,47,Transport,,,0
+2026-08,48,Fees,,parking ticket,0
+2026-08,49,Dining,,,0
+2026-08,50,Groceries,,,0
+2026-08,51,Dining,,,0
+2026-08,52,Rent & Utilities,,,1
+2026-08,53,Transport,,,0
+2026-08,54,Groceries,,,0
+2026-08,55,Entertainment,,,0
+2026-08,56,Transfers,,,0
+2026-08,57,Shopping,,,0
+2026-08,58,Dining,,,0
+2026-08,59,Transfers,,,0
+2026-08,60,Shopping,,apartment / dorm stuff,0
+2026-08,61,Transport,,,0
+2026-08,62,Subscriptions,,Prime Student,1
+2026-08,63,Transport,,gas,0
+2026-08,64,Dining,,,0
+2026-08,65,Shopping,,apartment stuff,0
+2026-08,66,Income,,,0
+2026-08,67,Groceries,,,0
+2026-08,68,Entertainment,,bowling,0
+2026-08,69,Dining,,,0
+2026-08,70,Dining,,,0
+2026-08,71,Groceries,,,0
+2026-08,72,Dining,,,0
+2026-08,73,Shopping,,textbook,0
+2026-08,74,Fees,,,1
+2026-08,75,Shopping,,,0
+2026-08,76,Transport,,,0
+2026-08,77,Transfers,,,0
+2026-09,1,Rent & Utilities,,,1
+2026-09,2,Transport,,,0
+2026-09,3,Subscriptions,,,1
+2026-09,4,Fees,,,0
+2026-09,5,Shopping,,,0
+2026-09,6,Groceries,,,0
+2026-09,7,Dining,,,0
+2026-09,8,Groceries,,,0
+2026-09,9,Dining,,,0
+2026-09,10,Subscriptions,,,1
+2026-09,11,Shopping,,,0
+2026-09,12,Dining,,,0
+2026-09,13,Groceries,,,0
+2026-09,14,Transport,,gas,0
+2026-09,15,Groceries,,,0
+2026-09,16,Dining,,,0
+2026-09,17,Dining,,,0
+2026-09,18,Groceries,,food run,0
+2026-09,19,Transport,,,0
+2026-09,20,Transport,,,0
+2026-09,21,Subscriptions,,,1
+2026-09,22,Dining,,,0
+2026-09,23,Dining,,,0
+2026-09,24,Entertainment,,one-off app purchase,0
+2026-09,25,Income,,,0
+2026-09,26,Subscriptions,,DashPass student plan,1
+2026-09,27,Transfers,,,0
+2026-09,28,Rent & Utilities,,,1
+2026-09,29,Entertainment,,,0
+2026-09,30,Shopping,,,0
+2026-09,31,Transfers,,,0
+2026-09,32,Transfers,,,0
+2026-09,33,Transport,,,0
+2026-09,34,Groceries,,food run,0
+2026-09,35,Rent & Utilities,,,1
+2026-09,36,Dining,,,0
+2026-09,37,Dining,,,0
+2026-09,38,Shopping,,"phone case, unknown seller",0
+2026-09,39,Health,,gym membership,1
+2026-09,40,Transport,,,0
+2026-09,41,Dining,,,0
+2026-09,42,Health,,cold medicine,0
+2026-09,43,Subscriptions,,iCloud+ 50GB plan,1
+2026-09,44,Dining,,,0
+2026-09,45,Dining,,,0
+2026-09,46,Dining,,,0
+2026-09,47,Dining,,,0
+2026-09,48,Dining,,,0
+2026-09,49,Subscriptions,,,1
+2026-09,50,Groceries,,,0
+2026-09,51,Dining,,,0
+2026-09,52,Shopping,,apartment / dorm stuff,0
+2026-09,53,Dining,,,0
+2026-09,54,Dining,,,0
+2026-09,55,Rent & Utilities,,,1
+2026-09,56,Health,,copay,0
+2026-09,57,Transfers,,,0
+2026-09,58,Dining,,ice cream / coffee,0
+2026-09,59,Dining,,,0
+2026-09,60,Income,,,0
+2026-09,61,Dining,,,0
+2026-09,62,Subscriptions,,Prime Student,1
+2026-09,63,Dining,,,0
+2026-09,64,Entertainment,,,0
+2026-09,65,Transport,,,0
+2026-09,66,Shopping,,desk chair,0
+2026-09,67,Groceries,,,0
+2026-09,68,Fees,,,1
+2026-10,1,Rent & Utilities,regular,,1
+2026-10,2,Subscriptions,regular,,1
+2026-10,3,Shopping,new store,,0
+2026-10,4,Dining,new store,,0
+2026-10,5,Transport,regular,,0
+2026-10,6,Transport,regular,,0
+2026-10,7,Dining,regular,,0
+2026-10,8,Transport,regular,,0
+2026-10,9,Transport,regular,,0
+2026-10,10,Groceries,regular,,0
+2026-10,11,Groceries,sells many things,food run,0
+2026-10,12,Subscriptions,regular,,1
+2026-10,13,Groceries,regular,,0
+2026-10,14,Health,new store,,0
+2026-10,15,Shopping,sells many things,things for the apartment,0
+2026-10,16,Transfers,person,,0
+2026-10,17,Dining,regular,,0
+2026-10,18,Dining,regular,,0
+2026-10,19,Dining,regular,,0
+2026-10,20,Groceries,regular,,0
+2026-10,21,Groceries,regular,,0
+2026-10,22,Shopping,sells many things,makeup and school things,0
+2026-10,23,Transfers,only the student knows,"tuition plan, kept out of monthly spending",0
+2026-10,24,Subscriptions,regular,,1
+2026-10,25,Income,regular,,0
+2026-10,26,Dining,regular,,0
+2026-10,27,Groceries,regular,,0
+2026-10,28,Groceries,sells many things,bulk food,0
+2026-10,29,Subscriptions,regular,,1
+2026-10,30,Dining,regular,,0
+2026-10,31,Dining,regular,,0
+2026-10,32,Groceries,regular,,0
+2026-10,33,Shopping,regular,,0
+2026-10,34,Groceries,regular,,0
+2026-10,35,Groceries,sells many things,milk and eggs,0
+2026-10,36,Rent & Utilities,regular,,1
+2026-10,37,Shopping,sells many things,things for the apartment,0
+2026-10,38,Groceries,sells many things,food run,0
+2026-10,39,Entertainment,sells many things,game,0
+2026-10,40,Dining,regular,,0
+2026-10,41,Dining,regular,,0
+2026-10,42,Shopping,sells many things,things for the apartment,0
+2026-10,43,Dining,new store,,0
+2026-10,44,Subscriptions,new store,,1
+2026-10,45,Transfers,regular,,0
+2026-10,46,Transport,regular,,0
+2026-10,47,Rent & Utilities,regular,,1
+2026-10,48,Dining,regular,,0
+2026-10,49,Fees,new store,,0
+2026-10,50,Health,regular,,1
+2026-10,51,Dining,only the student knows,cash for food trucks,0
+2026-10,52,Subscriptions,regular,,1
+2026-10,53,Dining,regular,,0
+2026-10,54,Transport,sells many things,gas,0
+2026-10,55,Transport,regular,,0
+2026-10,56,Shopping,new store,,0
+2026-10,57,Subscriptions,regular,,1
+2026-10,58,Dining,regular,,0
+2026-10,59,Dining,sells many things,snack and a drink,0
+2026-10,60,Dining,new store,,0
+2026-10,61,Dining,regular,,0
+2026-10,62,Transport,regular,,0
+2026-10,63,Dining,sells many things,coffee or a snack,0
+2026-10,64,Dining,sells many things,coffee or a snack,0
+2026-10,65,Rent & Utilities,regular,,1
+2026-10,66,Dining,regular,,0
+2026-10,67,Dining,regular,,0
+2026-10,68,Income,regular,,0
+2026-10,69,Shopping,regular,,0
+2026-10,70,Shopping,sells many things,makeup and school things,0
+2026-10,71,Entertainment,new store,,0
+2026-10,72,Transfers,regular,,0
+2026-10,73,Dining,regular,,0
+2026-10,74,Entertainment,new store,,0
+2026-10,75,Subscriptions,regular,,1
+2026-10,76,Transport,sells many things,gas,0
+2026-10,77,Shopping,new store,,0
+2026-10,78,Transport,new store,,0
+2026-10,79,Transfers,person,,0
+2026-10,80,Dining,regular,,0
+2026-10,81,Entertainment,regular,,0
+2026-10,82,Transport,new store,,0
+2026-10,83,Entertainment,new store,,0
+2026-10,84,Shopping,refund,sent back a lamp,0
+2026-10,85,Transfers,person,,0
+2026-10,86,Dining,regular,,0
+2026-10,87,Dining,new store,,0
+2026-10,88,Dining,new store,,0
+2026-10,89,Fees,regular,,1
+2026-10,90,Transport,regular,,0
+2026-11,1,Rent & Utilities,regular,,1
+2026-11,2,Subscriptions,regular,,1
+2026-11,3,Dining,regular,,0
+2026-11,4,Groceries,regular,,0
+2026-11,5,Groceries,sells many things,food run,0
+2026-11,6,Dining,regular,,0
+2026-11,7,Dining,regular,,0
+2026-11,8,Dining,regular,,0
+2026-11,9,Entertainment,regular,,0
+2026-11,10,Health,sells many things,medicine,0
+2026-11,11,Dining,new store,,0
+2026-11,12,Subscriptions,regular,,1
+2026-11,13,Transfers,person,,0
+2026-11,14,Groceries,sells many things,food run,0
+2026-11,15,Shopping,sells many things,clothes and home things,0
+2026-11,16,Shopping,new store,,0
+2026-11,17,Income,regular,,0
+2026-11,18,Dining,regular,,0
+2026-11,19,Dining,regular,,0
+2026-11,20,Shopping,new store,,0
+2026-11,21,Transfers,only the student knows,"tuition plan, kept out of monthly spending",0
+2026-11,22,Subscriptions,regular,,1
+2026-11,23,Dining,new store,,0
+2026-11,24,Fees,new store,,0
+2026-11,25,Subscriptions,regular,,1
+2026-11,26,Dining,regular,,0
+2026-11,27,Transport,sells many things,gas,0
+2026-11,28,Shopping,new store,,0
+2026-11,29,Dining,regular,,0
+2026-11,30,Dining,exception,ready-made lunch,0
+2026-11,31,Entertainment,only the student knows,ski club dues,0
+2026-11,32,Rent & Utilities,regular,,1
+2026-11,33,Transport,regular,,0
+2026-11,34,Dining,regular,,0
+2026-11,35,Dining,regular,,0
+2026-11,36,Groceries,regular,,0
+2026-11,37,Groceries,sells many things,food run,0
+2026-11,38,Groceries,sells many things,food run,0
+2026-11,39,Transport,new store,,0
+2026-11,40,Subscriptions,new store,,1
+2026-11,41,Transfers,regular,,0
+2026-11,42,Dining,regular,,0
+2026-11,43,Dining,regular,,0
+2026-11,44,Shopping,regular,,0
+2026-11,45,Transport,sells many things,gas,0
+2026-11,46,Rent & Utilities,regular,,1
+2026-11,47,Transport,regular,,0
+2026-11,48,Health,new store,,0
+2026-11,49,Health,regular,,1
+2026-11,50,Transport,regular,,0
+2026-11,51,Transport,new store,,0
+2026-11,52,Subscriptions,regular,,1
+2026-11,53,Dining,regular,,0
+2026-11,54,Dining,new store,,0
+2026-11,55,Subscriptions,regular,,1
+2026-11,56,Income,regular,,0
+2026-11,57,Dining,regular,,0
+2026-11,58,Dining,regular,,0
+2026-11,59,Groceries,regular,,0
+2026-11,60,Groceries,regular,,0
+2026-11,61,Groceries,regular,,0
+2026-11,62,Shopping,regular,,0
+2026-11,63,Shopping,regular,,0
+2026-11,64,Transport,sells many things,gas,0
+2026-11,65,Shopping,sells many things,cleaning things,0
+2026-11,66,Entertainment,new store,,0
+2026-11,67,Transport,new store,,0
+2026-11,68,Shopping,refund,returned a shirt,0
+2026-11,69,Rent & Utilities,regular,,1
+2026-11,70,Transport,sells many things,gas,0
+2026-11,71,Transfers,regular,,0
+2026-11,72,Groceries,regular,,0
+2026-11,73,Dining,regular,,0
+2026-11,74,Transport,regular,,0
+2026-11,75,Dining,new store,,0
+2026-11,76,Subscriptions,regular,,1
+2026-11,77,Dining,regular,,0
+2026-11,78,Entertainment,sells many things,game,0
+2026-11,79,Transport,sells many things,gas,0
+2026-11,80,Transport,regular,,0
+2026-11,81,Health,sells many things,cold medicine and vitamins,0
+2026-11,82,Entertainment,sells many things,game,0
+2026-11,83,Entertainment,new store,,0
+2026-11,84,Fees,regular,,1
+2026-11,85,Transfers,person,,0
+2026-11,86,Groceries,new store,,0
