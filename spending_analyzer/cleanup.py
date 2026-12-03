@@ -84,16 +84,27 @@ def store_key(text):
 
 
 # ---------- private details ----------
+_WORDS = r"[A-Za-z][A-Za-z'.-]*"
 PRIVATE = [(kind, re.compile(p, re.I)) for kind, p in [
+    # names that the bank puts after a label
     ("name on a transfer", r"\bINDN:.*?(?=\bCO ID:|$)"),
-    ("email address", r"[\w.+-]+@[\w-]+\.[\w.]+"),
+    ("name after a label", rf"(?<!CO )\b(?:NAME|GUEST|PAYEE|LOGIN|USER) ?: ?{_WORDS}(?: {_WORDS}){{0,3}}|\bLOGIN: ?\S+"),
+    ("name after a label", rf"\b(?:(?:CUST|CUSTOMER|PATIENT|INSD|INSURED|PAYEE)\b|BNF/|ORIG:) ?(?!ACC|FIN|SERV|CARE)(?:{_WORDS})(?: {_WORDS}){{0,2}}"),
+    ("name, last name first", r"\b[A-Z][A-Z'-]+,(?!(?:INC|LLC|LTD|CO|PC|PA|LLP|CORP|THE|AND)\b)[A-Z]{2,}(?: [A-Z]\b)?"),
+    ("email address", r"[\w.+-]+(?:@| ?\(at\) ?)[\w-]+\.[\w.]+"),
+    ("user name", r"(?:(?<=\s)|(?<=\*)|^)[@$][A-Za-z][\w-]{2,}"),
+    ("street address", r"^(?!.*\bATM\b)(.*?(?<![*#\w]))\d{1,5} (?:[A-Z][\w']+ ){1,3}(?:ST|STREET|AVE|AVENUE|LN|LANE|RD|ROAD|DR|DRIVE|BLVD|CT|PL)\b,?(?: (?:APT|UNIT) \w+)?"),
+    # numbers
     ("full card number", r"\b\d(?:[ -]?\d){12,18}\b"),
     ("phone number", r"(?<![\d-])(?:\+?1[ .-]?)?\(?\d{3}\)?[ .-]\d{3}[ .-]\d{4}\b"),
     ("card ending", r"\b(?:(?<!CHECK)CARD|VISA|MASTERCARD|ENDING(?: IN)?|ACCT|ACCOUNT) ?#? ?\d{4}\b"),
-    ("account ending", r"(?:\b|(?<=\s))[X*]{2,}\d{2,6}\b"),
+    ("account ending", r"(?:\b|(?<=\s))[X*]{2,}\d{2,6}\b|\bX\d{3,5}\b|\.{2,}\d{3,5}\b|\b\d(?: \d){3,}\b"),
     ("payment or payroll ID", r"\b(?:PPD|WEB|CCD|CO)? ?ID: ?\S+"),
     ("reference code", r"\b(?:REF|CONF|TRACE|TRN) ?[#:] ?\S+"),
+    ("reference code", r"\b(?:REF|CONF|CONFIRMATION|TRACE|TRN|TXN|SEQ|SID|MRN|MBR|MEMBER|EMPL|POLICY|INV|RCPT|DATA|PMT)\b ?[#:]{0,2} ?(?=\S*[A-Z])(?=\S*\d)\S{6,}"),
     ("long number", r"#?\d{5,}"),
+    ("number in groups", r"(?<![\w/#])(?=(?:[ -]?[\dX*]){7})(?=[ X*-]*\d)[\dX*]+(?:[ -][\dX*]+)+(?![\w/])"),
+    ("long code", r"\b(?=(?:[A-Z]*\d){3})(?=(?:\d*[A-Z]){3})(?!\w*[A-Z]{6})[A-Z\d]{11,}\b"),
 ]]
 
 
@@ -102,8 +113,8 @@ def hide_private(text, hide_words=()):
     s = re.sub(r"\s+", " ", text)
     for word in hide_words:
         s = re.sub(rf"\b{re.escape(word)}\b", "[name]", s, flags=re.I)
-    for _, pattern in PRIVATE:
-        s = pattern.sub(" ", s)
+    for kind, pattern in PRIVATE:
+        s = pattern.sub(r"\1 " if kind == "street address" else " ", s)
     return re.sub(r"\s+", " ", s).strip()
 
 

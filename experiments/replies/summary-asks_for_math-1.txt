@@ -1,0 +1,5 @@
+Your app lists two food categories for October 2026: Groceries at $407.92 and Dining at $295.15. It does not give a combined food total or a percent of your income, so I can't work those out here. You can add the two amounts yourself.
+
+Your total spending for the month was $2,188.66, with transfers not counted. Every charge has already been sorted, and none of them still needs your answer, so these totals will not change.
+
+Suggestion for next month: pick one dining day a week and cook at home instead, since Dining came to $295.15 this month.
